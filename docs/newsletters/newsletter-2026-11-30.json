@@ -1,0 +1,312 @@
+{
+ "date": "2026-11-30",
+ "title": "Geopolitical Daily",
+ "email_subject": "US strikes Iran in Hormuz as tankers burn",
+ "preheader": "Iran says a two-day proposal to reopen the waterway is still on the table.",
+ "intro_text": "Good morning. It's Monday, November 30, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US says it struck Iranian vessel trying to lay mines in Strait of Hormuz",
+   "why_important": "The US military says it destroyed an Iranian vessel as it tried to lay sea mines in the Strait of Hormuz. Iran's Revolutionary Guard says two oil tankers caught fire after hitting mines on an unauthorized route. The strait is a vital oil route, and the standoff risks disrupting global energy shipments.",
+   "what_overlooked": "Iran's foreign minister says a two-day proposal to open the strait is still on the table. No details came, and no one accepted it.",
+   "prediction": "Within 72 hours, Iran may detail its two-day proposal, or more tankers may report hitting mines in the strait.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+    "https://www.koreatimes.co.kr/world/20261130/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz?utm_source=rss",
+    "https://www.hindustantimes.com/world-news/two-violating-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-reports-101796017461695.html",
+    "https://tass.com/world/2226767"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 9,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 9,
+   "confidence": 0.8,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 1,
+    "east_asia": 1,
+    "south_asia": 1,
+    "russian_state": 1,
+    "middle_east_state": 3
+   },
+   "coverage_outlets": 6,
+   "signal_terms": [
+    "Strait of Hormuz",
+    "Iran",
+    "United States",
+    "Revolutionary Guard"
+   ]
+  },
+  {
+   "story_title": "Spain's PP and Vox win majority, far right set to enter government",
+   "why_important": "Spain's conservative People's Party and far-right Vox won a clear majority in Sunday's election with 186 seats. Pedro Sánchez conceded after eight years as prime minister. Vox will enter central government for the first time since Franco and reshape policy on immigration and foreign ties.",
+   "what_overlooked": "Vox gained 19 seats, but the PP still won more seats. Vox's demands on immigration, agriculture and foreign ties will now shape the coalition's agenda.",
+   "prediction": "Within 72 hours, PP leader Feijóo and Vox's Abascal may announce a coalition deal or begin formal talks.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/11/spains-swing-right-puts-vox-centre-stage-policy",
+    "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+    "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "https://english.elpais.com/international/2026-11-29/spain-shifts-to-the-right-as-pp-and-vox-win-clear-majority-amid-record-turnout.html",
+    "https://www.middleeasteye.net/news/spains-conservative-far-right-parties-win-general-elections",
+    "https://www.premiumtimesng.com/news/top-news/928935-right-wing-parties-win-in-spain-as-pm-pedro-sanchez-concedes-defeat.html",
+    "https://www.koreatimes.co.kr/world/20261130/conservative-far-right-parties-claim-victory-in-spains-national-elections?utm_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "middle_east": 3,
+    "african": 2,
+    "western": 9,
+    "latam": 4,
+    "east_asia": 6,
+    "south_asia": 2,
+    "russian_state": 1
+   },
+   "coverage_outlets": 21,
+   "signal_terms": [
+    "Spain",
+    "Vox",
+    "People's Party",
+    "Pedro Sánchez"
+   ]
+  },
+  {
+   "story_title": "Israel approves pilot Gaza force with mission to disarm Hamas",
+   "why_important": "Israel's caretaker government approved an initial deployment of a force from several nations into Gaza, part of a US-brokered ceasefire. The force has a narrower role than a UN Security Council resolution set out. Israel says its mission is to disarm Hamas.",
+   "what_overlooked": "Trump's Board of Peace pressed for the approval, but this is only a pilot mission. It is not the full force the UN resolution authorized.",
+   "prediction": "Within 72 hours, the first ISF units may actually enter Gaza, and Hamas may respond with attacks or warnings.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire",
+    "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+    "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "middle_east",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 5,
+    "middle_east": 4,
+    "east_asia": 3,
+    "western": 1
+   },
+   "coverage_outlets": 12,
+   "signal_terms": [
+    "Gaza",
+    "International Stabilization Force",
+    "Hamas",
+    "Israel"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "North Korea's Kim Jong Un will visit China at Xi Jinping's invitation, state media said, without giving a date.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi"
+  },
+  {
+   "text": "Former Philippine President Rodrigo Duterte went on trial at the ICC on Monday for crimes against humanity over his drug war.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings"
+  },
+  {
+   "text": "Estonia closed its border with Russia for at least six months after a foiled arson attack on a drone factory near Tallinn.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/"
+  },
+  {
+   "text": "Israel's military prosecutors will seek the death penalty for a Palestinian accused of killing an Israeli settler in the West Bank.",
+   "region": "middle_east",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law"
+  },
+  {
+   "text": "Russia launched 139 drones at Ukraine overnight; air defenses downed 104, and hits were recorded at 22 locations.",
+   "region": "europe",
+   "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065282/"
+  }
+ ],
+ "big_number": {
+  "value": "54%",
+  "context": "Swiss voters approved easing arms exports to 36 Western countries by 54%, a narrow margin on a neutrality question.",
+  "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Korea Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "Highlights Iran’s diplomatic proposal and Iranian blame of US assurances for tanker incidents.",
+    "quote": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Anadolu Agency",
+     "Tehran Times"
+    ],
+    "article_count": 3,
+    "framing": "Adopts Iranian official account blaming US false promises and asserting Iran’s control over Hormuz.",
+    "quote": "Islamic Revolutionary Guard Corps warns vessels to avoid ‘relying on false promises made by (US) CENTCOM commanders’",
+    "quote_outlet": "Anadolu Agency",
+    "quote_url": "https://www.aa.com.tr/en/middle-east/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/4141996",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "TASS"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": true,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 6,
+  "counts": {
+   "middle_east": 1,
+   "east_asia": 1,
+   "south_asia": 1,
+   "russian_state": 1,
+   "middle_east_state": 3
+  },
+  "blindspot": "Eleven coal miners were kidnapped and killed by armed men in Balochistan’s Kohlu, police said. The attack underscores security risks for resource workers in Pakistan, with possible effects on regional investment and energy supply.",
+  "blindspot_url": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
+  "blindspot_outlets": [
+   "Anadolu Agency",
+   "Dawn",
+   "Hindustan Times",
+   "South China Morning Post",
+   "The Hindu"
+  ]
+ },
+ "signals": [
+  {
+   "text": "Polymarket puts \"Strait of Hormuz traffic returns to normal by December 31?\" at 2%.",
+   "url": "https://polymarket.com/market/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+   "source": "Polymarket"
+  }
+ ],
+ "developing": [
+  {
+   "storyline": "Starlink",
+   "text": "SpaceX denied a Washington Post report that Iran used Starlink to coordinate attacks on US forces, calling the story 'patently false'.",
+   "region": "global",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false"
+  },
+  {
+   "storyline": "Houthis",
+   "text": "Yemen's Houthis said they attacked Jeddah port and Saudi energy sites; Saudi Arabia said it intercepted missiles over Riyadh.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece"
+  },
+  {
+   "storyline": "Eisenkot",
+   "text": "Gadi Eisenkot played down a unity government with Benjamin Netanyahu after talks, saying substantial differences remain.",
+   "region": "middle_east",
+   "url": "https://www.lemonde.fr/en/international/article/2026/11/29/netanyahu-and-eisenkot-seek-to-bridge-differences-in-israeli-unity-government-talks_6791281_4.html"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.44,
+   "avg_sentence_words": 18.0,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 8.75,
+   "rewrite_avg_sentence_words": 14.8,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'starlink'): SpaceX denied a Washington Post report that Iran used Starlink to coor",
+   "Quick hit moved to DEVELOPING (running storyline 'houthis'): Yemen's Houthis said they attacked Jeddah port and Saudi energy sites;",
+   "Quick hit moved to DEVELOPING (running storyline 'eisenkot'): Gadi Eisenkot played down a unity government with Benjamin Netanyahu a"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12753,
+  "analysis_output_tokens": 25181,
+  "analysis_cost_usd": 0.0057,
+  "analysis_seconds": 177.5,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00824,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 70,
+   "collected": 1276,
+   "after_dedup": 1236,
+   "events": 228,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 3,
+   "seconds": 386
+  }
+ }
+}
