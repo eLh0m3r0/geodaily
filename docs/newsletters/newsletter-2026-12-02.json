@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-02",
+ "title": "Geopolitical Daily",
+ "email_subject": "UN faults Israel and Hezbollah on Lebanon war",
+ "preheader": "A 188-page inquiry says both sides may have committed war crimes in southern Lebanon.",
+ "intro_text": "Good morning. It's Wednesday, December 02, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "UN report says Israel may have committed crimes against humanity in Lebanon",
+   "why_important": "A UN probe says it has good reason to believe Israeli forces committed war crimes in southern Lebanon. It says they may also have committed crimes against people in the Iran war. The report faulted Hezbollah's rockets and rejected Israel's main legal defense. Such findings can shape global legal cases and sanctions debates.",
+   "what_overlooked": "The 188-page report also faults Hezbollah's rocket fire on northern Israel as possible war crimes, so its findings are not one-sided.",
+   "prediction": "Israel's formal response in the next 72 hours will show if it rejects the findings or faces new legal pressure.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
+    "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-01/ty-article/.premium/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/000001a2-30e6-d4e3-a3a6-f3ef1d9d0000",
+    "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "international_org",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 3,
+    "middle_east": 2,
+    "western": 3,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 9,
+   "signal_terms": [
+    "United Nations",
+    "Lebanon",
+    "Israel",
+    "Hezbollah"
+   ]
+  },
+  {
+   "story_title": "Russian attack damages UK ambassador’s residence in Kyiv; six killed",
+   "why_important": "Russia's drone and missile attack on Kyiv damaged the home of Britain's ambassador and killed six people. Britain summoned Russia's top diplomat in Britain, called a charge d'affaires, over the attack. The incident brings the war's risks between governments closer to a NATO member's official presence in Ukraine.",
+   "what_overlooked": "Britain said the residence was not hit on purpose. The attack still hit an official site and led to a formal summons.",
+   "prediction": "Russia's response to Britain's summons within 72 hours will show whether Moscow treats the damaged residence as a serious matter between governments.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
+    "https://www.pravda.com.ua/eng/news/2026/12/01/8065544/",
+    "https://www.ft.com/content/80f063e7-311d-4253-8e23-77999f8a8084?syn-25a6b1a6=1"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.9,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 2,
+    "ukrainian": 3,
+    "western": 1,
+    "east_asia": 3,
+    "russian_state": 2
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Kyiv",
+    "United Kingdom",
+    "Russia"
+   ]
+  },
+  {
+   "story_title": "Soldier killed as Hezbollah supporters block Beirut roads over explosives case",
+   "why_important": "Lebanon's cabinet sent the case of 13 people accused of smuggling bombs for Hezbollah to a special court. Hezbollah supporters blocked roads across Beirut, and a soldier was killed. The clash tests whether the state can enforce a ruling against the armed group.",
+   "what_overlooked": "Hezbollah supporters are protesting the case going to court, not the first seizure itself, showing how a legal step can become a street clash.",
+   "prediction": "The special court's first summons in the next 72 hours will show whether Hezbollah can keep the case from moving forward.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut",
+    "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
+    "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-roads-as-lebanese-cabinet-discusses-explosives-smuggling-case"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "mixed",
+   "event_type": "political",
+   "coverage_counts": {
+    "middle_east": 2,
+    "western": 3,
+    "east_asia": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Hezbollah",
+    "Beirut",
+    "Lebanon"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Israeli settlers burned two West Bank churches and a monastery; Italy and the Vatican condemned the attacks.",
+   "region": "middle_east",
+   "url": "https://www.haaretz.com/world-news/2026-12-01/ty-article/.premium/world-casts-blame-on-netanyahu-govt-for-settlers-attacking-west-bank-churches/000001a2-30df-d4e3-a3a6-f3ff14ad0000"
+  },
+  {
+   "text": "UK authorities investigated a suspicious package at RAF Molesworth, a base hosting US and NATO intelligence staff.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3376491/uk-investigates-suspicious-package-airbase-used-us-forces"
+  },
+  {
+   "text": "US Senate Democrats reelected Chuck Schumer as their leader, defeating Chris Van Hollen by 38 votes to 12.",
+   "region": "americas",
+   "url": "https://www.dawn.com/news/2048358/chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats"
+  },
+  {
+   "text": "More than 250 scientists urged the UN to release climate reports urgently, with Saudi Arabia, India and Russia pushing to delay a stocktake.",
+   "region": "global",
+   "url": "https://www.japantimes.co.jp/environment/2026/12/01/climate-change/scientists-un-climate-reports/"
+  },
+  {
+   "text": "A petition by an Estonian student to keep the Russian border open for family travel reached Estonia’s parliament.",
+   "region": "europe",
+   "url": "https://meduza.io/en/news/2026/12/01/estonian-student-s-petition-to-keep-russian-border-open-for-family-and-humanitarian-travel-reaches-parliament"
+  }
+ ],
+ "big_number": {
+  "value": "96",
+  "context": "Warren Buffett, the investor known as the Oracle of Omaha, died at 96 after building Berkshire Hathaway into a global giant.",
+  "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-962"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "BBC",
+     "Euronews",
+     "France 24"
+    ],
+    "article_count": 3,
+    "framing": "Treats UN report as implicating both Israel and Hezbollah, while giving prominence to Israel’s rejection of it as biased.",
+    "quote": "Israel said it rejected what it called the \"biased\" UN report.",
+    "quote_outlet": "France 24",
+    "quote_url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times",
+     "The Express Tribune",
+     "The Hindu"
+    ],
+    "article_count": 3,
+    "framing": "Emphasizes UN findings that Israel committed war crimes in Lebanon and highlights Israeli officials’ rejection as biased.",
+    "quote": "Israeli ambassador calls report 'nothing more than ode to Hezbollah, should disturb all democratic countries'",
+    "quote_outlet": "The Express Tribune",
+    "quote_url": "https://tribune.com.pk/story/2643318/israel-committed-war-crimes-of-murder-and-forcible-transfer-in-lebanon-un-investigation-says",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Egypt Independent",
+     "Haaretz"
+    ],
+    "article_count": 2,
+    "framing": "Stresses UN finding that Israel committed war crimes, including forcible transfer and lethal drone strikes on civilians.",
+    "quote": "A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year",
+    "quote_outlet": "Egypt Independent",
+    "quote_url": "https://www.egyptindependent.com/israel-committed-war-crimes-of-murder-and-forcible-transfer-in-lebanon-un-investigation-says/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Tehran Times"
+    ],
+    "article_count": 1,
+    "framing": "Presents UN report as confirming Israeli crimes against humanity and rejecting Israel’s legal defense for its Lebanon campaign.",
+    "quote": "A 188-page United Nations investigation released on Tuesday, December 1, concludes there are “reasonable grounds to believe” Israeli forces committed war crimes and crimes against humanity in Lebanon",
+    "quote_outlet": "Tehran Times",
+    "quote_url": "https://www.tehrantimes.com/news/532741/UN-confirms-Israeli-crimes-against-humanity-across-Lebanon",
+    "state_affiliated": true,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 9,
+  "counts": {
+   "south_asia": 3,
+   "middle_east": 2,
+   "western": 3,
+   "middle_east_state": 1
+  },
+  "blindspot": "The US House overwhelmingly passed a bill to release more files related to Jeffrey Epstein. The vote could force greater public disclosure in a high-profile sex-trafficking case with political and legal fallout beyond the United States.",
+  "blindspot_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-overwhelmingly-passes-bill-release-more-epstein-files",
+  "blindspot_outlets": [
+   "Hindustan Times",
+   "Middle East Eye",
+   "NDTV",
+   "The Hindu",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Jensen",
+   "text": "Nvidia CEO Jensen Huang told Congress he did not believe Alice Huang was a Chinese spy or that he gave her secrets.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/01/nvidia-chief-jensen-huang-arrives-at-us-congress-for-questioning-over-china-spy-scandal_6792865_4.html"
+  },
+  {
+   "storyline": "LOS Angeles",
+   "text": "California authorities warned millions of people about deadly floods as an El Niño storm dumped more than a month’s rain on Los Angeles.",
+   "region": "americas",
+   "url": "https://english.elpais.com/climate/2026-12-01/los-angeles-to-face-storm-that-threatens-to-cause-potentially-deadly-flooding-and-even-tornadoes.html"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.79,
+   "avg_sentence_words": 15.9,
+   "fragment_share": 0.12,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 8.96,
+   "rewrite_avg_sentence_words": 15.9,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-11-29 story 'Netanyahu offers Eisenkot first turn as prime mini'): Israel’s Gadi Eisenkot sealed coalition deals and spoke with Donald Tr",
+   "Quick hit moved to DEVELOPING (running storyline 'jensen'): Nvidia CEO Jensen Huang told Congress he did not believe Alice Huang w",
+   "Quick hit moved to DEVELOPING (running storyline 'los angeles'): California authorities warned millions of people about deadly floods a"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 25003,
+  "analysis_output_tokens": 46788,
+  "analysis_cost_usd": 0.03109,
+  "analysis_seconds": 240.9,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.0036,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 81,
+   "collected": 1687,
+   "after_dedup": 1657,
+   "events": 300,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 2,
+   "seconds": 584
+  }
+ }
+}
