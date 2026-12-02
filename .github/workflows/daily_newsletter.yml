@@ -8,9 +8,12 @@ on:
     # and on off-peak minutes (top-of-hour slots are the ones GitHub drops,
     # which cost us the 2026-08-27/28 issues). All times UTC, so the issue
     # date (UTC) is always "today".
-    - cron: '23 3 * * *'   # primary
-    # Self-healing backups: the precheck job turns them into no-ops once
-    # today's issue is on the default branch, so they can never double-send.
+    - cron: '23 3 * * *'
+    # These slots are a LAST-RESORT fallback only: in practice they start
+    # 8-20 h late, so the daily send is a Claude cloud trigger that dispatches
+    # this workflow at 06:00 UTC (backup check 06:45). The precheck makes a
+    # slot a no-op once today's issue exists and outside the 05:45-13:00 UTC
+    # send window, so a late slot can never email at night.
     - cron: '47 4 * * *'
     - cron: '11 6 * * *'
   # Reliable trigger for an external scheduler (cron-job.org, etc.) — GitHub
@@ -79,6 +82,9 @@ jobs:
         DEFAULT_BRANCH: ${{ github.event.repository.default_branch || 'main' }}
         FORCE: ${{ github.event.inputs.force || 'false' }}
         DRY_RUN_INPUT: ${{ github.event.inputs.dry_run || 'false' }}
+        # HHMM UTC (test's -lt compares decimally, leading zeros are fine)
+        SEND_WINDOW_START: '0545'
+        SEND_WINDOW_END: '1300'
       run: |
         TODAY_FILE="docs/newsletters/newsletter-$(date -u +%F).html"
         # Manual runs are guarded too: the daily issue is in practice started
@@ -89,6 +95,20 @@ jobs:
         if [ "$EVENT_NAME" = "workflow_dispatch" ] && { [ "$FORCE" = "true" ] || [ "$DRY_RUN_INPUT" = "true" ]; }; then
           echo "publish=true" >> "$GITHUB_OUTPUT"
           exit 0
+        fi
+        # Send window for unattended triggers: GitHub starts cron slots 8-20 h
+        # late (2026-11: the 03:23 slot ran 11:13-13:51, the 06:11 slot once
+        # at 02:03 the NEXT day and emailed that day's issue at 02:14 UTC).
+        # Outside the window a scheduled/repository_dispatch run is a no-op,
+        # so subscribers never get an issue in the middle of the night; the
+        # daily send is the 06:00 UTC cloud trigger (workflow_dispatch).
+        if [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "repository_dispatch" ]; then
+          NOW=$(date -u +%H%M)
+          if [ "$NOW" -lt "$SEND_WINDOW_START" ] || [ "$NOW" -ge "$SEND_WINDOW_END" ]; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "⏸ $EVENT_NAME run at ${NOW} UTC is outside the send window ${SEND_WINDOW_START}-${SEND_WINDOW_END} UTC — no-op."
+            exit 0
+          fi
         fi
         # Check the LATEST default branch, not this run's checkout: a slot
         # that queued behind a running publish (concurrency group) was
