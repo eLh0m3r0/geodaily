@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-03",
+ "title": "Geopolitical Daily",
+ "email_subject": "Russia's new strikes kill 24 across Ukraine",
+ "preheader": "A strike damaged Germany's embassy in Kyiv, the third mission hit in two weeks.",
+ "intro_text": "Good morning. It's Thursday, December 03, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 3 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Russia strikes across Ukraine kill at least 24 and damage Germany's embassy in Kyiv",
+   "why_important": "Russia fired waves of drones and missiles across Ukraine on Wednesday. The attacks killed at least 24 people and wounded more than 90. A strike set Kyiv's Opera district ablaze and damaged the German embassy. It marked the third foreign mission hit in two weeks. Moscow seems to be testing whether Europe will keep paying for Ukraine's defense.",
+   "what_overlooked": "A strike also hit Kharkiv's bus station, killing six, and eight regions lost power overnight. That damage will last longer than the headlines.",
+   "prediction": "Whether Germany expels diplomats over the embassy strike in the coming days will show if allies get tougher.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.themoscowtimes.com/2026/12/02/russia-pounds-ukraine-with-waves-of-drones-kills-at-least-17-a812433",
+    "https://www.lemonde.fr/en/international/article/2026/12/03/war-in-ukraine-by-sowing-terror-in-kyiv-s-embassy-district-moscow-challenges-zelensky-s-allies_6793879_4.html",
+    "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
+    "https://www.pravda.com.ua/eng/news/2026/12/02/8065730/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 7,
+   "novelty_score": 6,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "russian_exile": 2,
+    "western": 2,
+    "south_asia": 1,
+    "ukrainian": 3,
+    "east_asia": 3
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "Ukraine",
+    "Kyiv",
+    "German embassy",
+    "Kharkiv"
+   ]
+  },
+  {
+   "story_title": "World passes 2C warming mark for the first time in a single month",
+   "why_important": "The world averaged 2.05C above pre-industrial levels in November. It became the first month on record beyond the 2C limit in the Paris Agreement. One hot month does not break the target, but it shows how fast the safety margin is shrinking.",
+   "what_overlooked": "The 2C limit applies over decades, not one month. A strong El Nino pushed November's reading up.",
+   "prediction": "Copernicus's full-year data in January will show whether 2026 as a whole passed 1.5C.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/environment/article/2026/12/02/world-crosses-2-c-warming-threshold-for-first-time-in-november_6793867_114.html",
+    "https://www.dawn.com/news/2048696/study-finds-world-crossed-2c-warming-threshold-last-month",
+    "https://www.koreaherald.com/article/10958105"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 6,
+   "scope_score": 10,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "global",
+   "actor_type": "international_org",
+   "event_type": "humanitarian",
+   "coverage_counts": {
+    "western": 1,
+    "south_asia": 3,
+    "east_asia": 2
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Copernicus",
+    "Paris Agreement",
+    "El Nino"
+   ]
+  },
+  {
+   "story_title": "Pentagon says China tested a space weapon in orbit",
+   "why_important": "US officials say China tested a space weapon in orbit in October. The test alarmed the Pentagon but created no debris. Washington and Beijing are racing to build craft that can attack each other's spacecraft. Armed forces use those spacecraft to find their way and to send messages.",
+   "what_overlooked": "The US has not described the weapon, and the report rests on unnamed sources. America said in October it already has weapons in orbit to control space.",
+   "prediction": "China's defense ministry answer in the coming days will show whether the test was meant as a warning.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/03/pentagon-accuses-china-of-testing-a-weapon-in-space-amid-unprecedented-debate-over-us-space-force-budget-increase_6793875_4.html",
+    "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868791"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 6,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 7,
+   "impact_dimension_score": 7,
+   "confidence": 0.7,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "south_asia": 2,
+    "east_asia": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "China",
+    "Pentagon",
+    "space weapon",
+    "satellites"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "UN Secretary-General Antonio Guterres said famine warnings are 'flashing red' in Somalia, South Sudan and Sudan, urging action before children die in thousands.",
+   "region": "africa",
+   "url": "https://www.ipsnews.net/2026/12/millions-face-harsh-afghan-winter-as-funding-cuts-put-lives-at-risk/"
+  },
+  {
+   "text": "Nepal's disaster authority raised the death toll from August's glacier-collapse flood to 5,366, more than three months after the Himalayan disaster.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece"
+  },
+  {
+   "text": "President Trump is pressing the International Criminal Court to change its founding rules, while rights groups ask the EU to shield the court from US sanctions.",
+   "region": "global",
+   "url": "https://foreignpolicy.com/2026/12/02/international-law-icj-myanmar-icc-philippines-genocide-human-rights/"
+  }
+ ],
+ "big_number": {
+  "value": "20,000",
+  "context": "Tents for displaced Gazans flooded or damaged by heavy rain and wind, as residents face a fourth winter of war in flimsy shelters.",
+  "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "France 24",
+     "Le Monde"
+    ],
+    "article_count": 2,
+    "framing": "Moscow targets civilians and diplomatic missions to weaken Ukraine’s allies and pressure Europe on war costs.",
+    "quote": "Russian President Vladimir Putin appears to be seeking to discourage support for Ukraine as debate over its cost intensifies in Europe.",
+    "quote_outlet": "Le Monde",
+    "quote_url": "https://www.lemonde.fr/en/international/article/2026/12/03/war-in-ukraine-by-sowing-terror-in-kyiv-s-embassy-district-moscow-challenges-zelensky-s-allies_6793879_4.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Korea Herald",
+     "The Straits Times"
+    ],
+    "article_count": 3,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "The Hindu"
+    ],
+    "article_count": 1,
+    "framing": "Russian strikes target civilian transport and infrastructure in Ukraine, killing and wounding civilians.",
+    "quote": "Six killed, twelve wounded as a Russian bus station attack on Kharkiv targets civilians amid wider strikes on Ukrainian transport infrastructure and energy facilities.",
+    "quote_outlet": "The Hindu",
+    "quote_url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "Meduza",
+     "The Moscow Times"
+    ],
+    "article_count": 2,
+    "framing": "Russian forces are responsible for missile and drone strikes that kill civilians and cut power across Ukraine.",
+    "quote": "Russian forces carried out a missile strike on a bus station in Kharkiv’s Osnovianskyi district on the morning of December 2, Kharkiv Mayor Ihor Terekhov said.",
+    "quote_outlet": "Meduza",
+    "quote_url": "https://meduza.io/en/news/2026/12/02/russian-missile-strike-on-kharkiv-bus-station-kills-at-least-6-injures-more-than-10",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda",
+     "Ukrinform"
+    ],
+    "article_count": 3,
+    "framing": "Russian strikes killed and injured civilians across Ukraine, with Kyiv casualties rising and residential areas damaged.",
+    "quote": "Russian strikes across Ukraine on 2 December killed 24 people, including 10 in Kyiv, and injured over 90 others nationwide, officials report.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065730/",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 10,
+  "counts": {
+   "russian_exile": 2,
+   "western": 2,
+   "south_asia": 1,
+   "ukrainian": 3,
+   "east_asia": 3
+  },
+  "blindspot": "Pakistani Prime Minister Shehbaz Sharif met Vladimir Putin in Moscow to push deeper economic, energy and defense ties. Closer Pakistan-Russia cooperation could affect South Asian security and energy trade.",
+  "blindspot_url": "https://www.thehindu.com/news/international/pakistan-seeks-to-deepen-economic-cooperation-with-russia-as-shehbaz-sharif-meets-vladimir-putin-in-moscow/article71768006.ece",
+  "blindspot_outlets": [
+   "Dawn",
+   "Nikkei Asia",
+   "TASS",
+   "The Hindu"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Houthis",
+   "text": "Shrapnel from an intercepted Houthi missile damaged a Riyadh office tower and injured four people, Saudi Civil Defence said, amid escalating fighting with the Houthis.",
+   "region": "middle_east",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
+  },
+  {
+   "storyline": "Jensen",
+   "text": "Republican lawmakers accused Nvidia chief Jensen Huang of 'willful blindness' after a 12-hour closed-door grilling over his affair with an alleged Chinese spy.",
+   "region": "americas",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "storyline": "El Niño",
+   "text": "South Africa's weather service warned a strong El Nino will bring hotter, drier conditions across most of the country this summer and early autumn.",
+   "region": "africa",
+   "url": "https://mg.co.za/the-green-guardian/2026-12-02-el-nino-points-to-hotter-drier-summer-across-much-of-sa/"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.44,
+   "avg_sentence_words": 17.7,
+   "fragment_share": 0.0,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 7.28,
+   "rewrite_avg_sentence_words": 12.5,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-11-28 story 'Taiwan votes in local elections as China sends war'): The US State Department congratulated Taiwan on last week's local elec",
+   "Quick hit moved to DEVELOPING (running storyline 'houthis'): Shrapnel from an intercepted Houthi missile damaged a Riyadh office to",
+   "Quick hit moved to DEVELOPING (running storyline 'jensen'): Republican lawmakers accused Nvidia chief Jensen Huang of 'willful bli",
+   "Quick hit moved to DEVELOPING (running storyline 'el nino'): South Africa's weather service warned a strong El Nino will bring hott",
+   "Quick hit dropped (running storyline 'epstein'): The US Senate unanimously passed a bill letting Epstein's victims and "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 25326,
+  "analysis_output_tokens": 47994,
+  "analysis_cost_usd": 0.04239,
+  "analysis_seconds": 208.5,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00274,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 79,
+   "collected": 1605,
+   "after_dedup": 1564,
+   "events": 278,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 3,
+   "developing": 3,
+   "seconds": 405
+  }
+ }
+}
