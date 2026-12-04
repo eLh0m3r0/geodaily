@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Thu, 03 Dec 2026 06:14:10 GMT</pubDate>
-        <lastBuildDate>Thu, 03 Dec 2026 06:14:10 GMT</lastBuildDate>
+        <pubDate>Fri, 04 Dec 2026 06:22:49 GMT</pubDate>
+        <lastBuildDate>Fri, 04 Dec 2026 06:22:49 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,18 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 04, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-04.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Friday, December 04, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>UN weather agency says strongest El Niño since 1950 will last into 2027</strong>: The UN's weather agency says this El Niño is the strongest since 1950. It warns governments to prepare now for heat, drought and floods that will keep hitting into 2027. The effects will outlast the w...</li></ul><p><em>Published: December 04, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261204</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-04.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 03, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-03.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Thursday, December 03, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 3 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Russia strikes across Ukraine kill at least 24 and damage Germany's embassy in Kyiv</strong>: Russia fired waves of drones and missiles across Ukraine on Wednesday. The attacks killed at least 24 people and wounded more than 90. A strike set Kyiv's Opera district ablaze and damaged the German ...</li></ul><p><em>Published: December 03, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -180,20 +192,6 @@
         <category><![CDATA[United States]]></category>
         <category><![CDATA[Economy]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-25.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - November 24, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-24.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Tuesday, November 24, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Nvidia reinstates Jensen Huang as CEO after Trump intervenes, lawmakers criticize</strong>: Nvidia brought back CEO Jensen Huang 11 days after he resigned over alleged affairs and claims he broke China export rules. President Trump said he assured the board that Huang was no security risk. L...</li></ul><p><em>Published: November 24, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261124</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[China]]></category>
-        <category><![CDATA[Security]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-24.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>

@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-04",
+ "title": "Geopolitical Daily",
+ "email_subject": "The weather pattern that will last into 2027",
+ "preheader": "The UN says this El Niño is the strongest since 1950 and urges early preparation.",
+ "intro_text": "Good morning. It's Friday, December 04, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "UN weather agency says strongest El Niño since 1950 will last into 2027",
+   "why_important": "The UN's weather agency says this El Niño is the strongest since 1950. It warns governments to prepare now for heat, drought and floods that will keep hitting into 2027. The effects will outlast the weather pattern itself, the UN's weather agency says.",
+   "what_overlooked": "The WMO says the event should reach its peak between December and January. Damage to crops and marine ecosystems will linger long after that peak.",
+   "prediction": "WMO or national weather services issue new regional drought or flood alerts before March 2027. That would show whether governments act on the warning.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.amnesty.org/en/latest/campaigns/2026/12/el-nino-is-natural-the-climate-change-fuelled-human-rights-disasters-it-can-unleash-are-not/",
+    "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf",
+    "https://mg.co.za/the-green-guardian/2026-12-03-strongest-el-nino-in-75-years-expected-to-influence-weather-well-into-2027/",
+    "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 7,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "global",
+   "actor_type": "international_org",
+   "event_type": "humanitarian",
+   "coverage_counts": {
+    "western": 3,
+    "african": 2,
+    "south_asia": 2,
+    "latam": 1,
+    "east_asia": 2,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "El Niño",
+    "World Meteorological Organization",
+    "WMO",
+    "Southern Africa"
+   ]
+  },
+  {
+   "story_title": "Nvidia CEO tells Senate that its chips were smuggled to China",
+   "why_important": "Nvidia's CEO publicly admitted that its advanced chips have reached China through smuggling after a tough Senate hearing. That admission puts the White House and the world's most valuable chipmaker under pressure. Both must now explain how export controls failed in the first place.",
+   "what_overlooked": "Huang says he did not know about the smuggling and denies that Alice Huang was a Chinese spy. He says Alice Huang, the woman at the center of the scandal, received no secrets.",
+   "prediction": "A Senate panel issues subpoenas or draft export-control rules within 72 hours. That would show whether Congress turns the hearing into legislation.",
+   "impact_score": 8,
+   "sources": [
+    "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
+    "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
+    "https://www.lemonde.fr/en/international/article/2026/12/03/nvidia-boss-concedes-in-senate-grilling-that-top-chips-were-smuggled_6794383_4.html",
+    "https://english.elpais.com/usa/2026-12-03/jensen-huang-admits-nvidia-chips-were-smuggled-into-china.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "indo_pacific",
+   "actor_type": "mixed",
+   "event_type": "economic",
+   "coverage_counts": {
+    "western": 14,
+    "east_asia": 12,
+    "latam": 2,
+    "south_asia": 12,
+    "african": 1,
+    "middle_east": 2,
+    "middle_east_state": 2,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 25,
+   "signal_terms": [
+    "Nvidia",
+    "Jensen Huang",
+    "Senate Banking Committee",
+    "China"
+   ]
+  },
+  {
+   "story_title": "Venezuelan opposition leader Edmundo Gonzalez returns from exile",
+   "why_important": "Edmundo Gonzalez came back to Caracas after spending two years in exile. Many people see him as the rightful winner of Venezuela's 2024 election. His return challenges Nicolas Maduro's government and could revive a stalled political crisis.",
+   "what_overlooked": "Threats of arrest for claiming victory drove Gonzalez to flee to Spain. His return does not mean Maduro has agreed to recognize that claim or allow a new vote.",
+   "prediction": "Venezuelan authorities arrest Gonzalez or announce new talks with the opposition within 72 hours. Either move would show how Maduro plans to handle his return.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/04/venezuelan-opposition-leader-edmundo-gonzalez-urrutia-returns-from-exile-to-a-hero-s-welcome_6794746_4.html",
+    "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+    "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+    "https://www.bangkokpost.com/world/3366346/venezuelan-candidate-who-claimed-2024-victory-returns-from-exile"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.88,
+   "region": "americas",
+   "actor_type": "non_state",
+   "event_type": "political",
+   "coverage_counts": {
+    "western": 5,
+    "south_asia": 2,
+    "middle_east": 3,
+    "east_asia": 3,
+    "latam": 1,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 13,
+   "signal_terms": [
+    "Edmundo Gonzalez",
+    "Nicolas Maduro",
+    "Caracas",
+    "Venezuela"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "President Trump signed a law setting a two-year target for major environmental reviews and new deadlines for energy and infrastructure permits.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece"
+  },
+  {
+   "text": "Russian state TV correspondent Mikhail Akinchenko was arrested in Virginia and faces deportation from the US, Russia's embassy said.",
+   "region": "europe",
+   "url": "https://www.hindustantimes.com/world-news/us-news/russian-state-tv-journalist-mikhail-akinchenko-arrested-in-virginia-faces-deportation-from-us-101796334248789.html"
+  },
+  {
+   "text": "US Secretary of State Marco Rubio told NATO ministers Russia has not been serious about ending its war in Ukraine, four sources said.",
+   "region": "europe",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-04-rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say/"
+  },
+  {
+   "text": "Prime Minister Mark Carney conceded Canada will miss its 2030 emissions target as a bill to speed major project approvals cleared the House of Commons.",
+   "region": "americas",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "Russia summoned the British and French ambassadors over a purported Macron-Burnham call about blockading Crimea; London and Paris called the transcript fake.",
+   "region": "europe",
+   "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece"
+  },
+  {
+   "text": "Major tech firms including OpenAI and Google urged organizations to adopt quantum-resistant encryption after a warning from the US National Security Agency.",
+   "region": "global",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "Taiwan's Kuomintang kept control of major northern cities in local elections, while the Democratic Progressive Party increased its number of seats.",
+   "region": "indo_pacific",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/04/2003868835"
+  },
+  {
+   "text": "Norway's Labour Party dropped Nobel Committee chair Jorgen Watne Frydnes as its nominee; Trump said the Peace Prize is politically controlled.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/trump-nobel-peace-chair/"
+  }
+ ],
+ "big_number": {
+  "value": "$16 million",
+  "context": "US prosecutors say a smuggling network charged migrants $6,500 to $12,000 each, generating about $16 million from 2,500 to 3,000 people.",
+  "url": "https://www.dawn.com/news/2048885/us-links-pakistani-in-brazil-to-human-smuggling-network"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Amnesty International",
+     "DW",
+     "Euronews"
+    ],
+    "article_count": 3,
+    "framing": "Frames El Niño as a climate-driven global emergency, stressing human rights and accountability of governments and corporations.",
+    "quote": "Climate change, inequality, corporate conduct and government action, as well as racism and the legacies of colonialism, shape whether these hazards become human rights disasters.",
+    "quote_outlet": "Amnesty International",
+    "quote_url": "https://www.amnesty.org/en/latest/campaigns/2026/12/el-nino-is-natural-the-climate-change-fuelled-human-rights-disasters-it-can-unleash-are-not/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "Taipei Times"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "chinese_state",
+    "outlets": [
+     "CGTN"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": true,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "The Hindu"
+    ],
+    "article_count": 2,
+    "framing": "Stresses early action and food insecurity, warning El Niño could push 49 million more people into acute hunger.",
+    "quote": "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027",
+    "quote_outlet": "The Hindu",
+    "quote_url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "african",
+    "outlets": [
+     "Daily Maverick",
+     "Mail & Guardian"
+    ],
+    "article_count": 2,
+    "framing": "Frames El Niño as a regional climate threat, stressing hotter and drier conditions for southern Africa.",
+    "quote": "The strongest El Niño event in over 75 years will continue to disrupt global weather into 2027, bringing hotter and drier conditions to southern Africa, the WMO warns.",
+    "quote_outlet": "Mail & Guardian",
+    "quote_url": "https://mg.co.za/the-green-guardian/2026-12-03-strongest-el-nino-in-75-years-expected-to-influence-weather-well-into-2027/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "latam",
+    "outlets": [
+     "El País"
+    ],
+    "article_count": 1,
+    "framing": "Frames El Niño as an unprecedented, devastating natural disaster, stressing record intensity and global impact.",
+    "quote": "The World Meteorological Organization warns that the peak will be reached between December and January: ‘We’re running out of superlatives’",
+    "quote_outlet": "El País",
+    "quote_url": "https://english.elpais.com/climate/2026-12-03/the-strongest-el-nino-on-record-will-last-until-may-extending-its-devastating-path.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 10,
+  "counts": {
+   "western": 3,
+   "african": 2,
+   "south_asia": 2,
+   "latam": 1,
+   "east_asia": 2,
+   "chinese_state": 1
+  },
+  "blindspot": "Mexican federal authorities detained 13 officials, including four sitting mayors, over alleged links to the La Nueva Familia Michoacana criminal organization. The sweep signals how local officials may be tied to organized crime, affecting security and anti-corruption efforts in Mexico.",
+  "blindspot_url": "https://mexiconewsdaily.com/news/mexico-state-corruption-arrests-13-officials-4-mayors/",
+  "blindspot_outlets": [
+   "El País",
+   "Hindustan Times",
+   "Mexico News Daily",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [],
+ "meta": {
+  "readability": {
+   "grade": 11.18,
+   "avg_sentence_words": 19.9,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 8.04,
+   "rewrite_avg_sentence_words": 13.2,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11749,
+  "analysis_output_tokens": 32143,
+  "analysis_cost_usd": 0.0189,
+  "analysis_seconds": 151.7,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00313,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 77,
+   "collected": 1560,
+   "after_dedup": 1511,
+   "events": 263,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 8,
+   "developing": 0,
+   "seconds": 703
+  }
+ }
+}
