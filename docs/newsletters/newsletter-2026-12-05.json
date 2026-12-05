@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-05",
+ "title": "Geopolitical Daily",
+ "email_subject": "US fighter down near Iran; cause unclear",
+ "preheader": "Pilot rescued, but Washington has not confirmed whether Iran hit the jet.",
+ "intro_text": "Good morning. It's Saturday, December 05, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US F-16 goes down near Strait of Hormuz; pilot rescued, cause unclear",
+   "why_important": "A US fighter jet went down near the Strait of Hormuz in the war with Iran. The pilot was rescued, and Washington says it is still looking into the cause. If Iran shot down the jet, that would be a new and more dangerous turn in a conflict already hitting oil routes.",
+   "what_overlooked": "One report says the Pentagon believes an Iranian missile may have hit the jet. That claim has no proof yet and is not in CENTCOM's account.",
+   "prediction": "CENTCOM's next statement on the crash cause will show whether Washington calls it equipment failure or hostile action.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+    "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
+    "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+    "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+    "https://www.al-monitor.com/originals/2026/12/us-f-16-pilot-good-condition-after-fighter-downed-near-iran-us-military-says",
+    "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 8,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 8,
+    "east_asia": 4,
+    "south_asia": 3,
+    "western": 2,
+    "russian_state": 1
+   },
+   "coverage_outlets": 15,
+   "signal_terms": [
+    "Strait of Hormuz",
+    "CENTCOM",
+    "Iran",
+    "F-16"
+   ]
+  },
+  {
+   "story_title": "Five killed at Russian nuclear research center; officials say no radiation threat",
+   "why_important": "Five people died in a fire at Sarov, Russia's main nuclear weapons research center. Officials say radiation is normal and the site was not part of the nuclear cycle. The secrecy leaves open how bad the damage was.",
+   "what_overlooked": "Experts say the fire is not like Chernobyl, but they still question the official account, DW reports.",
+   "prediction": "Sarov officials or Russia's nuclear agency will issue a detailed account, and site details would clarify radiation risk.",
+   "impact_score": 7,
+   "sources": [
+    "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
+    "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+    "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
+    "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.82,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "russian_exile": 3,
+    "south_asia": 1,
+    "western": 3,
+    "east_asia": 2,
+    "african": 1,
+    "middle_east_state": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Sarov",
+    "Nizhny Novgorod",
+    "Russian nuclear center"
+   ]
+  },
+  {
+   "story_title": "Separatists take foreign hostages at Barrick mine in Pakistan",
+   "why_important": "Armed fighters took foreign workers hostage at the Reko Diq copper-gold mine in Balochistan. At least two Australians are among them, and armed officers are trying to free the captives. The attack hits a flagship foreign investment project in Pakistan's poorest, most unstable province.",
+   "what_overlooked": "Balochistan's government blamed 'Indian proxy' militants; India has not responded, and the claim has no outside proof yet.",
+   "prediction": "Police and troops' next statement on the hostage rescue will show whether the attackers' demands were about power or money.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-rdf",
+    "https://www.dawn.com/news/2049174/terrorists-attack-reko-diq-mining-camp-take-people-hostage-govt",
+    "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+    "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "indo_pacific",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 1,
+    "south_asia": 6,
+    "middle_east": 1,
+    "east_asia": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Reko Diq",
+    "Balochistan",
+    "Barrick Mining",
+    "Chagai"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Cuba condemned an airspace violation after a small plane dropped leaflets over Havana calling for political freedoms; the US denied involvement.",
+   "region": "americas",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-denies-involvement-as-cuba-slams-airspace-violation-after-plane-over-havana-scatters-independence-pamphlets-101796417778573.html"
+  },
+  {
+   "text": "Four children were among at least 23 sub-Saharan migrants who died after their boat sank off Tunisia.",
+   "region": "africa",
+   "url": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece"
+  },
+  {
+   "text": "Trump said he does not expect Putin at the G20 summit in Florida and expects Russia to send a senior official instead.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/"
+  },
+  {
+   "text": "A nine-month-old died of hypothermia in Khan Younis as the UN chief urged Israel to ease aid for Gaza’s flooded camps.",
+   "region": "middle_east",
+   "url": "https://www.euronews.com/2026/12/04/un-chief-urges-israel-to-lift-aid-barriers-as-winter-storms-batter-gazas-tent-camps"
+  },
+  {
+   "text": "Amnesty International urged Indonesia to prevent more deaths after at least 38 people were killed in clashes in Papua on Dec. 2.",
+   "region": "indo_pacific",
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/indonesia-authorities-must-urgently-act-to-prevent-escalation-of-deadly-clashes-in-papua/"
+  },
+  {
+   "text": "Trump named UN Ambassador Mike Waltz as White House press secretary, starting Jan. 1, after the post sat largely vacant.",
+   "region": "americas",
+   "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+  }
+ ],
+ "big_number": {
+  "value": "570",
+  "context": "Suspected meningitis cases in Gaza since mid-October, the WHO says, as temperatures fall and the humanitarian situation worsens.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1168934"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW",
+     "Financial Times"
+    ],
+    "article_count": 2,
+    "framing": "Treats the cause as unclear—shot down or mechanical—and stresses the rescue without assigning responsibility to Iran.",
+    "quote": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Japan Times",
+     "The Korea Times"
+    ],
+    "article_count": 4,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times",
+     "The Hindu",
+     "Times of India"
+    ],
+    "article_count": 3,
+    "framing": "Highlights possible hostile fire as cause while stressing the U.S. rescue and continuing investigation.",
+    "quote": "Initial assessments suggest the crash may have been caused by hostile fire or mechanical failure.",
+    "quote_outlet": "Times of India",
+    "quote_url": "https://timesofindia.indiatimes.com/world/middle-east/watch-fireball-in-sky-as-us-f-16-jet-crashes-over-hormuz-trump-confirms/articleshow/136468679.cms",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor",
+     "Middle East Eye"
+    ],
+    "article_count": 8,
+    "framing": "Centers on suspected Iranian missile responsibility citing Pentagon belief while noting Trump’s account of the pilot’s rescue.",
+    "quote": "Trump says F-16 pilot in 'great shape' as Pentagon 'believes' Iranian missile downed plane",
+    "quote_outlet": "Middle East Eye",
+    "quote_url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "TASS"
+    ],
+    "article_count": 1,
+    "framing": "Highlights Trump’s suggestion the jet may have been shot down while stressing the pilot’s good condition.",
+    "quote": "The US president reiterated that the pilot \"is in good shape",
+    "quote_outlet": "TASS",
+    "quote_url": "https://tass.com/emergencies/2230031",
+    "state_affiliated": true,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 15,
+  "counts": {
+   "middle_east": 8,
+   "east_asia": 4,
+   "south_asia": 3,
+   "western": 2,
+   "russian_state": 1
+  },
+  "blindspot": "Israel’s military says it killed six armed men in a southern Syria buffer zone and is investigating whether the cell was tied to Iran or Islamic State. The incident could raise cross-border security tensions involving Iran and militants.",
+  "blindspot_url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
+  "blindspot_outlets": [
+   "Al-Monitor",
+   "Anadolu Agency",
+   "Haaretz",
+   "Hindustan Times",
+   "The Straits Times"
+  ]
+ },
+ "signals": [
+  {
+   "text": "Polymarket puts \"Strait of Hormuz traffic returns to normal by December 31?\" at 2%.",
+   "url": "https://polymarket.com/market/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+   "source": "Polymarket"
+  }
+ ],
+ "developing": [
+  {
+   "storyline": "Jensen Huang",
+   "text": "Trump said he saw nothing criminal in Nvidia CEO Jensen Huang’s actions after Huang admitted chip smuggling controls had failed.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/05/nvidia-admits-control-failures-as-trump-defends-huang_6795736_4.html"
+  },
+  {
+   "storyline": "Macron-Burnham",
+   "text": "Russian state TV threatened France and Britain with nuclear annihilation over a fake Macron-Burnham transcript.",
+   "region": "europe",
+   "url": "https://meduza.io/en/feature/2026/12/04/a-fake-transcript-had-macron-and-burnham-plotting-to-blockade-kaliningrad-and-crimea-now-russian-state-tv-is-threatening-france-and-britain-with-nuclear-annihilation"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 9.82,
+   "avg_sentence_words": 15.0,
+   "fragment_share": 0.0,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 8.58,
+   "rewrite_avg_sentence_words": 15.7,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'jensen huang'): Trump said he saw nothing criminal in Nvidia CEO Jensen Huang’s action",
+   "Quick hit moved to DEVELOPING (running storyline 'macron-burnham'): Russian state TV threatened France and Britain with nuclear annihilati"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13048,
+  "analysis_output_tokens": 29895,
+  "analysis_cost_usd": 0.02444,
+  "analysis_seconds": 120.2,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00486,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 79,
+   "collected": 1552,
+   "after_dedup": 1510,
+   "events": 284,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 6,
+   "developing": 2,
+   "seconds": 457
+  }
+ }
+}
