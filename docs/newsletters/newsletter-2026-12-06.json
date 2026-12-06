@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-06",
+ "title": "Geopolitical Daily",
+ "email_subject": "Five tankers burn at the world's oil gateway",
+ "preheader": "Iran says the tankers used off-limits routes; no navy has confirmed the blasts.",
+ "intro_text": "Good morning. It's Sunday, December 06, 2026 — the 2 stories that matter most today, plus 1 update on stories you're following and 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Iran says five tankers were struck and set on fire in the Strait of Hormuz",
+   "why_important": "Iran's Revolutionary Guards said explosions hit five tankers and set them on fire in the Strait of Hormuz. The Guards accused the vessels of using off-limits routes with tracking systems off. Tehran has kept the strait largely closed for about ten months of war. New strikes there threaten oil shipments the world economy depends on.",
+   "what_overlooked": "Iran did not name the vessels or say what caused the explosions. No outside navy confirmed them, and Iran's state-run Tehran Times said the Guards seized a US unmanned craft.",
+   "prediction": "Oil futures and war-risk insurance rates for Hormuz tankers over the next three days would show whether traders expect the strait to tighten.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz",
+    "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+    "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 2,
+    "western": 1,
+    "south_asia": 1,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Strait of Hormuz",
+    "Iran",
+    "IRGC",
+    "oil tankers"
+   ]
+  },
+  {
+   "story_title": "MI6 chief says Russia has lost more than 600,000 troops in Ukraine",
+   "why_important": "Britain's foreign intelligence chief, Blaise Metreweli, gave casualty figures in a rare public speech in Doha. She said Russia has suffered over 1.6 million casualties in Ukraine, including more than 600,000 killed. She also said conflict with Russia is not inevitable and warned that AI poses catastrophic risks.",
+   "what_overlooked": "The casualty count is a British intelligence estimate, not an independent tally, and Moscow has not responded. Metreweli also called Russia's Macron-Burnham transcript a fake.",
+   "prediction": "Whether Moscow's defense or foreign ministry publicly rejects the 600,000 figure within three days would show how it handles the claim.",
+   "impact_score": 6,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/uk-mi6-spy-chief-warns-ai-peril-says-conflict-russia-not-inexorable",
+    "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 4,
+   "scope_score": 7,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 6,
+   "confidence": 0.78,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 3,
+    "south_asia": 2,
+    "western": 2,
+    "ukrainian": 1,
+    "east_asia": 3,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "MI6",
+    "Blaise Metreweli",
+    "Doha Forum",
+    "Russia"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Hezbollah's Naim Qassem vowed protests against Lebanon's government 'indefinitely,' as Beirut said over 80 soldiers and security officers were hurt in five days of clashes.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+  },
+  {
+   "text": "Defense Secretary Pete Hegseth urged Congress to approve Trump's $1.5 trillion military budget as lawmakers weigh a deal to avoid a shutdown next week.",
+   "region": "americas",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-defense-chief-presses-massive-pentagon-spending-boost"
+  },
+  {
+   "text": "Pro-government protesters threw stones at Venezuelan opposition leader María Corina Machado's convoy during a pilgrimage in Guanare; her press union said no one was hurt.",
+   "region": "americas",
+   "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/venezuela-opposition-chief-convoy-attacked/"
+  },
+  {
+   "text": "Sri Lanka's police arrested 120 people in a Chinese-backed crackdown on transnational scam centers, acting on information from Chinese investigators.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown/article71783132.ece"
+  },
+  {
+   "text": "French police used tear gas and made arrests in Vannes as protesters rallied against banquets they say promote far-right ideas.",
+   "region": "europe",
+   "url": "https://www.straitstimes.com/world/europe/france-protesters-rally-against-banquets-they-view-as-far-right-events"
+  },
+  {
+   "text": "More than 1,000 demonstrators marched in Rome against Italy's new anti-Semitism law, waving Palestinian flags, Al Jazeera reported.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/politics/article/2026/12/05/what-s-behind-the-french-canon-banquets-accused-of-being-a-trojan-horse-for-the-far-right_6796033_5.html"
+  },
+  {
+   "text": "Madagascar issued an arrest warrant for former president Andry Rajoelina over allegations he helped Iran acquire five Boeing 767s despite sanctions, CGTN reported.",
+   "region": "africa",
+   "url": "https://thediplomat.com/2026/12/from-sex-selection-to-state-security-chinas-blood-smuggling-crackdown/"
+  },
+  {
+   "text": "China's customs broke up a ring that sent blood samples overseas for fetal sex testing, a crackdown The Diplomat links to state security concerns.",
+   "region": "indo_pacific",
+   "url": "https://thediplomat.com/2026/12/from-sex-selection-to-state-security-chinas-blood-smuggling-crackdown/"
+  }
+ ],
+ "big_number": {
+  "value": "1.1 million",
+  "context": "Registered voters in Gambia's presidential election, where incumbent Adama Barrow seeks a third term and voters drop marbles into metal drums.",
+  "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW"
+    ],
+    "article_count": 1,
+    "framing": "Treats Iran's wartime closure of Hormuz as context, stressing reduced tanker traffic since US and Israel's war.",
+    "quote": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Times of India"
+    ],
+    "article_count": 1,
+    "framing": "Frames the blasts as an Iranian claim amid rising tensions, stressing unauthorized routes and unexplained causes.",
+    "quote": "The tankers were reportedly transferring crude oil through unauthorized routes while their tracking systems were switched off.",
+    "quote_outlet": "Times of India",
+    "quote_url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera",
+     "Middle East Eye"
+    ],
+    "article_count": 2,
+    "framing": "Treats IRGC claims of illicit crude transport via unauthorized routes as the incident’s core explanation.",
+    "quote": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Tehran Times"
+    ],
+    "article_count": 1,
+    "framing": "Frames events as Iran’s maritime enforcement against smuggling and rule-breaking vessels, including a US unmanned craft.",
+    "quote": "Iranian forces have reported a series of maritime security operations in and around the Strait of Hormuz",
+    "quote_outlet": "Tehran Times",
+    "quote_url": "https://www.tehrantimes.com/news/532855/Iran-steps-up-maritime-enforcement-seizes-smuggling-vessels",
+    "state_affiliated": true,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 5,
+  "counts": {
+   "middle_east": 2,
+   "western": 1,
+   "south_asia": 1,
+   "middle_east_state": 1
+  },
+  "blindspot": "The U.S. government opened an audit of the H-1B and PERM visa programs to detect fraud. The review could affect foreign professionals and employers who rely on U.S. work visas.",
+  "blindspot_url": "https://www.thehindu.com/news/international/us-launches-audit-of-h-1b-visa-perm-programmes-to-weed-out-fraud/article71783018.ece",
+  "blindspot_outlets": [
+   "Hindustan Times",
+   "NDTV",
+   "The Hindu"
+  ]
+ },
+ "signals": [
+  {
+   "text": "Polymarket puts \"Strait of Hormuz traffic returns to normal by December 31?\" at 2%.",
+   "url": "https://polymarket.com/market/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+   "source": "Polymarket"
+  }
+ ],
+ "developing": [
+  {
+   "storyline": "Balochistan",
+   "text": "Eight civilians killed at Pakistan's Reko Diq mine, including three foreigners.",
+   "region": "indo_pacific",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 9.95,
+   "avg_sentence_words": 16.6,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.23,
+   "rewrite_avg_sentence_words": 15.2,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Story demoted to DEVELOPING (running storyline 'balochistan'): Eight civilians killed at Pakistan's Reko Diq mine, including three foreigners"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 25236,
+  "analysis_output_tokens": 70013,
+  "analysis_cost_usd": 0.04935,
+  "analysis_seconds": 383.6,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00431,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 70,
+   "collected": 1134,
+   "after_dedup": 1097,
+   "events": 191,
+   "prompt_articles": 60,
+   "stories": 2,
+   "quick_hits": 8,
+   "developing": 1,
+   "seconds": 612
+  }
+ }
+}
