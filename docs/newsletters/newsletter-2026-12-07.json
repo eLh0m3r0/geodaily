@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-07",
+ "title": "Geopolitical Daily",
+ "email_subject": "Netanyahu's rival forms a government",
+ "preheader": "A confidence vote in parliament will decide whether he can unseat Benjamin Netanyahu.",
+ "intro_text": "Good morning. It's Monday, December 07, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Eisenkot says he has formed a government to replace Netanyahu",
+   "why_important": "Gadi Eisenkot, a former army chief, told Israel's president he has formed a coalition to replace Benjamin Netanyahu. Parliament will hold a confidence vote on whether Israel shifts policy on Palestinians and the wider region.",
+   "what_overlooked": "The coalition includes moderate, right-wing and left-wing parties. Its Gaza and Iran policy may depend on fragile party deals, and no vote date is set.",
+   "prediction": "Israel's parliament schedules and holds a confidence vote within days; if Eisenkot wins, Netanyahu's far-right partners lose power.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.foreignaffairs.com/israel/eisenkot-doctrine",
+    "https://www.lemonde.fr/en/international/article/2026/12/06/israel-s-eisenkot-says-has-formed-government-to-unseat-netanyahu_6796759_4.html",
+    "https://www.middleeasteye.net/news/israeli-opposition-leader-eisenkot-announces-new-government",
+    "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 9,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "western": 16,
+    "middle_east": 25,
+    "south_asia": 11,
+    "east_asia": 6,
+    "chinese_state": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 26,
+   "signal_terms": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Israel",
+    "Knesset"
+   ]
+  },
+  {
+   "story_title": "Houthi drone hits Riyadh skyscraper and Red Sea power plant",
+   "why_important": "A Houthi drone struck the Faisaliah Tower in central Riyadh and a power plant on Farasan Island. It was the fifth Houthi strike on a Saudi office tower since November, showing the Yemen war is growing worse.",
+   "what_overlooked": "Saudi civil defense reported limited damage and no injuries, but the strike hit a landmark in the capital's business district. The Houthis said the strike was a response to Saudi-led coalition actions.",
+   "prediction": "Saudi Arabia launches airstrikes on Houthi targets in Yemen within 72 hours in response, or the coalition changes air defenses around Riyadh.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+    "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+    "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+    "https://www.scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "non_state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 2,
+    "south_asia": 3,
+    "western": 2,
+    "east_asia": 3,
+    "russian_state": 4
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Houthis",
+    "Riyadh",
+    "Faisaliah Tower",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "story_title": "Nigeria Plateau attacks kill at least 98, community leader says",
+   "why_important": "Attacks on villages in Plateau State, central Nigeria, killed at least 98 people, a local leader said. That is up from an initial toll of 80, and the violence is part of long-running clashes over land and resources.",
+   "what_overlooked": "The attacks mainly hit Christian villages, local officials said, raising fears of revenge attacks between religious groups. No arrests have been announced, and police have not opened a full inquiry.",
+   "prediction": "Nigeria's government sends extra forces to Plateau State and announces a new campaign against the attackers within 72 hours.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.thehindu.com/news/international/nigeria-plateau-attack-death-toll-rises-to-80-says-local-official/article71783888.ece",
+    "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf",
+    "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "africa",
+   "actor_type": "non_state",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 2,
+    "western": 3,
+    "middle_east": 1,
+    "east_asia": 1,
+    "african": 2
+   },
+   "coverage_outlets": 9,
+   "signal_terms": [
+    "Plateau State",
+    "Nigeria",
+    "Barkin Ladi",
+    "bandits"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Gambia's President Adama Barrow won a third term with about 39% of the vote, defeating six challengers despite criticism of his broken term-limit pledge.",
+   "region": "africa",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-06-gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/"
+  },
+  {
+   "text": "Iran's police chief said women can apply for motorcycle licenses for the first time, starting December 22, but must wear the hijab.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-launches-long-delayed-motorcycle-licensing-scheme-women"
+  },
+  {
+   "text": "Malaysia's transport ministry said the undersea search for missing Flight MH370 resumed, with 60 days of scanning over a cumulative period.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/search-for-missing-mh370-plane-resumes-families-say/article71783266.ece"
+  },
+  {
+   "text": "Ukraine's President Volodymyr Zelensky arrived in Britain to meet Prime Minister Andy Burnham and strengthen defense cooperation, including pilot training.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/06/zelensky-in-uk-for-visit-aimed-at-strengthening-cooperation_6796726_4.html"
+  },
+  {
+   "text": "Israel killed Nafiz Sobahe, the new chief of Hamas's armed wing, in a Gaza strike that also killed two children, Palestinian officials said.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-kills-hamas-military-chief-gaza"
+  },
+  {
+   "text": "A U.S. Department of Justice aircraft made an unannounced one-hour stop at Moscow's Vnukovo airport, according to flight tracking data.",
+   "region": "europe",
+   "url": "https://www.themoscowtimes.com/2026/12/06/u-s-registered-government-plane-leaves-moscow-after-brief-stop-a812462"
+  },
+  {
+   "text": "U.S. Senate Democratic leader Chuck Schumer said he will not seek re-election in 2028, ending a nearly five-decade congressional career.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/07/us-senate-democrat-leader-schumer-to-retire-in-2029_6796957_4.html"
+  },
+  {
+   "text": "Ukraine's President Volodymyr Zelensky said Trump has not invited him to the G20 in Miami and asked whether Trump or Putin is 'boss'.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin"
+  }
+ ],
+ "big_number": {
+  "value": "23 hours",
+  "context": "U.S. stock exchanges began 23-hour trading in Asia, extending Wall Street access overnight for the first time.",
+  "url": "https://www.dailymaverick.co.za/article/2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW",
+     "Foreign Affairs",
+     "Le Monde"
+    ],
+    "article_count": 16,
+    "framing": "Eisenkot's military background and national-security doctrine are central, framing his rise around strategic continuity and policy consequences.",
+    "quote": "A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Japan Times"
+    ],
+    "article_count": 6,
+    "framing": "Frames Eisenkot's rise as a personal contrast to Netanyahu: humble security hawk versus veteran establishment politician.",
+    "quote": "The son of Moroccan Jewish immigrants, Eisenkot differs greatly from the Tel Aviv-born, telegenic and English-fluent Netanyahu.",
+    "quote_outlet": "The Japan Times",
+    "quote_url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "chinese_state",
+    "outlets": [
+     "CGTN"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": true,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "The Hindu"
+    ],
+    "article_count": 11,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor",
+     "Haaretz",
+     "Middle East Eye"
+    ],
+    "article_count": 25,
+    "framing": "Frames Eisenkot's incomplete coalition as a necessary risk to remove Netanyahu, stressing urgency over procedural certainty.",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "RT"
+    ],
+    "article_count": 1,
+    "framing": "Presents Netanyahu as facing ouster, stressing Eisenkot's minority government and the prospect of replacing the veteran leader.",
+    "quote": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government that could replace Benjamin Netanyahu",
+    "quote_outlet": "RT",
+    "quote_url": "https://rt-english.com/news/649756-eisenkot-forms-government-replace-netanyahu/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "state_affiliated": true,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 26,
+  "counts": {
+   "western": 16,
+   "middle_east": 25,
+   "south_asia": 11,
+   "east_asia": 6,
+   "chinese_state": 1,
+   "russian_state": 1
+  },
+  "blindspot": "Brazil's Supreme Court backed a law that may reduce sentences for crimes against democracy, potentially cutting former President Jair Bolsonaro's prison time. The decision matters beyond Brazil because it tests how democracies punish attacks on their own institutions.",
+  "blindspot_url": "https://www.straitstimes.com/world/majority-of-brazils-top-court-backs-law-that-could-reduce-ex-president-bolsonaros-prison-term",
+  "blindspot_outlets": [
+   "Al Jazeera",
+   "Hindustan Times",
+   "South China Morning Post",
+   "The Japan Times",
+   "The Straits Times"
+  ]
+ },
+ "signals": [
+  {
+   "text": "Polymarket puts \"Will Benjamin Netanyahu be the next Prime Minister of Israel?\" at 6%.",
+   "url": "https://polymarket.com/market/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+   "source": "Polymarket"
+  }
+ ],
+ "developing": [],
+ "meta": {
+  "readability": {
+   "grade": 11.47,
+   "avg_sentence_words": 16.2,
+   "fragment_share": 0.07,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 10.61,
+   "rewrite_avg_sentence_words": 16.8,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13193,
+  "analysis_output_tokens": 35006,
+  "analysis_cost_usd": 0.01587,
+  "analysis_seconds": 334.8,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00364,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 66,
+   "collected": 1212,
+   "after_dedup": 1171,
+   "events": 208,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 8,
+   "developing": 0,
+   "seconds": 617
+  }
+ }
+}

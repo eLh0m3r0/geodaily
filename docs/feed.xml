@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Sun, 06 Dec 2026 06:21:17 GMT</pubDate>
-        <lastBuildDate>Sun, 06 Dec 2026 06:21:17 GMT</lastBuildDate>
+        <pubDate>Mon, 07 Dec 2026 06:21:25 GMT</pubDate>
+        <lastBuildDate>Mon, 07 Dec 2026 06:21:25 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,19 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 07, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-07.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Monday, December 07, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Eisenkot says he has formed a government to replace Netanyahu</strong>: Gadi Eisenkot, a former army chief, told Israel's president he has formed a coalition to replace Benjamin Netanyahu. Parliament will hold a confidence vote on whether Israel shifts policy on Palestini...</li></ul><p><em>Published: December 07, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261207</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Middle East]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-07.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 06, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-06.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Sunday, December 06, 2026 — the 2 stories that matter most today, plus 1 update on stories you're following and 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Iran says five tankers were struck and set on fire in the Strait of Hormuz</strong>: Iran's Revolutionary Guards said explosions hit five tankers and set them on fire in the Strait of Hormuz. The Guards accused the vessels of using off-limits routes with tracking systems off. Tehran h...</li></ul><p><em>Published: December 06, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -177,19 +190,6 @@
         <category><![CDATA[Middle East]]></category>
         <category><![CDATA[Security]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-28.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - November 27, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-27.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Friday, November 27, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Kuwait drone strike kills two Italian technicians; Iran denies role</strong>: A drone attack on a Kuwaiti air-defence site killed two Italian technicians and injured Kuwaiti and Pakistani workers. Italy and Kuwait blamed Iran, which denied involvement. It is the first fatal Ira...</li></ul><p><em>Published: November 27, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261127</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Middle East]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-11-27.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
