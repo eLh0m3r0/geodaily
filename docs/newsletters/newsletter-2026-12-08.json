@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-08",
+ "title": "Geopolitical Daily",
+ "email_subject": "Trump ties Ukraine aid to shutdown",
+ "preheader": "He vows to withdraw U.S. troops abroad if Democrats force a funding lapse.",
+ "intro_text": "Good morning. It's Tuesday, December 08, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Trump threatens Ukraine aid cuts and troop pullbacks if government shuts down",
+   "why_important": "President Trump said he will halt foreign aid and withdraw U.S. troops abroad if Democrats force a shutdown, with funding set to lapse on Dec. 12. Democrats may also try to block funding for the Iran war. The fight now puts Ukraine aid and U.S. deployments at risk.",
+   "what_overlooked": "No shutdown has begun, and Congress could still pass a short-term funding bill; Trump's threat is conditional and does not change aid by itself.",
+   "prediction": "By Friday, Congress must pass a short-term funding bill to avoid a shutdown; Ukraine aid will show whether a deal holds.",
+   "impact_score": 9,
+   "sources": [
+    "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+    "https://www.lemonde.fr/en/international/article/2026/12/08/trump-threatens-ukraine-funding-cuts-if-us-government-shuts-down_6798178_4.html",
+    "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+    "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "russian_exile": 1,
+    "western": 3,
+    "middle_east": 1,
+    "east_asia": 1,
+    "ukrainian": 1,
+    "latam": 1,
+    "south_asia": 1,
+    "russian_state": 2
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "Trump",
+    "Ukraine",
+    "Democrats",
+    "Iran war"
+   ]
+  },
+  {
+   "story_title": "Germany's AfD could take a state premiership in Tuesday vote",
+   "why_important": "Saxony-Anhalt's state parliament votes Tuesday on whether to elect AfD candidate Ulrich Siegmund as premier. Mainstream parties are backing a unified candidate to keep the far right out. If AfD wins, it would be the first far-right state leader in postwar Germany.",
+   "what_overlooked": "The AfD is three seats short of a majority, so the vote may depend on whether other parties hold their 'firewall' or abstain.",
+   "prediction": "The state parliament's vote will show whether mainstream parties can block AfD; a failed firewall would open talks for a far-right-led government.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/08/germany-on-the-brink-of-historic-vote-that-could-bring-first-far-right-regional-leader-to-power_6798046_4.html",
+    "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/",
+    "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+    "https://www.hindustantimes.com/world-news/in-a-first-since-the-nazi-era-a-far-right-party-could-govern-a-german-state-101796703713867.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "western": 4,
+    "east_asia": 3,
+    "middle_east": 2,
+    "south_asia": 1
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "Saxony-Anhalt",
+    "AfD",
+    "Ulrich Siegmund",
+    "Germany"
+   ]
+  },
+  {
+   "story_title": "Australia arrests citizen accused of spying for China",
+   "why_important": "Australian federal police arrested a 40-year-old Sydney accountant accused of collecting information for China's Ministry of State Security. Police say he targeted a pro-Hong Kong democracy activist living in Australia. The case could worsen already fragile Australia-China ties.",
+   "what_overlooked": "Police allege he hired a private investigator to collect the activist's personal details, a detail that points to hands-on surveillance rather than only cyber espionage.",
+   "prediction": "A court will decide whether to keep the suspect in custody; China's response will show if the case escalates diplomatically.",
+   "impact_score": 7,
+   "sources": [
+    "https://asia.nikkei.com/politics/international-relations/australia-arrests-citizen-on-suspicion-of-spying-for-china",
+    "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+    "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
+    "https://www.hindustantimes.com/world-news/australia-arrests-man-accused-of-spying-for-china-targeting-hong-kong-activists-101796702348730.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "informational_cyber",
+   "coverage_counts": {
+    "east_asia": 4,
+    "middle_east": 1,
+    "western": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Australia",
+    "China",
+    "Ministry of State Security",
+    "Hong Kong"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "The UN Human Rights Council condemned violence in Myanmar and called on its military government to comply with the ICJ's genocide ruling.",
+   "region": "indo_pacific",
+   "url": "https://www.straitstimes.com/world/europe/un-rights-council-calls-on-myanmar-to-comply-with-un-court"
+  },
+  {
+   "text": "Britain will ban under-16s from YouTube, X, Facebook, Instagram, TikTok and other platforms from May 26, 2027.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may"
+  },
+  {
+   "text": "China opened the Zhuhai air show with new missiles and uncrewed systems, presenting domestically developed weapons for land, sea and air.",
+   "region": "indo_pacific",
+   "url": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show"
+  },
+  {
+   "text": "New York charged two teens with murder in a Chinese chef's subway beating death; the case drew protests and demands from Beijing.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/08/teens-charged-with-murder-in-killing-of-chinese-chef-on-nyc-subway_6798079_4.html"
+  },
+  {
+   "text": "The White House used $300 million from a TikTok settlement for Trump's Washington construction projects, a move experts and lawmakers question.",
+   "region": "americas",
+   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "big_number": {
+  "value": "1,450",
+  "context": "Malaysia sent 1,450 Myanmar nationals home on navy ships, despite rights groups warning that they could face arrest or harm.",
+  "url": "https://www.hindustantimes.com/world-news/malaysia-sends-1-450-detainees-back-to-myanmar-on-navy-ships-rights-groups-warn-of-risk-101796646826288.html"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "BBC",
+     "DW",
+     "Le Monde"
+    ],
+    "article_count": 3,
+    "framing": "Frames the budget standoff as Trump’s brinkmanship threatening Ukraine aid and U.S. troop presence in Europe.",
+    "quote": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "quote_outlet": "BBC",
+    "quote_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Japan Times"
+    ],
+    "article_count": 1,
+    "framing": "Treats Trump’s brinkmanship with Democrats over federal funding as the driver of threats to troops and Ukraine aid.",
+    "quote": "The U.S. president's message is his latest attempt at brinkmanship with Democrats over funding for federal agencies.",
+    "quote_outlet": "The Japan Times",
+    "quote_url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times"
+    ],
+    "article_count": 1,
+    "framing": "Frames the warning as Democrats forcing a shutdown that would suspend aid to people who entered the US illegally.",
+    "quote": "US President Donald Trump claimed a government shutdown would suspend financial assistance for people who entered the US illegally",
+    "quote_outlet": "Hindustan Times",
+    "quote_url": "https://www.hindustantimes.com/world-news/us-news/donald-trump-warns-congress-of-troop-withdrawals-and-foreign-aid-suspension-if-lawmakers-fail-to-prevent-shutdown-101796670117385.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "Frames the budget fight around Democrats’ bid to withhold funding for the Iran war, highlighting Middle East stakes.",
+    "quote": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "TASS"
+    ],
+    "article_count": 2,
+    "framing": "Stresses U.S. threats to halt aid to Kiev and withdraw troops, blaming Democrats and Congress for the budget crisis.",
+    "quote": "Earlier, US President warned that the United States will have to reduce its military presence in Europe and halt aid to Kiev, if Congress Democrats force a shutdown",
+    "quote_outlet": "TASS",
+    "quote_url": "https://tass.com/world/2230947",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "Meduza"
+    ],
+    "article_count": 1,
+    "framing": "Reports Trump’s Truth Social vow to halt foreign aid and pull troops if Democrats force a shutdown.",
+    "quote": "President Donald Trump vowed in a post on his Truth Social platform to halt foreign aid and withdraw U.S. troops from other countries if “the Democrats force a Shutdown.”",
+    "quote_outlet": "Meduza",
+    "quote_url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "Highlights Trump’s threat to Ukraine aid and U.S. troops in Europe as leverage in the Democrats’ shutdown standoff.",
+    "quote": "Donald Trump threatens to withdraw US troops from Europe and end aid to Ukraine if Democrats force a government shutdown.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066550/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "latam",
+    "outlets": [
+     "El País"
+    ],
+    "article_count": 1,
+    "framing": "Frames the standoff around the administration’s push for a bigger Pentagon budget and lawmakers’ Friday deadline.",
+    "quote": "The federal administration wants to approve a bigger budget for the Pentagon.",
+    "quote_outlet": "El País",
+    "quote_url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 10,
+  "counts": {
+   "russian_exile": 1,
+   "western": 3,
+   "middle_east": 1,
+   "east_asia": 1,
+   "ukrainian": 1,
+   "latam": 1,
+   "south_asia": 1,
+   "russian_state": 2
+  },
+  "blindspot": "A cyberattack breached the U.S. State Department’s SHIFTS payment tool, forcing its shutdown after the incident affected embassy payments. It matters beyond Washington because it disrupted diplomatic finance and raised concerns about government cyber defenses.",
+  "blindspot_url": "https://www.straitstimes.com/world/united-states/us-state-department-payment-tool-shifts-breached-in-hack-nbc-news",
+  "blindspot_outlets": [
+   "CNA",
+   "Hindustan Times",
+   "NDTV",
+   "The Hindu",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Diplomat",
+   "text": "The ICC's 125 member states unanimously approved a resolution on diplomatic contacts with the US as they try to delay or soften sanctions.",
+   "region": "global",
+   "url": "https://www.al-monitor.com/originals/2026/12/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions"
+  },
+  {
+   "storyline": "Gadi Eisenkot",
+   "text": "Israel's Knesset is not expected to hold a confidence vote on Gadi Eisenkot's new government before Thursday, under a seven-day deadline.",
+   "region": "middle_east",
+   "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/eisenkot-government-not-expected-to-be-sworn-in-before-thursday/000001a2-4fd7-dd6d-adb6-6fffbb700000"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 8.78,
+   "avg_sentence_words": 17.6,
+   "fragment_share": 0.0,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-05 story 'US F-16 goes down near Strait of Hormuz; pilot res'): The US military said another American aircraft mistakenly downed the F",
+   "Quick hit moved to DEVELOPING (running storyline 'diplomat'): The ICC's 125 member states unanimously approved a resolution on diplo",
+   "Quick hit moved to DEVELOPING (running storyline 'gadi eisenkot'): Israel's Knesset is not expected to hold a confidence vote on Gadi Eis"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11834,
+  "analysis_output_tokens": 17714,
+  "analysis_cost_usd": 0.02481,
+  "analysis_seconds": 48.4,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.01084,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 78,
+   "collected": 1591,
+   "after_dedup": 1541,
+   "events": 307,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 2,
+   "seconds": 284
+  }
+ }
+}
