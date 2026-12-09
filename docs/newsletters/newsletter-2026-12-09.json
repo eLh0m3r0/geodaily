@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-09",
+ "title": "Geopolitical Daily",
+ "email_subject": "Afghanistan hits Pakistan spy site",
+ "preheader": "The strike killed or wounded 24, Afghanistan says, as AfD takes power in Germany.",
+ "intro_text": "Good morning. It's Wednesday, December 09, 2026 — the 2 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Afghanistan says retaliatory strikes hit Pakistan intelligence site",
+   "why_important": "Afghanistan's defense ministry said its forces launched airstrikes in Pakistan's Balochistan province late Tuesday. It said the strikes hit a site tied to Pakistan's ISI spy agency. It said they killed or wounded 24 Pakistani spies and soldiers. Afghanistan called the attack a response to Pakistani strikes on its land, raising the risk of wider conflict between the neighbors.",
+   "what_overlooked": "Pakistan's army reported four soldiers killed in a separate border exchange in Kurram. It has not confirmed Afghanistan's claim of 24 casualties.",
+   "prediction": "Pakistan's army will respond within 72 hours, or its silence will suggest both sides are trying to contain the exchange.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/09/afghanistan-says-its-forces-carried-out-strikes-on-pakistan_6798838_4.html",
+    "https://www.al-monitor.com/originals/2026/12/afghanistan-says-retaliatory-strikes-pakistan-intelligence-site-killed-or-wounded",
+    "https://www.dawn.com/news/2049883/4-soldiers-martyred-in-exchange-of-fire-with-terrorists-along-pak-afghan-border-in-kurram-ispr"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "central_asia",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 5,
+    "middle_east": 1,
+    "south_asia": 5,
+    "east_asia": 1
+   },
+   "coverage_outlets": 12,
+   "signal_terms": [
+    "Afghanistan",
+    "Pakistan",
+    "Balochistan",
+    "Inter-Services Intelligence"
+   ]
+  },
+  {
+   "story_title": "Germany's AfD takes power in a state for first time since WWII",
+   "why_important": "Saxony-Anhalt's parliament elected Ulrich Siegmund, a 36-year-old AfD lawmaker, as state premier on Tuesday. It is the first time a far-right party will lead a German state since the Nazi era. The vote ends Germany's postwar effort to block far-right power and pressures Chancellor Friedrich Merz's coalition.",
+   "what_overlooked": "Siegmund won after a secret ballot, meaning at least five lawmakers from other parties voted for him despite the barrier.",
+   "prediction": "Other state parliaments will face similar AfD bids. A test vote in Thuringia or Saxony within months will show whether the barrier holds.",
+   "impact_score": 8,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+    "https://meduza.io/en/news/2026/12/08/germany-s-far-right-afd-takes-power-in-a-state-for-the-first-time-in-postwar-history-as-ulrich-siegmund-is-elected-leader-of-saxony-anhalt",
+    "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 9,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "western": 7,
+    "russian_exile": 1,
+    "south_asia": 3,
+    "east_asia": 4,
+    "african": 1,
+    "middle_east": 2,
+    "latam": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 15,
+   "signal_terms": [
+    "AfD",
+    "Saxony-Anhalt",
+    "Ulrich Siegmund",
+    "Germany"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "The US Senate narrowly rejected a resolution that would have blocked Trump's civilian nuclear cooperation deal with Saudi Arabia.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-senate-narrowly-rejects-bid-stop-trumps-saudi-nuclear-deal"
+  },
+  {
+   "text": "Nigeria's President Bola Tinubu signed a constitutional amendment letting states create their own police forces, ending decades of federal control.",
+   "region": "africa",
+   "url": "https://www.premiumtimesng.com/news/more-news/931148-pbat-door-to-door-commends-tinubu-says-state-police-signposts-true-federalism.html"
+  },
+  {
+   "text": "Kenya's High Court voided a $2.45 billion US health agreement, ruling that the government broke public participation and data protection rules.",
+   "region": "africa",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "Congressional negotiators dropped provisions from the US defense bill that would have deepened military and intelligence ties with Israel, The Washington Post reported.",
+   "region": "middle_east",
+   "url": "https://www.haaretz.com/us-news/2026-12-08/ty-article/.premium/congress-set-to-drop-u-s-israel-military-integration-from-pentagon-bill/000001a2-577d-d148-a9b7-d7ffcba30000"
+  },
+  {
+   "text": "US Representative Alexandria Ocasio-Cortez said she will run for the Senate in 2028 and ruled out a presidential bid.",
+   "region": "americas",
+   "url": "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html"
+  },
+  {
+   "text": "White House communications director Steven Cheung will leave in early 2027 after a decade with President Trump, Trump said.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/trump-s-communications-chief-announces-he-is-leaving-white-house_6798938_4.html"
+  }
+ ],
+ "big_number": {
+  "value": "€395 billion",
+  "context": "The EU is discussing a crisis fund of €395 billion to keep Ukraine funded from 2028 to 2034.",
+  "url": "https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Le Monde",
+     "The Conversation",
+     "The Diplomat"
+    ],
+    "article_count": 5,
+    "framing": "Frames the conflict through Afghan retaliation claims and Baloch grievances, blaming Pakistani security and development failures.",
+    "quote": "The Baloch insurgency is rooted in a complaint Balochistan has carried for decades: the province is Pakistan’s largest by territory and richest in natural resources, yet still its poorest.",
+    "quote_outlet": "The Conversation",
+    "quote_url": "https://theconversation.com/how-the-balochistan-insurgency-reached-a-canadian-backed-mine-298457",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "The Express Tribune",
+     "The Hindu"
+    ],
+    "article_count": 5,
+    "framing": "Frames cross-border violence as terrorism against states, blaming militant groups and stressing official security responses.",
+    "quote": "Eleven terrorists of Fitna al Khawarij were also killed during the engagement, Inter-Services Public Relations (ISPR) said in a statement.",
+    "quote_outlet": "Dawn",
+    "quote_url": "https://www.dawn.com/news/2049883/4-soldiers-martyred-in-exchange-of-fire-with-terrorists-along-pak-afghan-border-in-kurram-ispr",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 12,
+  "counts": {
+   "western": 5,
+   "middle_east": 1,
+   "south_asia": 5,
+   "east_asia": 1
+  },
+  "blindspot": "A new report says Israel has weaponized humanitarian aid in Gaza, forcing aid groups to choose between letting people die and enabling abuses. It matters outside the region because it raises questions about using aid as a weapon of war.",
+  "blindspot_url": "https://www.thenewhumanitarian.org/analysis/2026/12/08/new-report-details-israels-weaponisation-humanitarian-aid-gaza",
+  "blindspot_outlets": [
+   "Egypt Independent",
+   "Mail & Guardian",
+   "The New Humanitarian"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Houthis",
+   "text": "Houthi strike damages Riyadh's Kingdom Tower and injures 13.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh"
+  },
+  {
+   "storyline": "Flight",
+   "text": "A US Justice Department plane made a second unannounced trip to Moscow in three days, according to flight-tracking reports.",
+   "region": "europe",
+   "url": "https://www.themoscowtimes.com/2026/12/08/u-s-government-plane-makes-second-unannounced-trip-to-russia-a812471"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 12.26,
+   "avg_sentence_words": 18.9,
+   "fragment_share": 0.0,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 9.13,
+   "rewrite_avg_sentence_words": 14.4,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-04 story 'Nvidia CEO tells Senate that its chips were smuggl'): The US Justice Department charged Chinese national Shuwei Shao with di",
+   "Story demoted to DEVELOPING (running storyline 'houthis'): Houthi strike damages Riyadh's Kingdom Tower and injures 13",
+   "Quick hit moved to DEVELOPING (running storyline 'flight'): A US Justice Department plane made a second unannounced trip to Moscow"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13569,
+  "analysis_output_tokens": 36913,
+  "analysis_cost_usd": 0.0289,
+  "analysis_seconds": 281.6,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00273,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 77,
+   "collected": 1681,
+   "after_dedup": 1627,
+   "events": 311,
+   "prompt_articles": 60,
+   "stories": 2,
+   "quick_hits": 6,
+   "developing": 2,
+   "seconds": 613
+  }
+ }
+}
