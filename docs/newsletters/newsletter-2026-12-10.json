@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-10",
+ "title": "Geopolitical Daily",
+ "email_subject": "FBI chief's secret Moscow trip revealed",
+ "preheader": "Kash Patel reportedly met Russia's FSB chief as mystery flights raise questions.",
+ "intro_text": "Good morning. It's Thursday, December 10, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "FBI director made secret Moscow trip, Axios reports",
+   "why_important": "FBI Director Kash Patel reportedly met Russia’s FSB chief in Moscow on Dec. 6. It was a secret contact between senior US and Russian security officials. The trip follows recent mystery US government flights to Moscow. It raises questions about hidden channels between Washington and Moscow.",
+   "what_overlooked": "FBI would not confirm the trip or whom Patel met, so key details rest on Axios’s unnamed sources. Russia’s spy chief separately said his talks with Western intelligence officials were unrelated to the mystery flights.",
+   "prediction": "Within 72 hours, the White House or FBI should confirm or deny the Moscow meeting; silence would suggest a deliberate secret channel.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.themoscowtimes.com/2026/12/09/naryshkin-says-talks-with-western-intelligence-officials-were-unrelated-to-a812485",
+    "https://www.japantimes.co.jp/news/2026/12/10/world/politics/fbi-director-russia-visit/",
+    "https://www.pravda.com.ua/eng/news/2026/12/09/8066974/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 9,
+   "credibility_score": 7,
+   "impact_dimension_score": 9,
+   "confidence": 0.8,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "russian_exile": 3,
+    "east_asia": 3,
+    "ukrainian": 1,
+    "south_asia": 2,
+    "russian_state": 5
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "Kash Patel",
+    "Moscow",
+    "FSB",
+    "Alexander Bortnikov"
+   ]
+  },
+  {
+   "story_title": "US Fed raises rates again despite Trump pressure",
+   "why_important": "The Federal Reserve raised its benchmark interest rate to 4%–4.25%, citing high inflation, and projected more increases in 2027. The unanimous vote defies President Trump, who says the Fed is trying to 'kill' the economy. Higher US rates affect global borrowing and currencies.",
+   "what_overlooked": "The Fed chair, Trump's own pick, called inflation 'too high' while backing the rate increase. The disagreement is not simply Trump versus the central bank.",
+   "prediction": "The next Fed statement and its 2027 rate projections will show whether it keeps raising rates even as Trump attacks it.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/economy/article/2026/12/09/us-fed-raises-interest-rates-again-in-defiance-of-intense-trump-pressure_6799894_19.html",
+    "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.95,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "western": 2,
+    "south_asia": 3,
+    "east_asia": 2,
+    "latam": 1
+   },
+   "coverage_outlets": 8,
+   "signal_terms": [
+    "Federal Reserve",
+    "FOMC",
+    "Donald Trump"
+   ]
+  },
+  {
+   "story_title": "Colombia's president says drone attack targeted his helicopter",
+   "why_important": "President Abelardo de la Espriella said a drone struck near his helicopter in Nariño. The strike killed a woman and injured another person. A separate drone attack in El Tarra killed three and wounded 12; violence is worsening in the region.",
+   "what_overlooked": "No group has claimed the attack, and the president’s account rests on his own statement. Authorities have not confirmed the drone was aimed at him.",
+   "prediction": "Colombia’s defense ministry will name suspects or announce arrests within 72 hours. A claim by an armed group would explain the attack.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/10/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead_6799965_4.html",
+    "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+    "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 9,
+   "credibility_score": 7,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "americas",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 4,
+    "south_asia": 2,
+    "middle_east": 1,
+    "african": 1,
+    "east_asia": 2,
+    "latam": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 12,
+   "signal_terms": [
+    "Abelardo de la Espriella",
+    "Nariño",
+    "El Tarra",
+    "Colombia"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "The US Justice Department accused a Chinese businessman of helping Megaspeed divert Nvidia AI servers to China; Megaspeed denied authorizing him.",
+   "region": "indo_pacific",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf"
+  },
+  {
+   "text": "Nvidia cut CEO Jensen Huang’s salary to $1 as it disclosed government probes and possible export-control penalties over China chip sales.",
+   "region": "americas",
+   "url": "https://www.dawn.com/news/2050290/nvidia-slashes-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes"
+  },
+  {
+   "text": "The WHO called for a six-month humanitarian truce in eastern DR Congo to let health teams contain a deadly Ebola outbreak.",
+   "region": "africa",
+   "url": "http://www.africanews.com/2026/12/10/un-warns-of-worsening-insecurity-in-eastern-dr-congo-as-monusco-mandate-nears-expiry/"
+  },
+  {
+   "text": "US Secretary of State Marco Rubio called Ukraine's Volodymyr Zelensky 'ungrateful' for saying Trump did not want Ukraine to win the war.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/09/rubio-calls-zelensky-ungrateful-casting-a-grim-view-of-talks-on-the-russia-ukraine-war_6799861_4.html"
+  },
+  {
+   "text": "The US House passed a stopgap bill to avoid a Friday shutdown, but the Senate failed to advance its own spending package.",
+   "region": "americas",
+   "url": "https://www.al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package"
+  },
+  {
+   "text": "India's Narendra Modi began an eight-day tour of the Czech Republic, Canada, the US and Belgium to seek trade deals.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece"
+  },
+  {
+   "text": "Ukraine struck Russia's Taganrog, and the Rostov governor reported deaths and injuries, according to Meduza.",
+   "region": "europe",
+   "url": "https://meduza.io/en/news/2026/12/09/ukraine-strikes-russia-s-taganrog-governor-reports-deaths-and-injuries"
+  },
+  {
+   "text": "Ukrainian, US and European negotiators discussed how to advance peace talks, security guarantees and post-war reconstruction in a weekly call.",
+   "region": "europe",
+   "url": "https://www.straitstimes.com/world/europe/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"
+  }
+ ],
+ "big_number": {
+  "value": "1.4 million",
+  "context": "Winter floods in Gaza put 1.4 million Palestinians at risk, the UN said, damaging shelters and raising health risks in displacement camps.",
+  "url": "http://www.africanews.com/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk/"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Japan Times",
+     "The Straits Times"
+    ],
+    "article_count": 3,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times",
+     "NDTV"
+    ],
+    "article_count": 2,
+    "framing": "Frames the trip as a secret security mission, stressing Patel’s reported meeting with Russia’s FSB chief.",
+    "quote": "FBI Director Kash Patel travelled to Moscow aboard a US government aircraft and met FSB chief Alexander Bortnikov, Axios reported.",
+    "quote_outlet": "Hindustan Times",
+    "quote_url": "https://www.hindustantimes.com/world-news/us-news/fbi-director-kash-patel-made-unannounced-visit-to-moscow-for-talks-with-russian-security-chief-report-101796838894653.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "TASS"
+    ],
+    "article_count": 5,
+    "framing": "Treats the FBI visit as confirmed official contact, stressing Patel’s reported meeting with Russia’s FSB director.",
+    "quote": "According to the report, Kash Patel particularly met with Alexander Bortnikov, director of Russia’s Federal Security Service",
+    "quote_outlet": "TASS",
+    "quote_url": "https://tass.com/world/2232147",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "Meduza",
+     "The Moscow Times"
+    ],
+    "article_count": 3,
+    "framing": "Treats the trip as a secret intelligence matter, stressing the FSB meeting, mystery U.S. flights and first FBI director visit since 2013.",
+    "quote": "The reported trip marks the first visit by a sitting FBI director since 2013.",
+    "quote_outlet": "The Moscow Times",
+    "quote_url": "https://www.themoscowtimes.com/2026/12/09/fbi-director-kash-patel-made-unannounced-visit-to-moscow-axios-reports-a812493",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "Frames the trip as a reported U.S.-Russia security contact, stressing the December 6 Moscow meeting with FSB chief Bortnikov.",
+    "quote": "US FBI Director Kash Patel travelled to Moscow on 6 December to meet Russian officials, including FSB chief Alexander Bortnikov, Axios reports.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066974/",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 10,
+  "counts": {
+   "russian_exile": 3,
+   "east_asia": 3,
+   "ukrainian": 1,
+   "south_asia": 2,
+   "russian_state": 5
+  },
+  "blindspot": "U.S. lawmakers dropped a plan to tighten military ties with Israel in the annual defense bill, which still sets record-high military spending. This matters beyond Washington because Congress is resisting deeper military cooperation amid growing opposition.",
+  "blindspot_url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congress-drops-plan-closer-israel-military-ties",
+  "blindspot_outlets": [
+   "Al-Monitor",
+   "Middle East Eye",
+   "The Japan Times",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [],
+ "meta": {
+  "readability": {
+   "grade": 9.78,
+   "avg_sentence_words": 16.8,
+   "fragment_share": 0.06,
+   "rewrite": "applied",
+   "rewrite_grade": 8.33,
+   "rewrite_avg_sentence_words": 13.7,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12529,
+  "analysis_output_tokens": 32318,
+  "analysis_cost_usd": 0.02133,
+  "analysis_seconds": 151.0,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.0063,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 82,
+   "collected": 1741,
+   "after_dedup": 1689,
+   "events": 316,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 8,
+   "developing": 0,
+   "seconds": 429
+  }
+ }
+}
