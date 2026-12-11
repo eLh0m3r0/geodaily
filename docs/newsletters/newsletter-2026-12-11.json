@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-11",
+ "title": "Geopolitical Daily",
+ "email_subject": "Netanyahu out; Eisenkot wins Knesset vote",
+ "preheader": "He'll govern with 58 of 120 seats; Trump has already invited him to Washington.",
+ "intro_text": "Good morning. It's Friday, December 11, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Eisenkot replaces Netanyahu as Israel's prime minister after narrow Knesset vote",
+   "why_important": "Gadi Eisenkot, a former military chief, won a 58-50 Knesset vote. He will lead a minority government, ending Benjamin Netanyahu's tenure. He inherits a country isolated over Gaza and under US pressure. Trump has already called to congratulate him and invite him to the White House.",
+   "what_overlooked": "Eisenkot holds only 58 of 120 seats, so every budget and war vote needs outside support. DW notes he may not break sharply from Netanyahu's policies.",
+   "prediction": "His first cabinet decisions on Gaza aid and settlements, and whether he visits Washington this month, will show if he breaks with Netanyahu.",
+   "impact_score": 9,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/",
+    "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+    "https://english.elpais.com/international/2026-12-10/eisenkot-ousts-netanyahu-to-become-israels-new-prime-minister.html",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 9,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "western": 10,
+    "latam": 3,
+    "middle_east": 10,
+    "south_asia": 15,
+    "african": 2,
+    "east_asia": 3,
+    "chinese_state": 1,
+    "russian_state": 1,
+    "middle_east_state": 5
+   },
+   "coverage_outlets": 25,
+   "signal_terms": [
+    "Gadi Eisenkot",
+    "Knesset",
+    "Benjamin Netanyahu",
+    "Israel"
+   ]
+  },
+  {
+   "story_title": "US House backs resolution requiring Congress's approval for the Iran war",
+   "why_important": "The House voted 213-208 to require congressional approval for the Iran war, with four Republicans joining Democrats. It is a direct rebuke to Trump weeks after midterm losses and shows the war is becoming a domestic political liability.",
+   "what_overlooked": "The measure is a concurrent resolution, so it never goes to Trump's desk. It still forces senators to take a public position on the war.",
+   "prediction": "Whether the Senate schedules a vote on a companion war-powers measure within days would show if the rebuke has teeth.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+    "https://www.koreatimes.co.kr/world/20261211/us-house-backs-resolution-seeking-to-end-iran-war?utm_source=rss",
+    "https://www.hindustantimes.com/world-news/us-news/us-house-of-representatives-passes-another-resolution-seeking-to-end-the-iran-war-101796947169336.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "middle_east": 2,
+    "east_asia": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Iran",
+    "House of Representatives",
+    "war powers resolution",
+    "Trump"
+   ]
+  },
+  {
+   "story_title": "Trump says he will extend the US-China trade truce past January",
+   "why_important": "Trump said the US will extend its trade truce with China beyond January 10. He spoke days before meeting Xi Jinping at the G20. New tariffs had been looming, so the extension buys time for a deal.",
+   "what_overlooked": "Washington still imposed new tariffs that hit Chinese goods, and Beijing said it could take 'necessary measures' in response, The Hindu reported.",
+   "prediction": "The G20 meeting with Xi will show whether the truce becomes a formal deal or another deadline extension.",
+   "impact_score": 7,
+   "sources": [
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+    "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
+    "https://www.semafor.com/article/12/10/2026/trump-expresses-optimism-about-china-trade-truce"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "east_asia": 4,
+    "south_asia": 2,
+    "western": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Xi Jinping",
+    "G20",
+    "China",
+    "trade truce"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "The EU Council and Parliament agreed to approve cross-border military transport permits within five days, down from up to 45.",
+   "region": "europe",
+   "url": "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/"
+  },
+  {
+   "text": "Canada's Prime Minister Mark Carney said the country has quietly created its first foreign intelligence service, and it is already running operations abroad.",
+   "region": "americas",
+   "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "India's Narendra Modi visited Canada for the first bilateral trip since 2015, meeting Mark Carney as both sides seek a free trade deal.",
+   "region": "indo_pacific",
+   "url": "https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/"
+  },
+  {
+   "text": "South Africa brought Polisario Front demands to the UN Security Council after the Western Sahara mission's mandate lapsed; Morocco offered an exit plan.",
+   "region": "africa",
+   "url": "https://www.theafricareport.com/439237/western-sahara-south-africa-and-morocco-take-their-fight-to-the-un-security-council/"
+  },
+  {
+   "text": "Navi Pillay accepted the Nobel Peace Prize in Oslo, defending the UN report that found genocide in Gaza and criticizing US sanctions on the ICC.",
+   "region": "global",
+   "url": "https://mg.co.za/news/south-africa/2026-12-10-navi-pillay-there-can-be-no-peace-without-justice/"
+  }
+ ],
+ "big_number": null,
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW",
+     "Financial Times",
+     "Foreign Policy"
+    ],
+    "article_count": 10,
+    "framing": "Military-linked leadership change may not break from Netanyahu, leaving a narrow coalition amid Israel's isolation.",
+    "quote": "A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Straits Times"
+    ],
+    "article_count": 3,
+    "framing": "Fragile minority government ends Netanyahu era but faces deep divisions and challenges to Israel’s standing.",
+    "quote": "Gadi Eisenkot becomes Israel’s prime minister, promising to heal divisions and restore the country’s international standing.",
+    "quote_outlet": "The Straits Times",
+    "quote_url": "https://www.straitstimes.com/world/middle-east/israeli-parliament-begins-vote-on-eisenkot-government-netanyahus-fate",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "chinese_state",
+    "outlets": [
+     "CGTN"
+    ],
+    "article_count": 1,
+    "framing": "Parliamentary confidence vote and outside Arab support legitimize Eisenkot’s government, ending Netanyahu’s term.",
+    "quote": "Former military chief Gadi Eisenkot was sworn in as Israel's prime minister on Thursday after his government won a 58-50 confidence vote in parliament",
+    "quote_outlet": "CGTN",
+    "quote_url": "https://news.cgtn.com/news/2026-12-11/Eisenkot-sworn-in-as-Israeli-prime-minister-1SMk9TKVYHK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "The Hindu"
+    ],
+    "article_count": 15,
+    "framing": "Fragile left-to-right coalition reliant on Arab outside support must heal divisions and repair Gaza-battered image.",
+    "quote": "Gadi Eisenkot forms a fragile multi-party coalition to oust Netanyahu, facing unity challenges amid compromises and divergent agendas.",
+    "quote_outlet": "The Hindu",
+    "quote_url": "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Middle East Eye"
+    ],
+    "article_count": 10,
+    "framing": "Eisenkot’s minority government is validated by US congratulations and a formal Knesset vote.",
+    "quote": "US President Donald Trump spoke to new Israeli Prime Minister Gadi Eisenkot and congratulated him after the former Israeli army chief won parliamentary approval on Thursday",
+    "quote_outlet": "Middle East Eye",
+    "quote_url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Anadolu Agency"
+    ],
+    "article_count": 5,
+    "framing": "Eisenkot’s military career and parliamentary arithmetic define his rise as Trump plans outreach.",
+    "quote": "After 41 years in uniform, Eisenkot takes office as Israel’s prime minister just 4 years after entering parliament",
+    "quote_outlet": "Anadolu Agency",
+    "quote_url": "https://www.aa.com.tr/en/middle-east/profile-gadi-eisenkot-the-former-army-chief-who-unseated-netanyahu/4155197",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "RT"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": true,
+    "wire_copy": true
+   },
+   {
+    "perspective": "african",
+    "outlets": [
+     "Daily Maverick",
+     "Premium Times"
+    ],
+    "article_count": 2,
+    "framing": "Netanyahu’s long dominance ends, but a broad yet brittle coalition invites fierce opposition and internal friction.",
+    "quote": "Benjamin Netanyahu’s long political dominance is over after Israel’s parliament narrowly approved Gadi Eisenkot’s broad but brittle minority coalition",
+    "quote_outlet": "Daily Maverick",
+    "quote_url": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "latam",
+    "outlets": [
+     "Buenos Aires Times",
+     "El País",
+     "MercoPress"
+    ],
+    "article_count": 3,
+    "framing": "Eisenkot’s confidence win sends Netanyahu into opposition, leaving a minority government after October election negotiations.",
+    "quote": "The result, after weeks of negotiations following the October election, sends Benjamin Netanyahu into opposition for the second time since 2009.",
+    "quote_outlet": "MercoPress",
+    "quote_url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 25,
+  "counts": {
+   "western": 10,
+   "latam": 3,
+   "middle_east": 10,
+   "south_asia": 15,
+   "african": 2,
+   "east_asia": 3,
+   "chinese_state": 1,
+   "russian_state": 1,
+   "middle_east_state": 5
+  },
+  "blindspot": "South Korea’s parliament impeached Chief Justice Jo Hee-de over his handling of martial law cases, triggering a Constitutional Court trial. The vote tests judicial independence and democratic checks in a key U.S. ally after a martial law crisis.",
+  "blindspot_url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
+  "blindspot_outlets": [
+   "The Hindu",
+   "The Japan Times",
+   "The Korea Herald"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Abelardo DE LA Espriella",
+   "text": "Colombia's President Abelardo De La Espriella said four people were arrested over the drone attack that targeted his helicopter and killed two civilians.",
+   "region": "americas",
+   "url": "https://www.straitstimes.com/world/colombia-president-says-four-arrested-in-attack-that-targeted-him"
+  },
+  {
+   "storyline": "Ulrich Siegmund",
+   "text": "Saxony-Anhalt's new AfD premier, Ulrich Siegmund, met Germany's other state leaders in Berlin and called their firewall against his party an 'illusion.'",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/"
+  },
+  {
+   "storyline": "Nvidia",
+   "text": "Nvidia CEO Jensen Huang told Congress he will overhaul AI chip sales, keep ownership of some systems abroad and add inspections to block China.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 9.16,
+   "avg_sentence_words": 14.7,
+   "fragment_share": 0.0,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'abelardo de la espriella'): Colombia's President Abelardo De La Espriella said four people were ar",
+   "Quick hit moved to DEVELOPING (running storyline 'ulrich siegmund'): Saxony-Anhalt's new AfD premier, Ulrich Siegmund, met Germany's other ",
+   "Quick hit moved to DEVELOPING (running storyline 'nvidia'): Nvidia CEO Jensen Huang told Congress he will overhaul AI chip sales, "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11343,
+  "analysis_output_tokens": 14377,
+  "analysis_cost_usd": 0.00826,
+  "analysis_seconds": 77.5,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00882,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 80,
+   "collected": 1735,
+   "after_dedup": 1682,
+   "events": 308,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 3,
+   "seconds": 419
+  }
+ }
+}
