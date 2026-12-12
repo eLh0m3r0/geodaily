@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-12",
+ "title": "Geopolitical Daily",
+ "email_subject": "Putin backs short Ukraine holiday ceasefires",
+ "preheader": "Trump says truce covers New Year and Orthodox Christmas as deadly strikes continue.",
+ "intro_text": "Good morning. It's Saturday, December 12, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+   "why_important": "Trump said Putin agreed to two short ceasefires over New Year and Orthodox Christmas, and Zelensky backed the plan. A pause could reduce fighting briefly, but it covers only specific dates and falls far short of a peace deal.",
+   "what_overlooked": "The announcement came as Kyiv blamed Russia for a car bomb that killed four military personnel. A Russian bus strike killed at least 20 civilians in Zaporizhzhia.",
+   "prediction": "The Kremlin or Ukraine's military will confirm written terms within 72 hours; silence would suggest the truce is only a verbal claim.",
+   "impact_score": 8,
+   "sources": [
+    "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin",
+    "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+    "https://www.dawn.com/news/2050591/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+    "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 8,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "russian_exile": 1,
+    "western": 2,
+    "south_asia": 1,
+    "east_asia": 2,
+    "middle_east": 1,
+    "ukrainian": 2,
+    "latam": 1,
+    "middle_east_state": 1,
+    "russian_state": 3
+   },
+   "coverage_outlets": 12,
+   "signal_terms": [
+    "Vladimir Putin",
+    "Volodymyr Zelensky",
+    "Orthodox Christmas",
+    "Zaporizhzhia"
+   ]
+  },
+  {
+   "story_title": "Japan sets five-year defense budget at $413 billion",
+   "why_important": "Japan approved a 66.3 trillion yen ($413 billion) defense budget for 2027-2031, up sharply from 43 trillion yen. The build-up answers US pressure and China's growing military, and it marks a deeper shift from Japan's postwar restraint.",
+   "what_overlooked": "The increase is partly a response to US Defense Secretary Pete Hegseth's demand that Tokyo 'pull its weight' on defense spending.",
+   "prediction": "Japan's cabinet will submit the first annual budget under the plan by year-end. The 2027 outlay will show how fast spending rises.",
+   "impact_score": 8,
+   "sources": [
+    "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure",
+    "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+    "https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "east_asia": 7
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Sanae Takaichi",
+    "Japan",
+    "China",
+    "Pete Hegseth"
+   ]
+  },
+  {
+   "story_title": "Saudi-led coalition intercepts Houthi drones aimed at Riyadh",
+   "why_important": "The Saudi-led coalition said it intercepted two Houthi drones fired at Riyadh. The attack follows earlier Houthi strikes on Riyadh towers that injured 13 people. Those strikes show the Yemen war's front line is reaching the Saudi capital.",
+   "what_overlooked": "Saudi Arabia has been trying to de-escalate with Iran even as it fights Iran-backed Houthis. That contradiction complicates any wider Gulf detente.",
+   "prediction": "The Houthis will claim or deny the Riyadh drone attack within 72 hours; a claim would signal more strikes on Saudi cities.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/two-houthi-drones-fired-towards-riyadh-intercepted-coalition-spokesman",
+    "https://www.ndtv.com/world-news/saudi-led-coalition-intercepts-2-houthi-missiles-fired-at-riyadh-12452507#publisher=newsstand",
+    "https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 1,
+    "middle_east": 3,
+    "south_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Houthis",
+    "Riyadh",
+    "Saudi-led coalition",
+    "Iran"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Congress passed a stopgap funding bill, sending it to Trump and averting a shutdown; it includes money for Pentagon AI and shipbuilding.",
+   "region": "americas",
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+  },
+  {
+   "text": "Singapore's Changi Airport Group is investigating a cyberattack that exposed the personal data of about 1.7 million passengers.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations"
+  },
+  {
+   "text": "A 30-year Ganges water-sharing treaty between India and Bangladesh lapsed without renewal, leaving dry-season water limits unresolved.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece"
+  },
+  {
+   "text": "Ukraine's economy minister said exports have fallen about 20% in recent months because restrictions on seaport operations remain.",
+   "region": "europe",
+   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+  },
+  {
+   "text": "India's Narendra Modi told a Toronto rally that Canada ties are 'promising' as he seeks trade deals on a four-nation tour.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece"
+  }
+ ],
+ "big_number": {
+  "value": "7.1%",
+  "context": "Brent crude fell as much as that much after Benjamin Netanyahu's exit and a US House vote to curb the Iran war.",
+  "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "BBC",
+     "DW"
+    ],
+    "article_count": 2,
+    "framing": "Presents ceasefires as Trump-brokered while stressing Ukraine’s accusation that Russia was behind a deadly Kyiv bombing.",
+    "quote": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "Bangkok Post",
+     "The Japan Times"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "Presents the ceasefire as a U.S.-announced temporary truce, with Putin and Zelenskyy both supporting the proposal.",
+    "quote": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Anadolu Agency"
+    ],
+    "article_count": 1,
+    "framing": "Credits Putin with proposing ceasefires and says Trump immediately backed them, stressing a prisoner swap.",
+    "quote": "Russian presidential aide says Trump immediately backed proposal, large-scale prisoner exchange tentatively planned for Dec. 15-16",
+    "quote_outlet": "Anadolu Agency",
+    "quote_url": "https://www.aa.com.tr/en/russia-ukraine-war/putin-proposed-new-year-orthodox-christmas-ceasefires-in-ukraine-during-call-with-trump/4156305",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "TASS"
+    ],
+    "article_count": 3,
+    "framing": "Frames ceasefire and prisoner swap as Putin’s humanitarian breakthrough, with Trump promptly backing the Kremlin initiative.",
+    "quote": "The Russian president proposed establishing a New Year Holiday ceasefire along the entire line of engagement from December 31st through January 2nd, Yury Ushakov said",
+    "quote_outlet": "TASS",
+    "quote_url": "https://tass.com/politics/2233929",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "Meduza"
+    ],
+    "article_count": 1,
+    "framing": "Presents the truce as Trump’s announced agreement with Putin, not as a Kremlin-initiated breakthrough.",
+    "quote": "Donald Trump said he had reached an agreement with Vladimir Putin on ceasefires for New Year’s and Orthodox Christmas.",
+    "quote_outlet": "Meduza",
+    "quote_url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda",
+     "Ukrinform"
+    ],
+    "article_count": 2,
+    "framing": "Stresses Trump’s announcement of Putin’s agreement and final preparations for a large prisoner exchange.",
+    "quote": "Putin has agreed to ceasefires over New Year and Orthodox Christmas and that preparations for a 1,702-for-1,702 prisoner exchange agreed in Abu Dhabi have been finalised.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067362/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "latam",
+    "outlets": [
+     "MercoPress"
+    ],
+    "article_count": 1,
+    "framing": "Reports Trump’s announced truce and stresses Kyiv’s explicit support through a Zelensky adviser.",
+    "quote": "Kyiv also supports the ceasefire, according to Dmytro Lytvyn, communications adviser to President Volodymyr Zelensky.",
+    "quote_outlet": "MercoPress",
+    "quote_url": "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 12,
+  "counts": {
+   "russian_exile": 1,
+   "western": 2,
+   "south_asia": 1,
+   "east_asia": 2,
+   "middle_east": 1,
+   "ukrainian": 2,
+   "latam": 1,
+   "middle_east_state": 1,
+   "russian_state": 3
+  },
+  "blindspot": "OpenAI launched GPT-6.3 Astra, an AI model that can work autonomously for more than a day, intensifying competition with Anthropic. The launch matters outside the U.S. because autonomous AI could affect cybersecurity and global tech competition.",
+  "blindspot_url": "https://www.dawn.com/news/2050747/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic",
+  "blindspot_outlets": [
+   "Dawn",
+   "Hindustan Times",
+   "NDTV",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Nvidia",
+   "text": "A Just Security timeline says Trump officials had repeated warnings about Nvidia chips reaching China before imposing new export rules.",
+   "region": "indo_pacific",
+   "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 8.73,
+   "avg_sentence_words": 15.1,
+   "fragment_share": 0.0,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-07 story 'Eisenkot says he has formed a government to replac'): Israel's new Prime Minister Gadi Eisenkot pledged to heal divisions, w",
+   "Quick hit dropped (same storyline as a story today): A Russian strike on a bus in Zaporizhzhia killed at least 20 people, w",
+   "Quick hit moved to DEVELOPING (running storyline 'nvidia'): A Just Security timeline says Trump officials had repeated warnings ab"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11565,
+  "analysis_output_tokens": 26465,
+  "analysis_cost_usd": 0.01884,
+  "analysis_seconds": 180.6,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00801,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 78,
+   "collected": 1576,
+   "after_dedup": 1519,
+   "events": 285,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 1,
+   "seconds": 494
+  }
+ }
+}

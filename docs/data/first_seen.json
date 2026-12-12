@@ -1,10 +1,5 @@
 {
 "entries": {
-"https://asia.nikkei.com/business/aerospace-defense-industries/china-sends-first-foreign-national-a-pakistani-pilot-to-its-space-station": {
-"l": "2026-11-27T08:22:48.646178+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-25T08:22:38.750942+00:00"
-},
 "https://asia.nikkei.com/business/aerospace-defense-industries/japan-bets-on-8-yearly-h3-rocket-launches-but-spacex-is-still-far-ahead": {
 "l": "2026-12-02T02:04:50.049399+00:00",
 "s": "Nikkei Asia",
@@ -80,6 +75,11 @@
 "s": "Nikkei Asia",
 "t": "2026-11-28T08:22:18.508316+00:00"
 },
+"https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market": {
+"l": "2026-12-12T06:11:33.327723+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.327723+00:00"
+},
 "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-neolix-becomes-first-to-test-robovan-in-europe": {
 "l": "2026-12-06T06:11:21.432976+00:00",
 "s": "Nikkei Asia",
@@ -106,7 +106,7 @@
 "t": "2026-12-03T06:07:41.425799+00:00"
 },
 "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-starting-at-around-25-a-year": {
-"l": "2026-12-11T06:12:06.995412+00:00",
+"l": "2026-12-12T06:11:33.334830+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995412+00:00"
 },
@@ -170,6 +170,11 @@
 "s": "Nikkei Asia",
 "t": "2026-11-27T08:22:48.645258+00:00"
 },
+"https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants": {
+"l": "2026-12-12T06:11:33.333820+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333820+00:00"
+},
 "https://asia.nikkei.com/business/automobiles/nissan-to-sell-mexico-assembly-plant-to-vietnam-ev-maker-vinfast": {
 "l": "2026-12-01T08:22:01.803545+00:00",
 "s": "Nikkei Asia",
@@ -189,6 +194,11 @@
 "l": "2026-12-11T06:12:06.997229+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-10T06:11:08.085758+00:00"
+},
+"https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs": {
+"l": "2026-12-12T06:11:33.333548+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333548+00:00"
 },
 "https://asia.nikkei.com/business/automobiles/toyota-to-slash-cash-pile-by-half-to-43bn-over-5-years": {
 "l": "2026-12-04T06:11:35.248934+00:00",
@@ -220,6 +230,11 @@
 "s": "Nikkei Asia",
 "t": "2026-12-07T06:11:22.026479+00:00"
 },
+"https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia": {
+"l": "2026-12-12T06:11:33.334204+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334204+00:00"
+},
 "https://asia.nikkei.com/business/business-deals/itochu-poised-for-southeast-asian-cloud-services-growth-with-malaysia-deal": {
 "l": "2026-11-30T08:22:09.538563+00:00",
 "s": "Nikkei Asia",
@@ -240,10 +255,20 @@
 "s": "Nikkei Asia",
 "t": "2026-12-02T02:04:50.047856+00:00"
 },
+"https://asia.nikkei.com/business/business-deals/japan-s-sojitz-to-buy-us-food-beverage-plant-builder-dennis": {
+"l": "2026-12-12T06:11:33.333868+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333868+00:00"
+},
 "https://asia.nikkei.com/business/business-deals/japan-s-yanmar-buys-norwegian-equipment-maker-in-bid-to-grow-fish-farming": {
 "l": "2026-12-04T06:11:35.248176+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-03T06:07:41.425918+00:00"
+},
+"https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria": {
+"l": "2026-12-12T06:11:33.333916+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333916+00:00"
 },
 "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers": {
 "l": "2026-12-06T06:11:21.433243+00:00",
@@ -259,11 +284,6 @@
 "l": "2026-12-07T06:11:22.028269+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-05T06:11:33.748036+00:00"
-},
-"https://asia.nikkei.com/business/business-deals/singapore-telco-merger-highlights-ai-infrastructure-push-amid-uncertainty": {
-"l": "2026-11-27T08:22:48.646209+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165953+00:00"
 },
 "https://asia.nikkei.com/business/business-trends/breguet-other-swiss-watch-brands-make-time-for-young-wealthy-thais": {
 "l": "2026-11-30T08:22:09.538833+00:00",
@@ -291,14 +311,9 @@
 "t": "2026-12-05T06:11:33.748258+00:00"
 },
 "https://asia.nikkei.com/business/companies/japan-poised-to-tighten-money-laundering-safeguards-at-unlisted-firms": {
-"l": "2026-12-11T06:12:06.995993+00:00",
+"l": "2026-12-12T06:11:33.335872+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995993+00:00"
-},
-"https://asia.nikkei.com/business/companies/japan-s-mitsui-plans-125bn-business-asset-overhaul-to-boost-roe": {
-"l": "2026-11-27T08:22:48.645760+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165487+00:00"
 },
 "https://asia.nikkei.com/business/companies/japanese-companies-feel-heat-from-chinese-rivals-worldwide-data-shows": {
 "l": "2026-12-01T08:22:01.804199+00:00",
@@ -446,7 +461,7 @@
 "t": "2026-12-04T06:11:35.245930+00:00"
 },
 "https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut": {
-"l": "2026-12-11T06:12:06.995238+00:00",
+"l": "2026-12-12T06:11:33.334681+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995238+00:00"
 },
@@ -471,7 +486,7 @@
 "t": "2026-12-05T06:11:33.747383+00:00"
 },
 "https://asia.nikkei.com/business/food-beverage/japanese-ice-cream-melts-hearts-of-tourists-surpassing-sushi-and-ramen": {
-"l": "2026-12-11T06:12:06.995762+00:00",
+"l": "2026-12-12T06:11:33.335113+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995762+00:00"
 },
@@ -521,7 +536,7 @@
 "t": "2026-12-05T06:11:33.748628+00:00"
 },
 "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns": {
-"l": "2026-12-11T06:12:06.995111+00:00",
+"l": "2026-12-12T06:11:33.334586+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995111+00:00"
 },
@@ -630,10 +645,10 @@
 "s": "Nikkei Asia",
 "t": "2026-12-09T06:11:34.108989+00:00"
 },
-"https://asia.nikkei.com/business/markets/property/1.6bn-real-estate-development-in-tokyo-s-shibuya-wins-key-approval": {
-"l": "2026-11-27T08:22:48.646120+00:00",
+"https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules": {
+"l": "2026-12-12T06:11:33.333702+00:00",
 "s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165855+00:00"
+"t": "2026-12-12T06:11:33.333702+00:00"
 },
 "https://asia.nikkei.com/business/markets/property/hong-kong-developers-make-contrarian-bet-on-mainland-china-property-market": {
 "l": "2026-12-09T06:11:34.110919+00:00",
@@ -646,7 +661,7 @@
 "t": "2026-12-10T06:11:08.085627+00:00"
 },
 "https://asia.nikkei.com/business/markets/property/japanese-reits-show-signs-of-recapturing-global-investors": {
-"l": "2026-12-11T06:12:06.995931+00:00",
+"l": "2026-12-12T06:11:33.335291+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995931+00:00"
 },
@@ -656,7 +671,7 @@
 "t": "2026-12-05T06:11:33.747146+00:00"
 },
 "https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo": {
-"l": "2026-12-11T06:12:06.995588+00:00",
+"l": "2026-12-12T06:11:33.334972+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995588+00:00"
 },
@@ -705,6 +720,11 @@
 "s": "Nikkei Asia",
 "t": "2026-11-29T12:04:17.544145+00:00"
 },
+"https://asia.nikkei.com/business/media-entertainment/fyre-festival-seeks-funding-support-for-planned-revamp-in-fiji": {
+"l": "2026-12-12T06:11:33.334296+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334296+00:00"
+},
 "https://asia.nikkei.com/business/media-entertainment/japan-arcade-snags-world-record-with-600-claw-machines": {
 "l": "2026-11-28T08:22:18.509815+00:00",
 "s": "Nikkei Asia",
@@ -730,18 +750,13 @@
 "s": "Nikkei Asia",
 "t": "2026-12-02T02:04:50.047973+00:00"
 },
-"https://asia.nikkei.com/business/pharmaceuticals/japan-startup-to-trial-low-cost-ips-cell-therapy-for-autoimmune-disease": {
-"l": "2026-11-27T08:22:48.646034+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165765+00:00"
-},
 "https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers": {
 "l": "2026-12-08T06:11:23.496054+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-07T06:11:22.026411+00:00"
 },
 "https://asia.nikkei.com/business/retail/japan-s-online-marketplace-mercari-rides-global-anime-boom": {
-"l": "2026-12-11T06:12:06.995467+00:00",
+"l": "2026-12-12T06:11:33.334874+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995467+00:00"
 },
@@ -756,7 +771,7 @@
 "t": "2026-12-06T06:11:21.431325+00:00"
 },
 "https://asia.nikkei.com/business/startups/cool-japan-fund-s-closure-leaves-southeast-asian-startups-lamenting-loss": {
-"l": "2026-12-11T06:12:06.994878+00:00",
+"l": "2026-12-12T06:11:33.334440+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.994878+00:00"
 },
@@ -771,7 +786,7 @@
 "t": "2026-12-05T06:11:33.747802+00:00"
 },
 "https://asia.nikkei.com/business/tech/semiconductors/china-s-smic-lifted-by-nvidia-woes-but-divides-investors": {
-"l": "2026-12-11T06:12:06.996080+00:00",
+"l": "2026-12-12T06:11:33.335960+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996080+00:00"
 },
@@ -780,10 +795,10 @@
 "s": "Nikkei Asia",
 "t": "2026-12-02T02:04:50.047914+00:00"
 },
-"https://asia.nikkei.com/business/tech/semiconductors/how-a-bain-led-deal-made-sk-hynix-kioxia-s-top-shareholder": {
-"l": "2026-11-27T08:22:48.645890+00:00",
+"https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event": {
+"l": "2026-12-12T06:11:33.334058+00:00",
 "s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165613+00:00"
+"t": "2026-12-12T06:11:33.334058+00:00"
 },
 "https://asia.nikkei.com/business/tech/semiconductors/japan-s-ngk-to-spend-over-1.2bn-on-expanding-output-of-chip-equipment-parts": {
 "l": "2026-12-03T06:07:41.427160+00:00",
@@ -851,7 +866,7 @@
 "t": "2026-12-03T06:07:41.426511+00:00"
 },
 "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure": {
-"l": "2026-12-11T06:12:06.995359+00:00",
+"l": "2026-12-12T06:11:33.334786+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995359+00:00"
 },
@@ -875,6 +890,11 @@
 "s": "Nikkei Asia",
 "t": "2026-11-26T08:22:21.165359+00:00"
 },
+"https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia": {
+"l": "2026-12-12T06:11:33.333768+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333768+00:00"
+},
 "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing": {
 "l": "2026-12-07T06:11:22.027914+00:00",
 "s": "Nikkei Asia",
@@ -884,6 +904,11 @@
 "l": "2026-12-10T06:11:08.086535+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-09T06:11:34.108546+00:00"
+},
+"https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies": {
+"l": "2026-12-12T06:11:33.333653+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333653+00:00"
 },
 "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-could-cut-car-crash-simulations-to-seconds-openai-rival-mistral-says": {
 "l": "2026-12-09T06:11:34.110363+00:00",
@@ -930,11 +955,6 @@
 "s": "Nikkei Asia",
 "t": "2026-12-04T06:11:35.247177+00:00"
 },
-"https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-anthropic-meta-data-centers-near-power-plants": {
-"l": "2026-11-27T08:22:48.645150+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-27T08:22:48.645150+00:00"
-},
 "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-data-centers-for-anthropic-other-ai-players-near-power-plants": {
 "l": "2026-11-29T12:04:17.545518+00:00",
 "s": "Nikkei Asia",
@@ -944,11 +964,6 @@
 "l": "2026-12-11T06:12:06.997292+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-10T06:11:08.085792+00:00"
-},
-"https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-preferred-networks-sows-seeds-of-physical-ai-with-robots-software-and-chips2": {
-"l": "2026-11-27T08:22:48.645791+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165521+00:00"
 },
 "https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2": {
 "l": "2026-12-10T06:11:08.086502+00:00",
@@ -960,13 +975,8 @@
 "s": "Nikkei Asia",
 "t": "2026-12-05T06:11:33.747489+00:00"
 },
-"https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-s-shares-drop-credit-rating-on-watch-two-days-after-huang-s-return": {
-"l": "2026-11-27T08:22:48.645730+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165455+00:00"
-},
 "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity": {
-"l": "2026-12-11T06:12:06.996260+00:00",
+"l": "2026-12-12T06:11:33.336142+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996260+00:00"
 },
@@ -976,7 +986,7 @@
 "t": "2026-12-10T06:11:08.086122+00:00"
 },
 "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang": {
-"l": "2026-12-11T06:12:06.995876+00:00",
+"l": "2026-12-12T06:11:33.335207+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995876+00:00"
 },
@@ -1041,7 +1051,7 @@
 "t": "2026-12-09T06:11:34.109546+00:00"
 },
 "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover": {
-"l": "2026-12-11T06:12:06.994805+00:00",
+"l": "2026-12-12T06:11:33.334385+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.994805+00:00"
 },
@@ -1049,6 +1059,11 @@
 "l": "2026-12-06T06:11:21.433019+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-04T06:11:35.246552+00:00"
+},
+"https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys": {
+"l": "2026-12-12T06:11:33.333211+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333211+00:00"
 },
 "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-east-doubles-indonesia-fiber-optic-customers-in-a-year": {
 "l": "2026-12-03T06:07:41.427042+00:00",
@@ -1069,6 +1084,11 @@
 "l": "2026-11-29T12:04:17.545474+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-27T08:22:48.645122+00:00"
+},
+"https://asia.nikkei.com/business/transportation/changi-airport-data-breach-raises-risks-beyond-flight-operations": {
+"l": "2026-12-12T06:11:33.334108+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334108+00:00"
 },
 "https://asia.nikkei.com/business/transportation/japan-airlines-and-ana-domestic-flights-delayed-by-airport-system-glitches": {
 "l": "2026-12-10T06:11:08.086290+00:00",
@@ -1129,6 +1149,11 @@
 "l": "2026-12-08T06:11:23.496012+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-07T06:11:22.026329+00:00"
+},
+"https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance": {
+"l": "2026-12-12T06:11:33.333442+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333442+00:00"
 },
 "https://asia.nikkei.com/business/travel-leisure/taiwan-and-india-kick-start-direct-flights-after-more-than-6-year-hiatus": {
 "l": "2026-12-02T02:04:50.048310+00:00",
@@ -1196,7 +1221,7 @@
 "t": "2026-12-07T06:11:22.026778+00:00"
 },
 "https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities": {
-"l": "2026-12-11T06:12:06.996313+00:00",
+"l": "2026-12-12T06:11:33.336192+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996313+00:00"
 },
@@ -1225,6 +1250,11 @@
 "s": "Nikkei Asia",
 "t": "2026-11-28T08:22:18.508471+00:00"
 },
+"https://asia.nikkei.com/economy/kazakhstan-s-plan-for-a-new-singapore-slowly-takes-shape2": {
+"l": "2026-12-12T06:11:33.334340+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334340+00:00"
+},
 "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit": {
 "l": "2026-12-07T06:11:22.028209+00:00",
 "s": "Nikkei Asia",
@@ -1235,13 +1265,13 @@
 "s": "Nikkei Asia",
 "t": "2026-11-26T08:22:21.160850+00:00"
 },
-"https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-rebuilds-tariff-wall-with-new-duties-on-china-japan-and-others": {
-"l": "2026-11-27T08:22:48.645948+00:00",
+"https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers": {
+"l": "2026-12-12T06:11:33.333337+00:00",
 "s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165674+00:00"
+"t": "2026-12-12T06:11:33.333337+00:00"
 },
 "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells": {
-"l": "2026-12-11T06:12:06.995010+00:00",
+"l": "2026-12-12T06:11:33.334539+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995010+00:00"
 },
@@ -1251,7 +1281,7 @@
 "t": "2026-12-08T06:11:23.494820+00:00"
 },
 "https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness": {
-"l": "2026-12-11T06:12:06.995300+00:00",
+"l": "2026-12-12T06:11:33.334726+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995300+00:00"
 },
@@ -1290,11 +1320,6 @@
 "s": "Nikkei Asia",
 "t": "2026-12-03T06:07:41.426253+00:00"
 },
-"https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-us-grants-mao-zedong-s-chairman-title-to-xi-jinping": {
-"l": "2026-11-27T08:22:48.645919+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165643+00:00"
-},
 "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-can-japan-s-maglev-ambitions-compete-in-asia-s-high-speed-rail-race": {
 "l": "2026-12-06T06:11:21.432630+00:00",
 "s": "Nikkei Asia",
@@ -1304,6 +1329,11 @@
 "l": "2026-11-30T08:22:09.539101+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-27T08:22:48.644897+00:00"
+},
+"https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-in-the-age-of-ai-human-intelligence-matters-most": {
+"l": "2026-12-12T06:11:33.334250+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334250+00:00"
 },
 "https://asia.nikkei.com/editor-s-picks/interview/adb-president-kanda-vows-to-advance-asean-power-grid": {
 "l": "2026-12-03T06:07:41.427572+00:00",
@@ -1316,7 +1346,7 @@
 "t": "2026-12-10T06:11:08.085561+00:00"
 },
 "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start": {
-"l": "2026-12-11T06:12:06.996206+00:00",
+"l": "2026-12-12T06:11:33.336087+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996206+00:00"
 },
@@ -1339,6 +1369,11 @@
 "l": "2026-11-30T08:22:09.538988+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-27T08:22:48.644782+00:00"
+},
+"https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds": {
+"l": "2026-12-12T06:11:33.333277+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333277+00:00"
 },
 "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom": {
 "l": "2026-12-07T06:11:22.027732+00:00",
@@ -1400,13 +1435,13 @@
 "s": "Nikkei Asia",
 "t": "2026-12-09T06:11:34.109336+00:00"
 },
-"https://asia.nikkei.com/opinion/huang-back-at-nvidia-as-china-builds-own-chip-production-system": {
-"l": "2026-11-27T08:22:48.645820+00:00",
+"https://asia.nikkei.com/opinion/i-was-wrong-japan-now-needs-nuclear-powered-submarines": {
+"l": "2026-12-12T06:11:33.334156+00:00",
 "s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165552+00:00"
+"t": "2026-12-12T06:11:33.334156+00:00"
 },
 "https://asia.nikkei.com/opinion/japan-has-been-caught-in-crossfire-of-eu-auto-quotas-targeting-china": {
-"l": "2026-12-11T06:12:06.995702+00:00",
+"l": "2026-12-12T06:11:33.335065+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995702+00:00"
 },
@@ -1451,7 +1486,7 @@
 "t": "2026-11-29T12:04:17.544063+00:00"
 },
 "https://asia.nikkei.com/photos/in-focus-august-s-flood-disasters-force-detours-for-nepal-s-ev-imports": {
-"l": "2026-12-11T06:12:06.994943+00:00",
+"l": "2026-12-12T06:11:33.334489+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.994943+00:00"
 },
@@ -1485,11 +1520,6 @@
 "s": "Nikkei Asia",
 "t": "2026-12-04T06:11:35.247119+00:00"
 },
-"https://asia.nikkei.com/politics/china-widens-graft-crackdown-putting-ex-officials-crypto-in-crosshairs": {
-"l": "2026-11-27T08:22:48.645861+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165584+00:00"
-},
 "https://asia.nikkei.com/politics/chinese-businessman-who-wrote-letter-criticizing-xi-sees-company-sink": {
 "l": "2026-12-07T06:11:22.029073+00:00",
 "s": "Nikkei Asia",
@@ -1511,14 +1541,19 @@
 "t": "2026-12-08T06:11:23.495794+00:00"
 },
 "https://asia.nikkei.com/politics/defense/japan-internal-politics-drive-talks-on-allowing-us-nuclear-armed-ships": {
-"l": "2026-12-11T06:12:06.996144+00:00",
+"l": "2026-12-12T06:11:33.336026+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996144+00:00"
 },
-"https://asia.nikkei.com/politics/defense/japan-may-need-public-to-pay-more-to-fund-defense-buildup-advisers": {
-"l": "2026-11-27T08:22:48.646005+00:00",
+"https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure": {
+"l": "2026-12-12T06:11:33.333963+00:00",
 "s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165734+00:00"
+"t": "2026-12-12T06:11:33.333963+00:00"
+},
+"https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land": {
+"l": "2026-12-12T06:11:33.333603+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333603+00:00"
 },
 "https://asia.nikkei.com/politics/defense/japan-to-set-first-defense-export-target-at-6.3bn-by-2035": {
 "l": "2026-12-03T06:07:41.427537+00:00",
@@ -1529,11 +1564,6 @@
 "l": "2026-12-01T08:22:01.804411+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-30T08:22:09.537350+00:00"
-},
-"https://asia.nikkei.com/politics/defense/us-deploys-f-15ex-jets-to-okinawa-in-fighter-drone-warfare-push": {
-"l": "2026-11-27T08:22:48.645976+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165704+00:00"
 },
 "https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise": {
 "l": "2026-12-10T06:11:08.086089+00:00",
@@ -1549,6 +1579,11 @@
 "l": "2026-12-02T02:04:50.048942+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-01T08:22:01.801362+00:00"
+},
+"https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp": {
+"l": "2026-12-12T06:11:33.334010+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.334010+00:00"
 },
 "https://asia.nikkei.com/politics/international-relations/australia-arrests-citizen-on-suspicion-of-spying-for-china": {
 "l": "2026-12-09T06:11:34.109939+00:00",
@@ -1626,7 +1661,7 @@
 "t": "2026-12-02T02:04:50.048248+00:00"
 },
 "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting": {
-"l": "2026-12-11T06:12:06.995818+00:00",
+"l": "2026-12-12T06:11:33.335159+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995818+00:00"
 },
@@ -1720,6 +1755,11 @@
 "s": "Nikkei Asia",
 "t": "2026-12-05T06:11:33.747864+00:00"
 },
+"https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path": {
+"l": "2026-12-12T06:11:33.333492+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333492+00:00"
+},
 "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies": {
 "l": "2026-11-30T08:22:09.538522+00:00",
 "s": "Nikkei Asia",
@@ -1766,7 +1806,7 @@
 "t": "2026-11-29T12:04:17.543791+00:00"
 },
 "https://asia.nikkei.com/spotlight/electric-cars-in-china/china-s-li-auto-goes-to-europe-to-take-on-audi-bmw-and-mercedes-benz": {
-"l": "2026-12-11T06:12:06.995177+00:00",
+"l": "2026-12-12T06:11:33.334635+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995177+00:00"
 },
@@ -1774,11 +1814,6 @@
 "l": "2026-11-30T08:22:09.538677+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-28T08:22:18.508277+00:00"
-},
-"https://asia.nikkei.com/spotlight/electric-cars-in-china/xiaomi-s-new-ev-models-shine-as-company-looks-to-beat-smartphone-dependence": {
-"l": "2026-11-27T08:22:48.646092+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165826+00:00"
 },
 "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax": {
 "l": "2026-12-07T06:11:22.028420+00:00",
@@ -1790,11 +1825,6 @@
 "s": "Nikkei Asia",
 "t": "2026-12-04T06:11:35.246783+00:00"
 },
-"https://asia.nikkei.com/spotlight/esg/japanese-companies-shift-away-from-esg-linked-executive-pay": {
-"l": "2026-11-27T08:22:48.646148+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165884+00:00"
-},
 "https://asia.nikkei.com/spotlight/gender/india-set-to-expand-parliament-reserve-33-of-seats-for-women": {
 "l": "2026-12-07T06:11:22.029014+00:00",
 "s": "Nikkei Asia",
@@ -1805,15 +1835,15 @@
 "s": "Nikkei Asia",
 "t": "2026-12-01T08:22:01.798429+00:00"
 },
-"https://asia.nikkei.com/spotlight/immigration/malaysia-caught-in-bind-over-rohingya-amid-backlash-deportation-dispute": {
-"l": "2026-11-27T08:22:48.646238+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165986+00:00"
-},
 "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-recruitment-of-foreign-truck-drivers-at-just-4-of-goal": {
 "l": "2026-11-30T08:22:09.538482+00:00",
 "s": "Nikkei Asia",
 "t": "2026-11-28T08:22:18.508075+00:00"
+},
+"https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten": {
+"l": "2026-12-12T06:11:33.333389+00:00",
+"s": "Nikkei Asia",
+"t": "2026-12-12T06:11:33.333389+00:00"
 },
 "https://asia.nikkei.com/spotlight/nikkei-asia-award/singapore-maker-of-portable-water-purifiers-wins-nikkei-asia-award": {
 "l": "2026-12-11T06:12:06.997597+00:00",
@@ -1831,7 +1861,7 @@
 "t": "2026-12-01T08:22:01.801273+00:00"
 },
 "https://asia.nikkei.com/spotlight/policy-asia/bangladesh-slashes-red-tape-to-capitalize-on-freelancing-boom": {
-"l": "2026-12-11T06:12:06.995523+00:00",
+"l": "2026-12-12T06:11:33.334926+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995523+00:00"
 },
@@ -1870,13 +1900,8 @@
 "s": "Nikkei Asia",
 "t": "2026-12-10T06:11:08.086403+00:00"
 },
-"https://asia.nikkei.com/spotlight/supply-chain/japan-seeks-supply-chain-mandate-for-chips-other-critical-goods": {
-"l": "2026-11-27T08:22:48.646062+00:00",
-"s": "Nikkei Asia",
-"t": "2026-11-26T08:22:21.165795+00:00"
-},
 "https://asia.nikkei.com/spotlight/supply-chain/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai": {
-"l": "2026-12-11T06:12:06.995645+00:00",
+"l": "2026-12-12T06:11:33.335018+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.995645+00:00"
 },
@@ -1896,7 +1921,7 @@
 "t": "2026-11-29T12:04:17.543740+00:00"
 },
 "https://asia.nikkei.com/techasia/cactus-and-chips-is-tsmc-s-arizona-special-dish": {
-"l": "2026-12-11T06:12:06.996363+00:00",
+"l": "2026-12-12T06:11:33.336240+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-11T06:12:06.996363+00:00"
 },
@@ -1914,16 +1939,6 @@
 "l": "2026-12-11T06:12:06.996904+00:00",
 "s": "Nikkei Asia",
 "t": "2026-12-10T06:11:08.085592+00:00"
-},
-"https://www.sixthtone.com/news/1019146/How Contemporary Art Finds a Home in Small-Town China": {
-"l": "2026-11-27T08:22:59.558789+00:00",
-"s": "Sixth Tone",
-"t": "2026-10-26T08:22:36.170035+00:00"
-},
-"https://www.sixthtone.com/news/1019158/China Develops 1-Gram, Wireless Microscope for Lab Animal Use": {
-"l": "2026-11-27T08:22:59.558904+00:00",
-"s": "Sixth Tone",
-"t": "2026-10-24T08:14:29.452390+00:00"
 },
 "https://www.sixthtone.com/news/1019159/Chinese Reality Show\u2019s Medical Students Criticized as Incompetent": {
 "l": "2026-11-29T12:04:30.670995+00:00",
@@ -2026,254 +2041,259 @@
 "t": "2026-11-06T08:21:59.818785+00:00"
 },
 "https://www.sixthtone.com/news/1019228/A Bad Review, a Suicide, and a Debate Over Cyberbullying in China": {
-"l": "2026-12-11T06:12:26.223711+00:00",
+"l": "2026-12-12T06:11:42.064316+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-09T08:23:10.320045+00:00"
 },
 "https://www.sixthtone.com/news/1019236/More Chinese Regions to Require Autumn and Spring School Breaks": {
-"l": "2026-12-11T06:12:26.223514+00:00",
+"l": "2026-12-12T06:11:42.064162+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-10T08:21:49.467591+00:00"
 },
 "https://www.sixthtone.com/news/1019239/Postscript: China Opens School Dedicated to Ancient Chinese Writing": {
-"l": "2026-12-11T06:12:26.223092+00:00",
+"l": "2026-12-12T06:11:42.063854+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-10T08:21:49.467333+00:00"
 },
 "https://www.sixthtone.com/news/1019240/From 6G to Aerospace, New Tech Takes the Stage at CIIE": {
-"l": "2026-12-11T06:12:26.222860+00:00",
+"l": "2026-12-12T06:11:42.063658+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-11T08:22:53.257967+00:00"
 },
 "https://www.sixthtone.com/news/1019244/What a Lost City Can Tell Us About Chinese Civilization\u2019s \u2018First Draft\u2019": {
-"l": "2026-12-11T06:12:26.222212+00:00",
+"l": "2026-12-12T06:11:42.063199+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-12T08:22:14.033961+00:00"
 },
 "https://www.sixthtone.com/news/1019245/Fallback to First Choice: Why Chinese Parents Are Rethinking Vocational Schools": {
-"l": "2026-12-11T06:12:26.223307+00:00",
+"l": "2026-12-12T06:11:42.064013+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-10T08:21:49.467484+00:00"
 },
 "https://www.sixthtone.com/news/1019249/\u2018Sisters, Stand Up!\u2019 A Bar\u2019s Urinals for Women Make a Splash in China": {
-"l": "2026-12-11T06:12:26.222450+00:00",
+"l": "2026-12-12T06:11:42.063353+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-12T08:22:14.034229+00:00"
 },
 "https://www.sixthtone.com/news/1019251/Collage: Robots, Health and New Tech at China Expo": {
-"l": "2026-12-11T06:12:26.222660+00:00",
+"l": "2026-12-12T06:11:42.063509+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-11T08:22:53.257740+00:00"
 },
 "https://www.sixthtone.com/news/1019254/Zero-Sum: Nanjing Noodle Shops Set a Price Rivals Can\u2019t Match": {
-"l": "2026-12-11T06:12:26.221905+00:00",
+"l": "2026-12-12T06:11:42.063039+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-13T08:22:29.571861+00:00"
 },
 "https://www.sixthtone.com/news/1019255/China\u2019s Hospital Companions Learn Where to Draw the Line": {
-"l": "2026-12-11T06:12:26.221060+00:00",
+"l": "2026-12-12T06:11:42.062876+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-13T08:22:29.571715+00:00"
 },
 "https://www.sixthtone.com/news/1019256/What Made Jade So Valuable in Ancient China and the Americas?": {
-"l": "2026-12-11T06:12:26.220339+00:00",
+"l": "2026-12-12T06:11:42.062342+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-16T08:23:11.944788+00:00"
 },
 "https://www.sixthtone.com/news/1019257/Lu Xun\u2019s Overlooked Translations That Shaped Modern Chinese Literature": {
-"l": "2026-12-11T06:12:26.219348+00:00",
+"l": "2026-12-12T06:11:42.061480+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-18T08:22:19.251843+00:00"
 },
 "https://www.sixthtone.com/news/1019262/China\u2019s Short Dramas See Quality Shift With AI-Made Historical Hit": {
-"l": "2026-12-11T06:12:26.220542+00:00",
+"l": "2026-12-12T06:11:42.062511+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-14T08:23:02.101443+00:00"
 },
 "https://www.sixthtone.com/news/1019263/How \u2018Anxious China\u2019 Changed Its Mind About Psychotherapy": {
-"l": "2026-12-11T06:12:26.220737+00:00",
+"l": "2026-12-12T06:11:42.062671+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-13T08:22:29.571526+00:00"
 },
 "https://www.sixthtone.com/news/1019269/A Chinese Medical Drama\u2019s Remedy for Big-City Blues: Go Home": {
-"l": "2026-12-11T06:12:26.219925+00:00",
+"l": "2026-12-12T06:11:42.062014+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-17T08:22:08.963600+00:00"
 },
 "https://www.sixthtone.com/news/1019274/Shanghai Sacks Two Scientists Over Child\u2019s Death in Gene Trial": {
-"l": "2026-12-11T06:12:26.220144+00:00",
+"l": "2026-12-12T06:11:42.062179+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-17T08:22:08.963827+00:00"
 },
 "https://www.sixthtone.com/news/1019275/China\u2019s Basic Insurance to Cover CAR T-Cell Cancer Therapy": {
-"l": "2026-12-11T06:12:26.219734+00:00",
+"l": "2026-12-12T06:11:42.061847+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-18T08:22:19.252159+00:00"
 },
 "https://www.sixthtone.com/news/1019284/Bot, Interrupted: DeepSeek Users Report New Limits on Free Chats": {
-"l": "2026-12-11T06:12:26.219135+00:00",
+"l": "2026-12-12T06:11:42.061280+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-19T08:22:38.268687+00:00"
 },
 "https://www.sixthtone.com/news/1019288/Lesson in Endurance: China\u2019s Schools Start Later to Ease Burden on Students": {
-"l": "2026-12-11T06:12:26.219543+00:00",
+"l": "2026-12-12T06:11:42.061652+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-18T08:22:19.252018+00:00"
 },
 "https://www.sixthtone.com/news/1019293/China Proposes Tougher Rules to Curb Skills Certification Fraud": {
-"l": "2026-12-11T06:12:26.218917+00:00",
+"l": "2026-12-12T06:11:42.060878+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-20T08:22:43.412321+00:00"
 },
 "https://www.sixthtone.com/news/1019294/Why China\u2019s Latest Blockbuster Game Had a Change of Heart": {
-"l": "2026-12-11T06:12:26.218721+00:00",
+"l": "2026-12-12T06:11:42.055835+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-20T08:22:43.412084+00:00"
 },
 "https://www.sixthtone.com/news/1019298/China\u2019s Cargo Drones Take Off With Two Successful Trials": {
-"l": "2026-12-11T06:12:26.218526+00:00",
+"l": "2026-12-12T06:11:42.055578+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-20T08:22:43.411834+00:00"
 },
 "https://www.sixthtone.com/news/1019305/Chinese Archaeologists Announce Findings From Four Key Sites": {
-"l": "2026-12-11T06:12:26.218110+00:00",
+"l": "2026-12-12T06:11:42.055185+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-24T08:22:17.721194+00:00"
 },
 "https://www.sixthtone.com/news/1019306/Motherhood, Happiness, and the Pursuit of Slime Molds in China": {
-"l": "2026-12-11T06:12:26.214894+00:00",
+"l": "2026-12-12T06:11:42.053582+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-01T08:22:08.239978+00:00"
 },
 "https://www.sixthtone.com/news/1019307/Lost Ground: China\u2019s Coffee Brands Break Starbucks and Nestl\u00e9\u2019s Grip on Yunnan": {
-"l": "2026-12-11T06:12:26.218329+00:00",
+"l": "2026-12-12T06:11:42.055339+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-23T08:22:47.746925+00:00"
 },
 "https://www.sixthtone.com/news/1019309/A Simple Question About Leftovers Divides China\u2019s Internet": {
-"l": "2026-12-11T06:12:26.217684+00:00",
+"l": "2026-12-12T06:11:42.054881+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-25T08:22:49.387370+00:00"
 },
 "https://www.sixthtone.com/news/1019315/Singled Out: What\u2019s Behind the Mismatch on China\u2019s Marriage Market?": {
-"l": "2026-12-11T06:12:26.217888+00:00",
+"l": "2026-12-12T06:11:42.055038+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-24T08:22:17.721030+00:00"
 },
 "https://www.sixthtone.com/news/1019318/A Chinese University\u2019s New Weekly Allowance: 100 Million AI Tokens": {
-"l": "2026-12-11T06:12:26.217469+00:00",
+"l": "2026-12-12T06:11:42.054706+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-26T08:22:35.202133+00:00"
 },
 "https://www.sixthtone.com/news/1019319/The Costly Little Toys Taking Chinese Men for a Spin": {
-"l": "2026-12-11T06:12:26.217253+00:00",
+"l": "2026-12-12T06:11:42.054551+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-26T08:22:35.201954+00:00"
 },
 "https://www.sixthtone.com/news/1019323/Quick Thrills or Hard-Won Catharsis? A Chinese Professor on Short Dramas and Classics": {
-"l": "2026-12-11T06:12:26.215410+00:00",
+"l": "2026-12-12T06:11:42.053923+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-30T08:22:19.789651+00:00"
 },
 "https://www.sixthtone.com/news/1019324/Farmers\u2019 Markets for the Masses: The Key to China\u2019s Vibrant Local Food Culture": {
-"l": "2026-12-11T06:12:26.216630+00:00",
+"l": "2026-12-12T06:11:42.054249+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-28T08:22:25.589717+00:00"
 },
 "https://www.sixthtone.com/news/1019331/Phones Banned, Chinese Students Turn to Paper Short Dramas": {
-"l": "2026-12-11T06:12:26.216840+00:00",
+"l": "2026-12-12T06:11:42.054399+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-27T08:22:59.552372+00:00"
 },
 "https://www.sixthtone.com/news/1019334/Chinese American Fields Medalist Calls for Math Collaboration in AI Age": {
-"l": "2026-12-11T06:12:26.216388+00:00",
+"l": "2026-12-12T06:11:42.054088+00:00",
 "s": "Sixth Tone",
 "t": "2026-11-28T08:22:25.589513+00:00"
 },
 "https://www.sixthtone.com/news/1019337/Parents\u2019 DNA Helps Detect Disease in Embryos: New Chinese Study": {
-"l": "2026-12-11T06:12:26.215106+00:00",
+"l": "2026-12-12T06:11:42.053749+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-01T08:22:08.240284+00:00"
 },
 "https://www.sixthtone.com/news/1019339/Ball Sizes to Match Rules, China Pitches New Youth Football Plan": {
-"l": "2026-12-11T06:12:26.214697+00:00",
+"l": "2026-12-12T06:11:42.053416+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-02T02:05:01.321787+00:00"
 },
 "https://www.sixthtone.com/news/1019340/Speaking Like a Sailor: How Three Everyday Words Traveled From Canton Docks to Dictionaries": {
-"l": "2026-12-11T06:12:26.214310+00:00",
+"l": "2026-12-12T06:11:42.053096+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-03T06:07:52.415138+00:00"
 },
 "https://www.sixthtone.com/news/1019341/China Issues AI Literacy Requirements for K-12 Students": {
-"l": "2026-12-11T06:12:26.214502+00:00",
+"l": "2026-12-12T06:11:42.053252+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-03T06:07:52.415272+00:00"
 },
 "https://www.sixthtone.com/news/1019345/Guerrilla Urbanism: The \u2018Bolt-Pulling Brothers\u2019 Tackling China\u2019s Sidewalk Safety": {
-"l": "2026-12-11T06:12:26.213656+00:00",
+"l": "2026-12-12T06:11:42.052573+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-04T06:11:42.962079+00:00"
 },
 "https://www.sixthtone.com/news/1019346/China\u2019s 2026 in Buzzwords: The Year AI Got a Word In": {
-"l": "2026-12-11T06:12:26.213871+00:00",
+"l": "2026-12-12T06:11:42.052726+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-04T06:11:42.962291+00:00"
 },
 "https://www.sixthtone.com/news/1019350/China\u2019s AI Cinema Looks to the Future but Clings to the Past": {
-"l": "2026-12-11T06:12:26.213446+00:00",
+"l": "2026-12-12T06:11:42.052414+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-04T06:11:42.961822+00:00"
 },
 "https://www.sixthtone.com/news/1019352/China\u2019s \u2018984.5\u2019 Upstarts Give Elite Schools a Run for Their Students": {
-"l": "2026-12-11T06:12:26.214095+00:00",
+"l": "2026-12-12T06:11:42.052925+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-03T06:07:52.414951+00:00"
 },
 "https://www.sixthtone.com/news/1019355/China Tightens Short Drama Rules, Removing Thousands of Videos": {
-"l": "2026-12-11T06:12:26.213233+00:00",
+"l": "2026-12-12T06:11:42.052247+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-05T06:11:48.817530+00:00"
 },
 "https://www.sixthtone.com/news/1019362/Gansu Builds Burrows for Wild Cats a Wind Farm Report Overlooked": {
-"l": "2026-12-11T06:12:26.212985+00:00",
+"l": "2026-12-12T06:11:42.052079+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-08T06:11:35.432067+00:00"
 },
 "https://www.sixthtone.com/news/1019363/Vogue China Editor Quits After \u2018Poverty Relief\u2019 Jab at Student": {
-"l": "2026-12-11T06:12:26.212574+00:00",
+"l": "2026-12-12T06:11:42.051702+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-09T06:11:46.188906+00:00"
 },
 "https://www.sixthtone.com/news/1019365/Can China\u2019s Rural Grandmothers Reinvent Themselves Online?": {
-"l": "2026-12-11T06:12:26.212782+00:00",
+"l": "2026-12-12T06:11:42.051909+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-08T06:11:35.431872+00:00"
 },
 "https://www.sixthtone.com/news/1019369/Family Plan: China Lets Relatives Pool Medical Funds Nationwide": {
-"l": "2026-12-11T06:12:26.212073+00:00",
+"l": "2026-12-12T06:11:42.051331+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-10T06:11:16.758246+00:00"
 },
 "https://www.sixthtone.com/news/1019370/Heads Up! Can China\u2019s AI Classrooms Really Tell When Students Are Learning?": {
-"l": "2026-12-11T06:12:26.212356+00:00",
+"l": "2026-12-12T06:11:42.051517+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-09T06:11:46.188650+00:00"
 },
 "https://www.sixthtone.com/news/1019372/The Unsolved Mystery of Ancient China\u2019s Jade Cong": {
-"l": "2026-12-11T06:12:26.211354+00:00",
+"l": "2026-12-12T06:11:42.050545+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-11T06:12:26.211354+00:00"
 },
 "https://www.sixthtone.com/news/1019376/China Uncovers 41 \u2018Ghost Pharmacies\u2019 at Single Residential Compound": {
-"l": "2026-12-11T06:12:26.211604+00:00",
+"l": "2026-12-12T06:11:42.050946+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-11T06:12:26.211604+00:00"
 },
 "https://www.sixthtone.com/news/1019377/China Is Falling for a Sport You Can Play With a Frying Pan": {
-"l": "2026-12-11T06:12:26.211820+00:00",
+"l": "2026-12-12T06:11:42.051149+00:00",
 "s": "Sixth Tone",
 "t": "2026-12-10T06:11:16.758036+00:00"
+},
+"https://www.sixthtone.com/news/1019382/China\u2019s Smart Driving Debate Takes a New Turn: Subscription Fees": {
+"l": "2026-12-12T06:11:42.050189+00:00",
+"s": "Sixth Tone",
+"t": "2026-12-12T06:11:42.050189+00:00"
 }
 }
 }
