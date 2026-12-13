@@ -172,6 +172,10 @@ class SimplifiedMultiStageAnalyzer:
                 output_tokens += gate_out
                 cost += gate_cost
                 self._apply_editorial_rules(issue, sorted_articles)
+                fix_in, fix_out, fix_cost = self._repair_issue(issue, sorted_articles)
+                input_tokens += fix_in
+                output_tokens += fix_out
+                cost += fix_cost
 
             total_tokens = input_tokens + output_tokens
             ai_cost_controller.record_cost(cost, total_tokens, "single_call_analysis")
@@ -665,18 +669,32 @@ FIELD DEFINITIONS:
         # Big number: must add something the issue doesn't already say. The
         # backup candidate runs only when the first one is dropped.
         candidates = [b for b in (issue.big_number, getattr(issue, 'big_number_backup', None)) if b]
+        if not candidates:
+            self._note("Big number: the analyzer returned none")
         issue.big_number = None
+        soft_dropped = []
         for rank, bn in enumerate(candidates):
             reason = self._big_number_reason(bn, issue, by_url)
             if reason:
                 self._note(f"Big number{' backup' if rank else ''} dropped ({reason}): "
                            f"{bn.value} — {bn.context[:60]}")
+                if reason in self.BIG_NUMBER_SOFT_REASONS:
+                    soft_dropped.append((reason, bn))
                 continue
             if rank:
                 self._note(f"Big number backup used: {bn.value} — {bn.context[:60]}")
             issue.big_number = bn
             break
         issue.big_number_backup = None
+        # Fallbacks (13 of 41 issues in 11-03..12-13 ran without one): a quick
+        # hit's own figure, moved out of ALSO TODAY so nothing is said twice.
+        # _repair_issue() then asks the model once more and, last, runs a
+        # candidate dropped only for a running storyline or a story's event.
+        if issue.big_number is None:
+            promoted = self._big_number_from_quick_hit(issue, by_url)
+            if promoted is not None:
+                issue.big_number = promoted
+        self._bn_soft_dropped = soft_dropped
 
         # Ranking sanity: order is editorial, but flag a contradiction
         for i in range(1, len(issue.stories)):
@@ -710,6 +728,208 @@ FIELD DEFINITIONS:
 
     STALE_RERUN_OVERLAP = 0.4
 
+    def _small_call(self, prompt: str):
+        """One short model call: (text, in_tok, out_tok, cost)."""
+        response = self.client.messages.create(
+            model=Config.AI_MODEL,
+            max_tokens=Config.AI_MAX_TOKENS or 16000,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        text = extract_response_text(response)
+        in_tok, out_tok, cost = response_tokens_and_cost(response, prompt, text)
+        return text, in_tok, out_tok, cost
+
+    def _repair_issue(self, issue: IssueContent, articles: List[Article]) -> Tuple[int, int, float]:
+        """Second chances after the editorial screens, each one short model
+        call made only when needed: a big number when none survived, and a
+        hedged headline when one states as fact what its body calls
+        unconfirmed. Returns (in_tok, out_tok, cost)."""
+        total = [0, 0, 0.0]
+
+        def call(prompt):
+            text, i, o, c = self._small_call(prompt)
+            total[0] += i
+            total[1] += o
+            total[2] += c
+            return text
+
+        if issue.big_number is None and articles:
+            try:
+                self._big_number_second_chance(issue, articles, call)
+            except Exception as e:
+                logger.warning(f"Big number second chance failed: {e}")
+        if issue.big_number is None and getattr(self, "_bn_soft_dropped", None):
+            reason, bn = self._bn_soft_dropped[0]
+            self._note(f"Big number fallback used (only {reason}): {bn.value} — {bn.context[:60]}")
+            issue.big_number = bn
+        if issue.big_number is None:
+            self._note("Big number: none passed the screens — section omitted")
+
+        overclaiming = [i for i, st in enumerate(issue.stories)
+                        if headline_overclaims(st.story_title, st.why_important, st.what_overlooked)]
+        if overclaiming:
+            try:
+                self._hedge_headlines(issue, overclaiming, call)
+            except Exception as e:
+                logger.warning(f"Headline rewrite failed: {e}")
+        return total[0], total[1], round(total[2], 6)
+
+    BIG_NUMBER_POOL = 45
+
+    def _big_number_second_chance(self, issue: IssueContent, articles: List[Article], call) -> None:
+        """Ask for three big-number candidates from articles that are not
+        about today's stories; run the first that passes every screen."""
+        story_urls = {u for s in issue.stories for u in (s.sources or [])}
+        story_clusters = {getattr(a, 'cluster_id', None) for a in articles if a.url in story_urls} - {None}
+        pool = [(i, a) for i, a in enumerate(articles)
+                if a.url not in story_urls and getattr(a, 'cluster_id', None) not in story_clusters
+                and re.search(r"\d", f"{a.title} {(a.summary or '')[:300]}")][:self.BIG_NUMBER_POOL]
+        if not pool:
+            return
+        listing = "\n".join(f"[{i}] {a.source}: {a.title} — {(a.summary or '')[:300]}" for i, a in pool)
+        covered = "\n".join(f"- {s.story_title}" for s in issue.stories)
+        prompt = (
+            "You pick THE BIG NUMBER for a world-news brief: one striking, verifiable figure from one "
+            "of the articles below that tells the reader something about a world event of the last day. "
+            "Rules: the figure must appear in the article text; it must describe today's event, not a "
+            "past year's background; no zero; no sports, entertainment, celebrity, domestic crime or "
+            "accidents; not about these stories, which the issue already covers:\n" + covered + "\n\n"
+            "Articles:\n" + listing + "\n\n"
+            "Return ONLY a JSON array of up to 3 candidates from DIFFERENT events, best first: "
+            '[{"value": "1.4 million", "context": "One sentence, max 25 words: what the number is and '
+            'why it is striking.", "article_index": 12}]. No markdown, no commentary.')
+        text = call(prompt)
+        cleaned = re.sub(r"```(?:json)?\s*", "", text or "").strip("`").strip()
+        match = re.search(r"\[.*\]", cleaned, re.DOTALL)
+        if not match:
+            self._note("Big number second chance: no JSON in the reply")
+            return
+        by_url = {a.url: a for a in articles}
+        for raw in json.loads(match.group()):
+            if not (isinstance(raw, dict) and raw.get("value") and raw.get("context")):
+                continue
+            bn = BigNumber(value=str(raw["value"]).strip(), context=str(raw["context"]).strip(),
+                           url=self._article_url(raw.get("article_index"), articles))
+            if not bn.url:
+                continue
+            art = by_url[bn.url]
+            # the figure must be in the source, not invented
+            figures = numbers_in(bn.value)
+            if not figures or not figures <= numbers_in(f"{art.title} {art.summary or ''}"):
+                self._note(f"Big number second chance dropped (figure not in its article): {bn.value}")
+                continue
+            reason = self._big_number_reason(bn, issue, by_url)
+            if reason:
+                self._note(f"Big number second chance dropped ({reason}): {bn.value} — {bn.context[:60]}")
+                continue
+            self._note(f"Big number second chance used: {bn.value} — {bn.context[:60]}")
+            issue.big_number = bn
+            return
+
+    def _hedge_headlines(self, issue: IssueContent, indexes: List[int], call) -> None:
+        """Rewrite headlines that state an unconfirmed claim as fact so they
+        attribute it; keep the original (and its quality flag) when the
+        rewrite still overclaims or is too long."""
+        items = [{"index": i, "headline": issue.stories[i].story_title,
+                  "body": f"{issue.stories[i].why_important} {issue.stories[i].what_overlooked}"[:1200]}
+                 for i in indexes]
+        prompt = (
+            "Each headline below states as fact something its own body says is unconfirmed. Rewrite "
+            "each headline so it is accurate: attribute the claim (\"X says …\", \"reports: …\") or "
+            "state only what is confirmed. Keep it concrete, sentence case, max 60 characters, no "
+            "question marks, no clickbait.\n\n" + json.dumps(items, ensure_ascii=False, indent=1) +
+            "\n\nReturn ONLY a JSON array: [{\"index\": 0, \"headline\": \"...\"}]. No commentary.")
+        text = call(prompt)
+        cleaned = re.sub(r"```(?:json)?\s*", "", text or "").strip("`").strip()
+        match = re.search(r"\[.*\]", cleaned, re.DOTALL)
+        if not match:
+            self._note("Headline rewrite: no JSON in the reply")
+            return
+        flags = self.meta.setdefault("quality_flags", [])
+        for raw in json.loads(match.group()):
+            idx = raw.get("index") if isinstance(raw, dict) else None
+            if idx not in indexes:
+                continue
+            story = issue.stories[idx]
+            new = str(raw.get("headline") or "").strip().strip('"').rstrip(".")
+            if not new or len(new) > 70 or "?" in new or \
+                    headline_overclaims(new, story.why_important, story.what_overlooked):
+                self._note(f"Headline rewrite rejected: {new[:70]!r}")
+                continue
+            old = story.story_title
+            story.story_title = new
+            flag = f"headline_overclaims: {old}"
+            if flag in flags:
+                flags.remove(flag)
+            self._note(f"Headline hedged (body calls the claim unconfirmed): {old!r} -> {new!r}")
+            # the inbox subject usually restates the lead's claim
+            if idx == 0 and issue.email_subject and len(new) <= 60 and \
+                    headline_overclaims(issue.email_subject, story.why_important, story.what_overlooked):
+                self._note(f"Email subject replaced by the hedged headline: {issue.email_subject!r}")
+                issue.email_subject = new
+
+    # Reasons a dropped big number may still run when nothing else can
+    BIG_NUMBER_SOFT_REASONS = ("part of a running storyline", "same event as a story")
+    MIN_QUICK_HITS_AFTER_PROMOTION = 5
+
+    _FIGURE = re.compile(
+        r"(?<![\w.,/-])([$€£¥]\s?)?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)"
+        r"(\s?(?:%|percent\b|per cent\b)|\s(?:million|billion|trillion)\b)?(?![\w-]*\d)")
+
+    @classmethod
+    def _striking_figure(cls, text: str) -> Optional[Tuple[float, str]]:
+        """(strength, display value) of the most striking figure in `text`:
+        an amount, share or count of 10+, never a year, a one-digit count or
+        zero. None when the text has no such figure."""
+        best = None
+        for m in cls._FIGURE.finditer(text or ""):
+            cur, num, unit = m.group(1) or "", m.group(2), (m.group(3) or "").strip()
+            try:
+                n = float(num.replace(",", ""))
+            except ValueError:
+                continue
+            if n == 0:
+                continue
+            if not cur and not unit and "," not in num and re.fullmatch(r"(19|20)\d\d", num):
+                continue  # a year
+            if unit in ("percent", "per cent"):
+                unit = "%"
+            if cur or unit in ("million", "billion", "trillion"):
+                strength = 3.0
+            elif unit == "%":
+                strength = 2.5
+            elif n >= 1000:
+                strength = 2.0
+            elif n >= 10:
+                strength = 1.0
+            else:
+                continue
+            value = f"{cur}{num}{'%' if unit == '%' else (' ' + unit if unit else '')}"
+            if best is None or strength > best[0]:
+                best = (strength, value)
+        return best
+
+    def _big_number_from_quick_hit(self, issue, by_url):
+        """Move the quick hit with the most striking figure into the big
+        number slot (the hit leaves ALSO TODAY), or None."""
+        if len(issue.quick_hits) <= self.MIN_QUICK_HITS_AFTER_PROMOTION:
+            return None
+        ranked = []
+        for i, hit in enumerate(issue.quick_hits):
+            fig = self._striking_figure(hit.text)
+            if fig:
+                ranked.append((-fig[0], i, fig[1], hit))
+        for _, i, value, hit in sorted(ranked, key=lambda r: (r[0], r[1])):
+            bn = BigNumber(value=value, context=hit.text, url=hit.url)
+            rest = issue.quick_hits[:i] + issue.quick_hits[i + 1:]
+            kept, issue.quick_hits = issue.quick_hits, rest
+            reason = self._big_number_reason(bn, issue, by_url)
+            if reason is None:
+                self._note(f"Big number taken from a quick hit (moved out of ALSO TODAY): {value} — {hit.text[:60]}")
+                return bn
+            issue.quick_hits = kept
+        return None
+
     def _big_number_reason(self, bn, issue, by_url) -> Optional[str]:
         """Why this big number cannot run, or None."""
         issue_texts = ([f"{s.story_title} {s.why_important} {s.what_overlooked}" for s in issue.stories]
@@ -738,6 +958,9 @@ FIELD DEFINITIONS:
             return f"background figure from {earlier_year(bn.context)}, not today's event"
         if not re.search(r"\d", bn.value or ""):
             return "not a figure"
+        # 11-26 ran "0" as the big number: zero is an absence, not a figure
+        if not re.search(r"[1-9]", bn.value or ""):
+            return "zero is not a striking figure"
         if (getattr(self, "storylines", None) or StorylineIndex([])).match(bn_text, days=3):
             return "part of a running storyline"
         return None

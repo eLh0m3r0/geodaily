@@ -125,10 +125,11 @@ yaounde kinshasa brazzaville libreville bangui ndjamena ouagadougou conakry free
 lome cotonou bissau banjul abidjan yamoussoukro nuuk delhi tehran ramallah
 """.split())
 # Outlet names quoted in the copy ("A Foreign Policy analysis says …",
-# 10-29: "policy" keyed a storyline that dropped an Ethiopia quick hit)
+# 10-29: "policy" keyed a storyline that dropped an Ethiopia quick hit;
+# 12-06: "The Diplomat" made "diplomat" a storyline that ran in DEVELOPING)
 _OUTLET_WORDS = frozenset("""
 policy times post journal tribune herald guardian telegraph review monitor gazette daily
-weekly news press observer standard express reuters afp bloomberg dawn hindu nikkei
+weekly news press observer standard express reuters afp bloomberg dawn hindu nikkei diplomat
 """.split())
 # Common first names alone identify nobody (10-31 shadow run: "john" tied a
 # Ghana nuclear-plant quick hit to an earlier item and dropped it). They are
@@ -156,9 +157,16 @@ luis miguel antonio francisco pedro manuel jorge ana sergio ivan igor olga elena
 natalia viktor vladimir alexei andrei dmitri mikhail nikolai oleksandr volodymyr wang li
 zhang liu chen yang huang zhao kim lee park
 """.split())
+# Acronyms of everyday actors that recur alone in unrelated items (RAF,
+# ANC keyed false storylines in 11-2026) but stay part of a name's phrase,
+# like first names: "RAF Fairford" is still the storyline "raf fairford".
+_NOT_ALONE = _FIRST_NAMES | frozenset({"raf", "anc"})
 GENERIC_TERMS = GENERIC_TERMS | _COUNTRIES | _US_STATES | _GEOGRAPHY | _CAPITALS | _OUTLET_WORDS
 
-# Capitalised words that are titles, months or sentence furniture, not names
+# Capitalised words that are titles, months or sentence furniture, not names.
+# Common nouns capitalised inside a name count as furniture too (12-07..12-11:
+# 'Nobel Peace Prize', 'Kingdom Tower', 'Flight MH370', 'Wall Street' keyed
+# storylines 'peace', 'tower', 'flight', 'wall' that tied unrelated items).
 _COMMON_CAPS = frozenset("""
 the a an and or but of in on at for with as by from to into after before
 president prime minister ministers minister's foreign defense defence interior
@@ -202,6 +210,8 @@ citizens victims survivors journalists companies firms markets investors lawmake
 cities towns countries thousands hundreds millions billions dozens several many more most least
 first second third last next early late total number percent cases toll killed dead deaths
 wounded injured missing arrested detained
+peace prize prizes award awards tower towers flight flights wall street guard guards task
+data asian asians republicans democrats democrat diplomats
 """.split())
 
 _CAP_SEQ = re.compile(r"\b([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,2})")
@@ -264,7 +274,7 @@ def distinctive_tokens(term: str, any_case: bool = False) -> Set[str]:
                 p_[:1].islower() for p_ in parts[1:]):
             continue
         if ((any_case or w[:1].isupper()) and (len(t) >= 4 or acronym) and t not in GENERIC_TERMS
-                and t not in _COMMON_CAPS and t not in _FIRST_NAMES and not t.isdigit()):
+                and t not in _COMMON_CAPS and t not in _NOT_ALONE and not t.isdigit()):
             name_tokens.add(t)
             clean = w.strip(" .,'\"")
             if _fold(clean) != clean:

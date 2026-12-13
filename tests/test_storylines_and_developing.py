@@ -61,7 +61,7 @@ HISTORY = [  # newest first, as load_issue_history returns it
 def test_distinctive_tokens_keep_names_and_drop_generic_actors():
     assert distinctive_tokens("Russia") == set()
     assert distinctive_tokens("housing protests") == set()
-    assert "fairford" in distinctive_tokens("RAF Fairford")
+    assert {"raf fairford", "fairford"} <= distinctive_tokens("RAF Fairford")
     assert "flydubai" in distinctive_tokens("flydubai", any_case=True)
     assert distinctive_tokens("International Criminal Court") == set()
 
@@ -604,3 +604,123 @@ def test_domestic_court_case_is_no_blindspot_1101(persp):
     icj = [art("ICJ rules on Guyana-Venezuela border dispute", "https://a.com/c2", "The Hindu", "south_asia", False, "c2"),
            art("World court sides with Guyana in Essequibo case", "https://b.com/c2", "Dawn", "south_asia", False, "c2")]
     assert len(persp._blindspot_candidates([story("Ukraine hits Moscow")], icj)) == 1
+
+
+# ----------------------------------------------------------------------
+# 2026-12 fixes: big number fallbacks, false storyline keys, headline hedge
+# ----------------------------------------------------------------------
+
+def test_common_nouns_inside_names_are_not_storylines_1211():
+    """12-07..12-11: 'Nobel Peace Prize', 'Kingdom Tower', 'Flight MH370',
+    'Wall Street' and the outlet 'The Diplomat' keyed storylines 'peace',
+    'tower', 'flight', 'wall', 'diplomat'; RAF/ANC alone are actors."""
+    for text, bad in [("Navi Pillay accepted the Nobel Peace Prize in Oslo.", {"peace", "prize"}),
+                      ("A Houthi strike damaged Riyadh's Kingdom Tower.", {"tower"}),
+                      ("The search for Flight MH370 resumed.", {"flight"}),
+                      ("Exchanges extended Wall Street hours to Asia.", {"wall", "street"}),
+                      ("A crackdown The Diplomat links to state security.", {"diplomat"}),
+                      ("Four Republicans joined the National Guard Task Force on Asian Data.",
+                       {"republicans", "guard", "task", "asian", "data"}),
+                      ("The ANC and the RAF issued statements.", {"anc", "raf"})]:
+        assert not (proper_terms(text) & bad), text
+    assert {"raf fairford", "fairford"} <= distinctive_tokens("RAF Fairford")
+
+
+def test_zero_is_never_the_big_number_1126(analyzer):
+    issue = IssueContent(stories=[story("Fresh lead")],
+                         big_number=BigNumber("0", "Countries that recognised the junta's election result this week."))
+    analyzer._apply_editorial_rules(issue, [])
+    assert issue.big_number is None
+
+
+def test_striking_figure_skips_years_dates_tallies_and_small_counts():
+    f = SimplifiedMultiStageAnalyzer._striking_figure
+    assert f("Floods displaced 1.4 million people") == (3.0, "1.4 million")
+    assert f("Barrow won with about 39 percent of the vote")[1] == "39%"
+    assert f("Exports fell to 1,450 tonnes")[1] == "1,450"
+    for text in ["The search for Flight MH370 resumed in 2026", "Talks on 2026-12-11",
+                 "The Senate voted 82-14", "Five ships and 3 jets", "0 casualties"]:
+        assert f(text) is None, text
+
+
+def test_quick_hit_figure_becomes_the_big_number_when_none_survives_1211(analyzer):
+    hits = [QuickHit(text=f"Chile's foreign ministry summoned envoy number {c} over a fishing row.", url=f"https://q/{c}")
+            for c in "abcde"]
+    hits.insert(2, QuickHit(text="Sudan's army said floods displaced 1.4 million people in Darfur camps.", url="https://q/s"))
+    issue = IssueContent(stories=[story("Fresh lead")], quick_hits=hits)
+    analyzer._apply_editorial_rules(issue, [])
+    assert issue.big_number.value == "1.4 million" and issue.big_number.url == "https://q/s"
+    assert len(issue.quick_hits) == 5 and not any("Sudan" in h.text for h in issue.quick_hits)
+
+
+def test_quick_hits_are_not_thinned_below_five_for_a_big_number(analyzer):
+    hits = [QuickHit(text="Sudan's army said floods displaced 1.4 million people in Darfur camps.")] + \
+           [QuickHit(text=f"Chile's foreign ministry summoned envoy {c}.") for c in "abcd"]
+    issue = IssueContent(stories=[story("Fresh lead")], quick_hits=hits)
+    analyzer._apply_editorial_rules(issue, [])
+    assert issue.big_number is None and len(issue.quick_hits) == 5
+
+
+class _Reply:
+    def __init__(self, text):
+        self.text = text
+
+
+def _with_replies(analyzer, *replies):
+    calls = []
+
+    def small_call(prompt):
+        calls.append(prompt)
+        return replies[len(calls) - 1], 10, 5, 0.001
+    analyzer._small_call = small_call
+    return calls
+
+
+def test_second_chance_big_number_must_be_in_its_article_1211(analyzer):
+    arts = [art("Lead event", "https://a/0", cluster="c0"),
+            art("Indonesia evacuates 12,000 after Lewotobi eruption", "https://a/1", cluster="c1",
+                summary="Authorities evacuated 12,000 people from villages near Lewotobi."),
+            art("Peru's congress approves 2027 budget of $70 billion", "https://a/2", cluster="c2")]
+    issue = IssueContent(stories=[story("Lead event", sources=["https://a/0"])])
+    analyzer._apply_editorial_rules(issue, arts)
+    reply = json.dumps([{"value": "45,000", "context": "People evacuated near Lewotobi.", "article_index": 1},
+                        {"value": "12,000", "context": "People Indonesia evacuated near the erupting Lewotobi volcano.",
+                         "article_index": 1}])
+    calls = _with_replies(analyzer, reply)
+    analyzer._repair_issue(issue, arts)
+    assert len(calls) == 1 and "Lead event" not in calls[0].split("Articles:")[1]
+    assert issue.big_number.value == "12,000"
+    assert any("not in its article" in a for a in analyzer.meta["editorial_actions"])
+
+
+def test_running_storyline_figure_is_the_last_resort(analyzer):
+    issue = IssueContent(stories=[story("Fresh lead")],
+                         big_number=BigNumber("45", "Mekelle residents killed in Tigray airstrikes on Friday."))
+    analyzer._apply_editorial_rules(issue, [])
+    assert issue.big_number is None
+    analyzer._repair_issue(issue, [])   # no articles, so no model call
+    assert issue.big_number.value == "45"
+    assert any("fallback used (only part of a running storyline)" in a for a in analyzer.meta["editorial_actions"])
+
+
+def test_overclaiming_headline_is_hedged_and_unflagged_1201(analyzer):
+    issue = IssueContent(stories=[story("Kim makes first state visit to Moscow",
+                                        overlooked="No independent source has confirmed the trip.")],
+                         email_subject="Kim's first state visit to Moscow")
+    analyzer._apply_editorial_rules(issue, [])
+    assert analyzer.meta["quality_flags"]
+    _with_replies(analyzer, '[{"index": 0, "headline": "Kim reportedly heads to Moscow, Seoul says"}]')
+    analyzer._repair_issue(issue, [])
+    assert issue.stories[0].story_title == "Kim reportedly heads to Moscow, Seoul says"
+    assert analyzer.meta["quality_flags"] == []
+    assert issue.email_subject == "Kim reportedly heads to Moscow, Seoul says"
+
+
+def test_headline_rewrite_that_still_overclaims_is_rejected(analyzer):
+    issue = IssueContent(stories=[story("Kim makes first state visit to Moscow",
+                                        overlooked="No independent source has confirmed the trip.")])
+    analyzer._apply_editorial_rules(issue, [])
+    _with_replies(analyzer, '[{"index": 0, "headline": "Kim lands in Moscow for first state visit"}]')
+    analyzer._repair_issue(issue, [])
+    assert issue.stories[0].story_title == "Kim makes first state visit to Moscow"
+    assert analyzer.meta["quality_flags"]
