@@ -724,3 +724,18 @@ def test_headline_rewrite_that_still_overclaims_is_rejected(analyzer):
     analyzer._repair_issue(issue, [])
     assert issue.stories[0].story_title == "Kim makes first state visit to Moscow"
     assert analyzer.meta["quality_flags"]
+
+
+def test_ordinary_word_is_not_the_name_it_shares_a_spelling_with_1215():
+    """12-15: 'new euro banknotes featuring birds, rivers and bridges' was
+    moved to DEVELOPING as a 'Rivers' storyline (Nigeria's Rivers state,
+    12-14). A name our copy writes in lower case (flydubai) still matches."""
+    hist = [{"date": "2026-12-14", "stories": ["Nigeria's election campaign turns violent"],
+             "story_terms": [["Atiku Abubakar", "Rivers"]],
+             "quick_hits": ["Gunmen fired on Atiku Abubakar's convoy in Rivers state; he was unharmed."],
+             "developing": [], "big_number": "", "blindspot": ""}] + HISTORY
+    idx = StorylineIndex(hist)
+    assert idx.match("The European Central Bank unveiled new euro banknotes featuring birds, rivers and bridges.") is None
+    m = idx.match("Police in Rivers State arrested four suspects in the convoy attack.")
+    assert m and m[1] == "rivers"
+    assert idx.match("A flydubai pilot was charged in Dubai.", days=5)[1] == "flydubai"
