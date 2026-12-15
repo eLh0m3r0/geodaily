@@ -367,9 +367,27 @@ class StorylineIndex:
         # so only the 10-03 story carried it, and on 10-07 that story was
         # outside the 3-day window — a flydubai quick hit went through.
         vocab = {t for e in self.entries for t in e.terms if " " not in t and len(t) >= 5}
+        # Names our own copy writes in lower case (flydubai) match in any
+        # case; every other name must be capitalised where it occurs, so an
+        # ordinary word is not the name it shares a spelling with (12-15:
+        # euro banknotes "featuring birds, rivers" were tied to Nigeria's
+        # Rivers state and moved to DEVELOPING under the label "Rivers").
+        self.lower_native = {t for t in vocab
+                             if any(re.search(r"(?<![\w])" + re.escape(t) + r"(?![\w])", _fold(e.text))
+                                    for e in self.entries)}
         for e in self.entries:
             low = _norm(e.text)
-            e.terms |= {t for t in vocab if t not in e.terms and text_has(low, t)}
+            e.terms |= {t for t in vocab if t not in e.terms and self._mentions(e.text, low, t)}
+
+    def _mentions(self, text: str, low: str, term: str) -> bool:
+        """`term` occurs in `text` as a name (see lower_native)."""
+        if not text_has(low, term):
+            return False
+        if " " in term or term in getattr(self, "lower_native", ()):
+            return True
+        suffix = r"\w{0,3}" if len(term) >= 5 else ""
+        return any(m.group(0)[:1].isupper() for m in re.finditer(
+            r"(?<![\w])" + re.escape(term) + suffix + r"(?![\w])", _fold(text), re.IGNORECASE))
 
     def _recent(self, days: int, kinds: Optional[Iterable[str]]) -> List[Entry]:
         keep = set(self.dates[:days])
@@ -387,7 +405,7 @@ class StorylineIndex:
             own |= distinctive_tokens(t, any_case=" " not in t.strip())
         for entry in self._recent(days, kinds):
             for term in sorted(entry.terms, key=len, reverse=True):
-                if term in own or text_has(low, term):
+                if term in own or self._mentions(text, low, term):
                     return entry, term
         return None
 
