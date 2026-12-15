@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Mon, 14 Dec 2026 06:17:35 GMT</pubDate>
-        <lastBuildDate>Mon, 14 Dec 2026 06:17:35 GMT</lastBuildDate>
+        <pubDate>Tue, 15 Dec 2026 06:18:46 GMT</pubDate>
+        <lastBuildDate>Tue, 15 Dec 2026 06:18:46 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,20 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 15, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-15.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Tuesday, December 15, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 3 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Oil tankers catch fire in Strait of Hormuz after hitting mines, Iran says</strong>: Iran's army said at least five oil tankers hit mines in the Strait of Hormuz Monday and burned. The waterway carries about a fifth of global oil trade. Even limited attacks can raise insurance costs a...</li></ul><p><em>Published: December 15, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261215</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Middle East]]></category>
+        <category><![CDATA[Economy]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-15.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 14, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-14.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Monday, December 14, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Iran says it hit US drone centre in Kuwait</strong>: Iran's Revolutionary Guards said they struck a US drone communications centre at Kuwait's Ali Al Salem air base. Kuwait reported intercepting drones early Monday, and the reported attack is the first ...</li></ul><p><em>Published: December 14, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -180,20 +194,6 @@
         <category><![CDATA[International Relations]]></category>
         <category><![CDATA[Middle East]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-06.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - December 05, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-05.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Saturday, December 05, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>US F-16 goes down near Strait of Hormuz; pilot rescued, cause unclear</strong>: A US fighter jet went down near the Strait of Hormuz in the war with Iran. The pilot was rescued, and Washington says it is still looking into the cause. If Iran shot down the jet, that would be a new...</li></ul><p><em>Published: December 05, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261205</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Middle East]]></category>
-        <category><![CDATA[United States]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-05.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
