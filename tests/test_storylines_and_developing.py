@@ -739,3 +739,21 @@ def test_ordinary_word_is_not_the_name_it_shares_a_spelling_with_1215():
     m = idx.match("Police in Rivers State arrested four suspects in the convoy attack.")
     assert m and m[1] == "rivers"
     assert idx.match("A flydubai pilot was charged in Dubai.", days=5)[1] == "flydubai"
+
+
+def test_scale_caveat_is_not_an_overclaim_1216():
+    assert not editorial.headline_overclaims(
+        "Russia and Ukraine begin largest prisoner exchange of the war",
+        "Russia and Ukraine began their largest prisoner exchange since the war started.",
+        "Reports differ on the venue and on the total. The exact scale of the exchange is not confirmed.")
+
+
+def test_new_israeli_prime_minister_is_a_generic_actor_1216():
+    """12-16: Israel's strikes on Hezbollah were demoted to DEVELOPING as a
+    'Gadi Eisenkot' storyline — he became prime minister on 12-11."""
+    assert distinctive_tokens("Gadi Eisenkot") == set()
+    hist = [{"date": "2026-12-15", "stories": ["Eisenkot's cabinet orders a state inquiry into October 7"],
+             "story_terms": [["Gadi Eisenkot", "Knesset"]], "quick_hits": [], "developing": [],
+             "big_number": "", "blindspot": ""}]
+    assert StorylineIndex(hist).match("Israel says it struck Hezbollah sites in Lebanon after Eisenkot took office.",
+                                      days=2, kinds={"story"}) is None
