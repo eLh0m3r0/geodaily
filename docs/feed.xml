@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Tue, 15 Dec 2026 06:18:46 GMT</pubDate>
-        <lastBuildDate>Tue, 15 Dec 2026 06:18:46 GMT</lastBuildDate>
+        <pubDate>Wed, 16 Dec 2026 06:17:33 GMT</pubDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:17:33 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,19 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 16, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-16.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Wednesday, December 16, 2026 — the 2 stories that matter most today, plus 1 update on stories you're following and 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Ukraine says Russian strike on Kyiv kills at least seven</strong>: Officials said Russian missiles hit Kyiv Tuesday evening, killing at least seven people and wounding 10, including children. The strike came as US envoys Witkoff and Kushner traveled to support a pris...</li></ul><p><em>Published: December 16, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261216</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Russia]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-16.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 15, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-15.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Tuesday, December 15, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 3 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Oil tankers catch fire in Strait of Hormuz after hitting mines, Iran says</strong>: Iran's army said at least five oil tankers hit mines in the Strait of Hormuz Monday and burned. The waterway carries about a fifth of global oil trade. Even limited attacks can raise insurance costs a...</li></ul><p><em>Published: December 15, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -181,19 +194,6 @@
         <category><![CDATA[International Relations]]></category>
         <category><![CDATA[Middle East]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-07.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - December 06, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-06.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Sunday, December 06, 2026 — the 2 stories that matter most today, plus 1 update on stories you're following and 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Iran says five tankers were struck and set on fire in the Strait of Hormuz</strong>: Iran's Revolutionary Guards said explosions hit five tankers and set them on fire in the Strait of Hormuz. The Guards accused the vessels of using off-limits routes with tracking systems off. Tehran h...</li></ul><p><em>Published: December 06, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261206</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Middle East]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-06.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
