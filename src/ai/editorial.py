@@ -362,8 +362,11 @@ _ATTRIBUTED = re.compile(
     r"agrees? to (?:discuss|consider|study)|push\w* for|ask\w*)\b", re.IGNORECASE)
 
 
+# 12-16: "The exact scale of the exchange is not confirmed" flagged a
+# headline about the prisoner swap itself, and rejected a fair rewrite
 _SUB_CLAIM = re.compile(r"\b(figure|figures|toll|number|numbers|count|casualt\w*|death\w*|"
-                        r"killed|injured|estimate\w*|details?)\b", re.IGNORECASE)
+                        r"killed|injured|estimate\w*|details?|scale|size|total|venue|location|"
+                        r"timing|date|amount|extent)\b", re.IGNORECASE)
 
 
 def headline_overclaims(title: str, *body: str) -> bool:

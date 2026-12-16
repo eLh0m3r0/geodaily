@@ -30,10 +30,10 @@ from typing import Dict, Iterable, List, Optional, Sequence, Set
 # Marco Rubio" tied his India visit to the 10-18 Graham Act waiver item).
 GENERIC_TERMS = frozenset("""
 trump biden putin xi zelensky zelenskyy netanyahu musk modi erdogan macron starmer
-burnham merz sanchez lula khamenei pezeshkian kim
+burnham merz sanchez lula khamenei pezeshkian kim eisenkot
 donald vladimir volodymyr benjamin elon narendra recep tayyip emmanuel keir friedrich
 jinping shigeru sanae takaichi ishiba jae-myung cyril
-pedro luiz inacio masoud jong
+pedro luiz inacio masoud jong gadi
 marco rubio vance pete hegseth scott bessent sergei sergey lavrov dmitry peskov yuri yury
 ushakov antonio guterres mark rutte ursula leyen kaja kallas
 fbi cia doj dhs ice nsa fda cdc fed sec irs faa nhs bbc cnn nyt wsj afp gop dnc rnc idf pla fsb
