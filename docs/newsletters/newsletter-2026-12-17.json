@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-17",
+ "title": "Geopolitical Daily",
+ "email_subject": "Israeli strike kills UN peacekeepers in Syria",
+ "preheader": "Nepal demands an investigation as Israel calls the artillery hit accidental.",
+ "intro_text": "Good morning. It's Thursday, December 17, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Israeli artillery kills four UN peacekeepers in southern Syria",
+   "why_important": "Israeli artillery struck a UN facility in southern Syria, killing four Nepalese peacekeepers and wounding at least a dozen. Israel called it accidental and ordered an investigation. The deaths could strain Israel-UN relations and test the ceasefire in the region.",
+   "what_overlooked": "Nepal, the largest contributor to the UN Disengagement Observer Force, is calling for an investigation. The peacekeepers were in the buffer zone in the Israeli-occupied Golan Heights.",
+   "prediction": "A UN Security Council emergency meeting or Israel's preliminary investigation findings within 72 hours would show whether the incident triggers formal international action.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/17/israel-kills-four-un-peacekeepers-in-accidental-strike-in-syria_6805835_4.html",
+    "https://www.al-monitor.com/originals/2026/12/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria",
+    "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+    "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "middle_east": 2,
+    "south_asia": 1,
+    "east_asia": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Israel",
+    "UN peacekeepers",
+    "Syria",
+    "Golan Heights"
+   ]
+  },
+  {
+   "story_title": "US and China agree to cooperate on chips, China says",
+   "why_important": "At the G20, Trump and Xi agreed to cooperate on semiconductors, Beijing said. The pledge comes as a US-China trade truce expires on January 10. Cooperation could ease export controls and reduce tech tensions, but details remain unclear.",
+   "what_overlooked": "The US has not confirmed the chip cooperation; the claim comes from China's Foreign Ministry. Nvidia recently suspended some AI chip shipments to China under US export rules.",
+   "prediction": "A joint US-China statement or the first meeting of a chip working group within 72 hours would confirm whether the pledge is more than rhetoric.",
+   "impact_score": 8,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
+    "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
+    "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "global",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "western": 1,
+    "east_asia": 1,
+    "south_asia": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Trump",
+    "Xi Jinping",
+    "semiconductors",
+    "G20"
+   ]
+  },
+  {
+   "story_title": "UN Security Council deadlocked over next secretary-general",
+   "why_important": "The UN Security Council failed again to agree on a successor to António Guterres, whose term ends this year. Divisions among the five permanent members raise the likelihood of an interim leader. This could weaken UN leadership during multiple global crises.",
+   "what_overlooked": "Britain maintains its veto against Lana Nusseibeh of the UAE, El Pais reported. The Security Council plans another vote this Wednesday.",
+   "prediction": "A straw poll or formal vote by Friday that shows whether a candidate can break the P5 deadlock or if an interim secretary-general is named.",
+   "impact_score": 7,
+   "sources": [
+    "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
+    "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
+    "https://english.elpais.com/international/2026-12-16/time-is-running-out-in-the-race-for-the-un-deadlock-among-major-powers-increases-likelihood-of-an-interim-leadership.html",
+    "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 6,
+   "scope_score": 8,
+   "novelty_score": 6,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.9,
+   "region": "global",
+   "actor_type": "international_org",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "western": 4,
+    "latam": 2,
+    "middle_east": 1,
+    "east_asia": 2,
+    "russian_state": 1
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "secretary-general",
+    "Guterres",
+    "Security Council"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "An attack on a power plant in Saudi Arabia's Jazan region caused no casualties but disrupted electricity, the Saudi energy ministry said.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-no-casualties-attack-jazan-power-plant"
+  },
+  {
+   "text": "EU leaders rallied behind Ukraine's Zelensky in Brussels, agreeing to advance Kyiv's membership bid and cut tourist visas for Russians.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3378390/eu-leaders-rally-behind-zelensky-brussels-after-trumps-g20-snub"
+  },
+  {
+   "text": "Danish military intelligence warned that Russia poses a growing threat to NATO, with the highest risk of military operation in the Baltic Sea region.",
+   "region": "europe",
+   "url": "https://www.thehindu.com/news/international/russia-a-growing-threat-to-the-west-danish-military-intelligence/article71824203.ece"
+  },
+  {
+   "text": "Israeli Prime Minister Gadi Eisenkot vowed a crackdown after far-right protesters attacked Arab motorists in Jerusalem, injuring a bus driver.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/israel-pm-vows-crackdown-after-racist-anti-arab-riot/article71824219.ece"
+  },
+  {
+   "text": "A CPJ report found 341 journalists jailed worldwide in 2026, with China and Israel holding the most without charge.",
+   "region": "global",
+   "url": "https://www.dawn.com/news/2051793/341-journalists-imprisoned-this-year-cpj"
+  },
+  {
+   "text": "Russia and Ukraine completed their largest prisoner exchange of the war, returning more than 3,400 people, US envoys said.",
+   "region": "europe",
+   "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/"
+  },
+  {
+   "text": "Russian strikes killed at least one person and injured more than 20 in Zaporizhzhia overnight, local officials said.",
+   "region": "europe",
+   "url": "https://www.straitstimes.com/world/europe/more-than-20-injured-as-russian-strikes-batter-southeastern-ukraine"
+  }
+ ],
+ "big_number": {
+  "value": "$1 billion",
+  "context": "Google will pay $1 billion and let schools disable AI search features to settle FTC claims it violated children's privacy.",
+  "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "BBC",
+     "Le Monde"
+    ],
+    "article_count": 2,
+    "framing": "Frames the strike as an accidental Israeli error, stressing Israel's regret and investigation while noting Syrian condemnation.",
+    "quote": "Prime Minister Gadi Eisenkot has expressed regret and ordered an investigation, as Damascus condemned the strike and called on Israeli forces to withdraw from the area.",
+    "quote_outlet": "Le Monde",
+    "quote_url": "https://www.lemonde.fr/en/international/article/2026/12/17/israel-kills-four-un-peacekeepers-in-accidental-strike-in-syria_6805835_4.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post"
+    ],
+    "article_count": 1,
+    "framing": "Stresses the UN peacekeeping mission and Israeli-occupied Golan context after an Israeli-fired shell killed Nepalese troops.",
+    "quote": "UN peacekeeping chief Jean-Pierre Lacroix said the peacekeepers were members of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights.",
+    "quote_outlet": "South China Morning Post",
+    "quote_url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn"
+    ],
+    "article_count": 1,
+    "framing": "Reports two peacekeepers killed and 12 wounded by an Israeli shell, stressing a lower casualty count than other groups.",
+    "quote": "Two Nepalese peacekeepers were killed and 12 were wounded when a shell fired by the Israeli military hit a United Nations facility in southern Syria",
+    "quote_outlet": "Dawn",
+    "quote_url": "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 5,
+  "counts": {
+   "western": 2,
+   "middle_east": 2,
+   "south_asia": 1,
+   "east_asia": 1
+  },
+  "blindspot": "Israel's Higher Planning Council approved plans for 3,104 housing units in the occupied West Bank, according to Peace Now. The move risks deepening Israeli-Palestinian tensions and weakening prospects for a two-state solution.",
+  "blindspot_url": "https://www.al-monitor.com/originals/2026/12/israel-approves-advancement-new-settlement-plans-occupied-west-bank",
+  "blindspot_outlets": [
+   "Al-Monitor",
+   "Haaretz",
+   "NDTV",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Nvidia",
+   "text": "California police recovered $200 million in stolen Nvidia chips and arrested two Indian nationals, citing national-security concerns.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.79,
+   "avg_sentence_words": 14.8,
+   "fragment_share": 0.0,
+   "rewrite": "rejected: figures dropped: ['5']",
+   "rewrite_attempts": [
+    "rejected: figures dropped: ['5']"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'nvidia'): California police recovered $200 million in stolen Nvidia chips and ar"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12402,
+  "analysis_output_tokens": 33410,
+  "analysis_cost_usd": 0.01331,
+  "analysis_seconds": 132.3,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.0057,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 79,
+   "collected": 1675,
+   "after_dedup": 1630,
+   "events": 317,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 7,
+   "developing": 1,
+   "seconds": 363
+  }
+ }
+}
