@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-18",
+ "title": "Geopolitical Daily",
+ "email_subject": "Oil tankers hit as Hormuz crisis deepens",
+ "preheader": "Iran's own account says mines hit two vessels during transfers, not attacks.",
+ "intro_text": "Good morning. It's Friday, December 18, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Iran hits at least eight oil tankers in a day, maritime sources say",
+   "why_important": "Maritime security sources said Iran struck at least eight oil tankers across the Middle East in 24 hours. That is the biggest one-day wave since the US-Israeli war with Iran began. The attacks threaten shipping through the Strait of Hormuz, a route for about a fifth of global oil.",
+   "what_overlooked": "Iran's own account says two tankers hit mines during oil transfers, not that Iran attacked them. Tehran describes a new phase of Hormuz management.",
+   "prediction": "A US or UK announcement of a new escort convoy within 72 hours would show whether the attacks count as a shipping crisis.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+    "https://www.hindustantimes.com/world-news/us-news/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase-101797532717239.html",
+    "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 9,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 9,
+   "confidence": 0.8,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 1,
+    "western": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 3,
+   "signal_terms": [
+    "Iran",
+    "Strait of Hormuz",
+    "oil tankers",
+    "Bandar Abbas"
+   ]
+  },
+  {
+   "story_title": "Cuba updates defense plans as reports say Pentagon weighs military options",
+   "why_important": "Cuba said it updated defense plans and is preparing for possible airstrikes as US military surveillance intensifies. Reports say the Pentagon is drawing up options for a military operation. That raises the risk of a new US intervention in the Caribbean.",
+   "what_overlooked": "CNN reported the Pentagon planning, and Washington has not confirmed it. Havana's warning is the clearest public sign it expects an attack.",
+   "prediction": "A public US statement on Cuba policy or visible naval deployment within 72 hours would show whether the threat is real or pressure tactics.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.dailymaverick.co.za/article/2026-12-18-cuba-bolsters-defenses-as-us-military-surveillance-intensifies/",
+    "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-in-us-crosshairs-pentagon-draws-up-plans-for-possible-military-operation-eyes-political-transition-report/articleshow/136837316.cms"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 9,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.75,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "african": 1,
+    "middle_east": 1,
+    "south_asia": 2,
+    "western": 2
+   },
+   "coverage_outlets": 6,
+   "signal_terms": [
+    "Cuba",
+    "Pentagon",
+    "Havana",
+    "Caribbean"
+   ]
+  },
+  {
+   "story_title": "US Congress passes bill to ban Chinese-linked cars, sends to Trump",
+   "why_important": "The US House voted 405-7 to pass the Connected Vehicle Security Act. The vote completes Congress's approval of a ban on Chinese-linked vehicles and technology. The bill now goes to President Trump and would bar such imports for at least 15 years.",
+   "what_overlooked": "The bill also restricts Chinese-linked vehicle software and hardware, not just imported cars, which could affect US automakers' supply chains.",
+   "prediction": "Trump signing or vetoing the bill within 72 hours would show whether the US is locking in a broad separation from China on vehicles.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos_6806890_4.html",
+    "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+    "https://newsus.cgtn.com/news/2026-12-18/China-responds-to-proposed-U-S-ban-on-Chinese-cars-1SXOoLuheiQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "western": 2,
+    "east_asia": 1,
+    "chinese_state": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Connected Vehicle Security Act",
+    "China",
+    "US Congress",
+    "Trump"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "UK Prime Minister Andy Burnham said he will abolish the unelected House of Lords and replace it with an elected Senate.",
+   "region": "europe",
+   "url": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece"
+  },
+  {
+   "text": "The Philippine Senate convicted Vice President Sara Duterte and barred her from holding public office, ending her 2028 presidential bid.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
+  },
+  {
+   "text": "The US House voted 415-5 to override President Trump's veto of a bill requiring release of Epstein-related records.",
+   "region": "americas",
+   "url": "https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance"
+  },
+  {
+   "text": "An Australian inquiry cleared intelligence agencies of failure in the Bondi Beach shooting but found flaws in the gun licensing process.",
+   "region": "indo_pacific",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/18/australian-inquiry-finds-no-intelligence-failure-behind-bondi-beach-shootings_6806725_4.html"
+  },
+  {
+   "text": "Africa CDC said it now directly manages $463 million, up from $52 million, after reforms to strengthen financial autonomy.",
+   "region": "africa",
+   "url": "https://www.premiumtimesng.com/health/health-news/933268-africa-cdc-increases-directly-managed-funds-from-52m-to-463m-dg.html"
+  },
+  {
+   "text": "The EU activated its crypto anti-circumvention tool for Kyrgyzstan, the first use, as sanctions affect banks in four Central Asian states.",
+   "region": "central_asia",
+   "url": "https://thediplomat.com/2026/12/the-eu-activates-crypto-anti-circumvention-tool-for-kyrgyzstan/"
+  },
+  {
+   "text": "G20 leaders issued the Doral Declaration without consensus, as Brazil refused to endorse and the text omitted climate change.",
+   "region": "global",
+   "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece"
+  },
+  {
+   "text": "Ukraine's Zelensky accused Trump of taking Russia's side after Trump said Kyiv did not want a peace deal.",
+   "region": "europe",
+   "url": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece"
+  }
+ ],
+ "big_number": {
+  "value": "€1.91 billion",
+  "context": "The EU fined TikTok €1.91 billion for addictive design features and ordered changes to protect minors.",
+  "url": "https://www.hindustantimes.com/world-news/eu-fines-tiktok-record-1-9-billion-euro-for-addictive-features-like-infinite-scroll-autoplay-101797506332729.html"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Financial Times"
+    ],
+    "article_count": 1,
+    "framing": "Treats the war as a prolonged conflict whose burden falls on Iran's strategic Bandar Abbas port and Hormuz trade.",
+    "quote": "Bandar Abbas, which sits along the Strait of Hormuz, has borne the brunt of the 10-month conflict",
+    "quote_outlet": "Financial Times",
+    "quote_url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 3,
+  "counts": {
+   "middle_east": 1,
+   "western": 1,
+   "south_asia": 1
+  },
+  "blindspot": "South Korea approved a second $7.60 billion payment for a Texas energy project under its US investment initiative, the Finance Ministry said. The payment deepens Seoul's financial commitments to US energy and trade ties.",
+  "blindspot_url": "https://www.koreaherald.com/article/10974112",
+  "blindspot_outlets": [
+   "Nikkei Asia",
+   "South China Morning Post",
+   "The Korea Herald",
+   "Yonhap"
+  ]
+ },
+ "signals": [],
+ "developing": [],
+ "meta": {
+  "readability": {
+   "grade": 11.81,
+   "avg_sentence_words": 21.7,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.32,
+   "rewrite_avg_sentence_words": 15.5,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12210,
+  "analysis_output_tokens": 26246,
+  "analysis_cost_usd": 0.01648,
+  "analysis_seconds": 196.2,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00736,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 78,
+   "collected": 1694,
+   "after_dedup": 1641,
+   "events": 318,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 8,
+   "developing": 0,
+   "seconds": 465
+  }
+ }
+}

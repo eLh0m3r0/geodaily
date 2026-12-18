@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Thu, 17 Dec 2026 06:17:03 GMT</pubDate>
-        <lastBuildDate>Thu, 17 Dec 2026 06:17:03 GMT</lastBuildDate>
+        <pubDate>Fri, 18 Dec 2026 06:19:03 GMT</pubDate>
+        <lastBuildDate>Fri, 18 Dec 2026 06:19:03 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,20 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 18, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-18.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Friday, December 18, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Iran hits at least eight oil tankers in a day, maritime sources say</strong>: Maritime security sources said Iran struck at least eight oil tankers across the Middle East in 24 hours. That is the biggest one-day wave since the US-Israeli war with Iran began. The attacks threate...</li></ul><p><em>Published: December 18, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261218</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Middle East]]></category>
+        <category><![CDATA[Security]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-18.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 17, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-17.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Thursday, December 17, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Israeli artillery kills four UN peacekeepers in southern Syria</strong>: Israeli artillery struck a UN facility in southern Syria, killing four Nepalese peacekeepers and wounding at least a dozen. Israel called it accidental and ordered an investigation. The deaths could s...</li></ul><p><em>Published: December 17, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -180,20 +194,6 @@
         <category><![CDATA[International Relations]]></category>
         <category><![CDATA[Security]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-09.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - December 08, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-08.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Tuesday, December 08, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 5 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Trump threatens Ukraine aid cuts and troop pullbacks if government shuts down</strong>: President Trump said he will halt foreign aid and withdraw U.S. troops abroad if Democrats force a shutdown, with funding set to lapse on Dec. 12. Democrats may also try to block funding for the Iran ...</li></ul><p><em>Published: December 08, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261208</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Russia]]></category>
-        <category><![CDATA[Middle East]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-08.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
