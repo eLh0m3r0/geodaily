@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-19",
+ "title": "Geopolitical Daily",
+ "email_subject": "Drones hit ships in NATO waters",
+ "preheader": "A captain is missing after three merchant vessels were struck near Romania.",
+ "intro_text": "Good morning. It's Saturday, December 19, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Drone strikes hit three merchant ships in Romanian Black Sea waters",
+   "why_important": "Three merchant ships were hit by drones in Romania's Black Sea waters, and a captain is missing. The strikes bring the Ukraine war into NATO territory and threaten a key grain and oil shipping route.",
+   "what_overlooked": "Romania's deputy interior minister gave the ship details, but no government has named who launched the drones. The ships flew Togo and Panama flags, so the damage spreads beyond one country's fleet.",
+   "prediction": "Romania will summon the Russian ambassador or announce air-defense changes within 72 hours, signaling whether it sees the strikes as deliberate.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/three-black-sea-ships-struck-drones-romania-says",
+    "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/",
+    "https://www.straitstimes.com/world/europe/romania-searching-for-missing-captain-of-cargo-ship"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 8,
+   "novelty_score": 9,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.85,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 2,
+    "ukrainian": 1,
+    "east_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Romania",
+    "Black Sea",
+    "Sulina Canal",
+    "Oris Sofi"
+   ]
+  },
+  {
+   "story_title": "Trump threatens to pull US troops from South Korea over trade",
+   "why_important": "President Trump told South Korea's leader he could withdraw US troops unless they reach a trade deal. The threat shakes a 70-year alliance that anchors US deterrence against North Korea.",
+   "what_overlooked": "Trump made the threat at Mar-a-Lago beside President Lee Jae Myung, so Seoul had to respond publicly. No Pentagon order to move troops has been reported.",
+   "prediction": "South Korea's trade ministry will announce a new offer or talks within 72 hours; silence would suggest Seoul sees the threat as leverage.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 9,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 9,
+   "confidence": 0.8,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "east_asia": 5,
+    "middle_east": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "South Korea",
+    "Lee Jae Myung",
+    "Mar-a-Lago",
+    "US Forces Korea"
+   ]
+  },
+  {
+   "story_title": "Israel's Eisenkot says troops will stay in Gaza for foreseeable future",
+   "why_important": "Prime Minister Gadi Eisenkot said Israel will not leave Gaza for a 'very long time' and approved foreign forces and Palestinian police training. The statement sets a long occupation and complicates any US-led peace plan.",
+   "what_overlooked": "Eisenkot also set an 18-month goal to dismantle Hamas, a timeline that extends past any current ceasefire talks. He said the army's strategic goals remain unmet.",
+   "prediction": "Israel will publish a formal order for international forces or police training within 72 hours; details would show whether the plan is real.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+    "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
+    "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 2,
+    "south_asia": 1,
+    "east_asia": 3,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Gaza",
+    "Gadi Eisenkot",
+    "Hamas",
+    "Palestinian police"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Ukraine's former army chief Valerii Zaluzhnyi resigned as ambassador to Britain, renewing focus on his rift with President Zelensky.",
+   "region": "europe",
+   "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1"
+  },
+  {
+   "text": "The UN Security Council approved a compromise letting UNIFIL keep some duties during a phased withdrawal from Lebanon through 2027.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council"
+  },
+  {
+   "text": "Nepal's foreign minister will visit Syria and Israel after Israeli shelling killed four Nepali UN peacekeepers, amid protests in Kathmandu.",
+   "region": "indo_pacific",
+   "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-18/ty-article/nepal-minister-to-visit-syria-israel-amid-protests-over-killing-of-peacekeepers/000001a2-884d-d329-a1a6-bbcf69e00000"
+  },
+  {
+   "text": "Japan's weather agency warned of a possible megaquake after a magnitude 7.2 quake off Hokkaido, raising the one-week risk to 1%.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece"
+  },
+  {
+   "text": "Trump said 'something very dramatic and positive' will happen in Cuba, without ruling out toppling regimes.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece"
+  },
+  {
+   "text": "Ukraine struck the Kerch Bridge again, halting rail traffic for hours; Russia said the span suffered no critical damage.",
+   "region": "europe",
+   "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561"
+  },
+  {
+   "text": "Trump said he might meet North Korea's Kim Jong Un next year, calling their relationship 'very good'.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
+  }
+ ],
+ "big_number": {
+  "value": "12 of 16",
+  "context": "Twelve of Germany's 16 states backed a non-binding motion to study banning the far-right AfD, a step toward a court bid.",
+  "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Straits Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera",
+     "Al-Monitor"
+    ],
+    "article_count": 2,
+    "framing": "Frames drone strikes in Romanian waters near the Ukrainian border as a two-wave regional security threat.",
+    "quote": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "Stresses a suspected drone strike on the Panama-flagged tanker Oris Sofi in Romanian waters, leaving its captain missing.",
+    "quote": "A suspected drone strike hit the Panama-flagged tanker Oris Sofi south of Sulina in Romanian waters on 18 December, leaving its captain missing.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 4,
+  "counts": {
+   "middle_east": 2,
+   "ukrainian": 1,
+   "east_asia": 1
+  },
+  "blindspot": "U.S. Army Lieutenant Colonel Brandon Tyner was detained in Britain after mailing the Russian embassy in London a letter offering to spy for Moscow. The case highlights espionage risks for allied militaries.",
+  "blindspot_url": "https://meduza.io/en/feature/2026/12/18/a-u-s-army-officer-decided-to-become-a-spy-and-mailed-the-russian-embassy-a-letter-offering-his-services",
+  "blindspot_outlets": [
+   "Haaretz",
+   "Iran International",
+   "Meduza",
+   "Middle East Eye"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Lords",
+   "text": "UK Prime Minister Andy Burnham said he would halve the House of Lords to about 400 members and seek King Charles's support.",
+   "region": "europe",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate/"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 9.46,
+   "avg_sentence_words": 16.5,
+   "fragment_share": 0.0,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'lords'): UK Prime Minister Andy Burnham said he would halve the House of Lords "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11545,
+  "analysis_output_tokens": 22589,
+  "analysis_cost_usd": 0.00782,
+  "analysis_seconds": 76.9,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00178,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 75,
+   "collected": 1559,
+   "after_dedup": 1514,
+   "events": 278,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 7,
+   "developing": 1,
+   "seconds": 326
+  }
+ }
+}
