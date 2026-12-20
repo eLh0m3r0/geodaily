@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-20",
+ "title": "Geopolitical Daily",
+ "email_subject": "Israel arms sale skips Congress",
+ "preheader": "State advanced nearly $7 billion in bombs and interceptors, with little time to block.",
+ "intro_text": "Good morning. It's Sunday, December 20, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+   "why_important": "The State Department advanced nearly $7 billion in arms sales to Israel. The package includes heavy bombs and interceptor missiles. It timed the notice so Congress had little chance to intervene. The sale lands as Israel's new government says troops will stay in Gaza.",
+   "what_overlooked": "The sales also cover the UAE, El Salvador and Georgia. Senator Jeanne Shaheen called the delivery of tens of thousands of pounds of offensive bombs premature.",
+   "prediction": "Within 72 hours, Senate Democrats will force a vote or file a formal objection to the package. That would test Republican support for the sale.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
+    "https://www.haaretz.com/us-news/2026-12-19/ty-article/trump-admin-bypasses-congress-to-push-through-7-billion-in-arms-sales-to-israel/000001a2-8d5d-dbce-a3e2-ff7d5ca40000",
+    "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "east_asia": 1,
+    "middle_east": 1,
+    "western": 1
+   },
+   "coverage_outlets": 3,
+   "signal_terms": [
+    "Israel",
+    "State Department",
+    "Jeanne Shaheen",
+    "Gaza"
+   ]
+  },
+  {
+   "story_title": "Japan adopts new defense strategy with long-range strike weapons",
+   "why_important": "Japan approved its first security strategy overhaul in four years. The plan raises defense spending and prioritizes long-range strike weapons, drones and artificial intelligence. The shift marks a major change for a constitutionally pacifist nation. China, Russia and South Korea have criticized it.",
+   "what_overlooked": "A Pentagon official called the strategy a 'step in the right direction.' Critics at home warned it moves Japan away from its postwar pacifist limits.",
+   "prediction": "Japan's defense ministry will announce specific funding or procurement for long-range missiles within 72 hours. That would show how fast the strategy becomes hardware.",
+   "impact_score": 8,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+    "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
+    "https://news.cgtn.com/news/2026-12-19/Japan-s-security-overhaul-draws-fire-at-home-and-abroad-1T0cBDYdNnO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "east_asia": 2,
+    "chinese_state": 2
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Japan",
+    "Takaichi",
+    "National Security Strategy",
+    "long-range strike"
+   ]
+  },
+  {
+   "story_title": "US intelligence reportedly blames Russia's GRU for Serbia factory blast",
+   "why_important": "US intelligence reportedly believes Russia's GRU spy agency caused the December 12 blast at Serbia's Prva Iskra explosives plant. The blast killed 16 people and injured more than 1,800. If confirmed, it would be a major Russian sabotage operation in Europe.",
+   "what_overlooked": "Serbia says it is not ruling out any cause and is seeking international help. The US assessment comes from anonymous officials cited by The New York Times.",
+   "prediction": "Serbia's government will request outside forensic teams or publicly name a suspect within 72 hours. That would show whether it accepts the Russian-sabotage theory.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/",
+    "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "https://www.hindustantimes.com/world-news/us-intelligence-believes-russias-spy-agency-is-behind-serbia-explosives-factory-blast-report-101797702061176.html"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.75,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "ukrainian": 1,
+    "east_asia": 1,
+    "western": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Serbia",
+    "Prva Iskra",
+    "GRU",
+    "Baric"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Thousands of Netanyahu supporters clashed with police in Tel Aviv, wounding 29 officers, as he urged toppling Prime Minister Eisenkot's government.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/twenty-nine-police-wounded-protests-against-new-israeli-govt-turns-violent"
+  },
+  {
+   "text": "Cuba's President Miguel Díaz-Canel warned of 'hell on Earth' if attacked and said Havana has stepped up defense preparations.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html"
+  },
+  {
+   "text": "Romania's president blamed Russia for drone strikes that hit three merchant ships in the Black Sea, citing drone debris evidence.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/romania-blames-russia-over-drone-attacks-on-ships-in-black-sea_6808375_4.html"
+  },
+  {
+   "text": "At least seven people died as supporters of exiled former Prime Minister Sheikh Hasina clashed with security forces in central Bangladesh.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+  },
+  {
+   "text": "Vice President JD Vance was booed at a conservative conference, where hecklers chanted 'Never Vance' over the Iran war.",
+   "region": "americas",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
+  },
+  {
+   "text": "China banned the '1644 view of history,' a narrative that challenges Beijing's official story on ethnicity and national humiliation.",
+   "region": "indo_pacific",
+   "url": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/"
+  },
+  {
+   "text": "Ukraine's Washington representative Denys Sienik said Kyiv is waiting for Pentagon decisions on F-16s and Patriot missile production licenses.",
+   "region": "europe",
+   "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/"
+  },
+  {
+   "text": "Exiled Russian dissident Oleg Orlov called Putin's regime a one-man dictatorship and urged the West to keep sanctions on Russia.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/19/exiled-russian-dissident-oleg-orlov-although-i-oppose-putin-as-a-russian-citizen-i-bear-my-share-of-responsibility-for-the-atrocious-war-against-ukraine_6808408_4.html"
+  }
+ ],
+ "big_number": {
+  "value": "4,400",
+  "context": "The US moved to deport 4,400 Somali refugees who arrived as refugees but have not obtained green cards.",
+  "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Euronews"
+    ],
+    "article_count": 1,
+    "framing": "Highlights a Democratic senator’s objection that delivering tens of thousands of pounds of offensive bombs is premature.",
+    "quote": "US Senator Jeanne Shaheen, a Democrat from New Hampshire, has condemned the sales",
+    "quote_outlet": "Euronews",
+    "quote_url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Japan Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Haaretz"
+    ],
+    "article_count": 1,
+    "framing": "Treats the arms sale as an executive bypass of Congress, stressing the administration’s timing to block lawmakers from intervening.",
+    "quote": "The administration timed its notification to Congress so that lawmakers would have little chance to intervene.",
+    "quote_outlet": "Haaretz",
+    "quote_url": "https://www.haaretz.com/us-news/2026-12-19/ty-article/trump-admin-bypasses-congress-to-push-through-7-billion-in-arms-sales-to-israel/000001a2-8d5d-dbce-a3e2-ff7d5ca40000",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 3,
+  "counts": {
+   "east_asia": 1,
+   "middle_east": 1,
+   "western": 1
+  },
+  "blindspot": "Jordan hanged nine people convicted of terrorism on Sunday, its largest mass execution in nearly a decade. The move signals a hardline counterterrorism approach and raises human-rights concerns for a key regional partner.",
+  "blindspot_url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
+  "blindspot_outlets": [
+   "Al Jazeera",
+   "Al-Monitor",
+   "CNA",
+   "Middle East Eye",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [],
+ "meta": {
+  "readability": {
+   "grade": 9.31,
+   "avg_sentence_words": 12.4,
+   "fragment_share": 0.0,
+   "rewrite": "not_needed"
+  },
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11672,
+  "analysis_output_tokens": 25903,
+  "analysis_cost_usd": 0.01268,
+  "analysis_seconds": 399.0,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00598,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 64,
+   "collected": 1024,
+   "after_dedup": 996,
+   "events": 196,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 8,
+   "developing": 0,
+   "seconds": 509
+  }
+ }
+}
