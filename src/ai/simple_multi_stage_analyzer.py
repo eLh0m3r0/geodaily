@@ -868,6 +868,8 @@ FIELD DEFINITIONS:
                 self._note(f"Email subject replaced by the hedged headline: {issue.email_subject!r}")
                 issue.email_subject = new
 
+    _TALLY = re.compile(r"(?<![\w.,])\d{1,3}\s?[-–]\s?\d{1,3}(?![\w.,%-])")
+
     # Reasons a dropped big number may still run when nothing else can
     BIG_NUMBER_SOFT_REASONS = ("part of a running storyline", "same event as a story")
     MIN_QUICK_HITS_AFTER_PROMOTION = 5
@@ -943,7 +945,10 @@ FIELD DEFINITIONS:
         story_urls = {u for s in issue.stories for u in (s.sources or [])}
         story_clusters = {getattr(by_url[u], 'cluster_id', None) for u in story_urls if u in by_url} - {None}
         bn_article = by_url.get(bn.url)
-        if bn_figures and any(bn_figures & numbers_in(t) for t in issue_texts):
+        # A vote tally or score ("a 50-47 vote") is not a figure the big
+        # number can repeat (12-21: the Chinakuri mine's 50 dead were dropped
+        # over a Senate quick hit's "50-47 vote")
+        if bn_figures and any(bn_figures & numbers_in(self._TALLY.sub(" ", t)) for t in issue_texts):
             return "figure already in the issue"
         if bn.url and (bn.url in story_urls or
                        (bn_article and getattr(bn_article, 'cluster_id', None) in story_clusters)):
