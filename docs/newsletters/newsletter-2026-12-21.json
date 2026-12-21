@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-21",
+ "title": "Geopolitical Daily",
+ "email_subject": "Ukraine aid caught in Senate deadlock",
+ "preheader": "The annual defense bill failed for the first time in 65 years, and time is running out.",
+ "intro_text": "Good morning. It's Monday, December 21, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US Senate blocks $1.15 trillion defense bill, breaking a 65-year streak",
+   "why_important": "The Senate failed to clear 60 votes on the annual defense policy bill, which sets troop pay and includes aid for Ukraine. It is the first such failure in 65 years and the fourth defeat this month. Democrats blocked it to restrain Trump, leaving Ukraine funding uncertain.",
+   "what_overlooked": "The bill also carries military pay raises and base construction, so the stall reaches beyond Ukraine. Senate leaders can still revive it before January.",
+   "prediction": "By Wednesday, Senate leaders either strike a deal with Democrats or the bill dies this year. A deal would keep Ukraine aid alive.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.pravda.com.ua/eng/news/2026/12/20/8068626/",
+    "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.85,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "political",
+   "coverage_counts": {
+    "ukrainian": 1,
+    "south_asia": 1,
+    "east_asia": 1,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "National Defense Authorization Act",
+    "US Senate",
+    "Ukraine aid",
+    "Donald Trump"
+   ]
+  },
+  {
+   "story_title": "Senate passes AI chip export controls aimed at China after Nvidia scandal",
+   "why_important": "The Senate unanimously passed three bills giving Congress a say over advanced AI chip exports and requiring companies to track their chips. The push followed testimony from Nvidia's CEO amid a scandal over processors allegedly diverted to China.",
+   "what_overlooked": "The clock matters: if the House does not pass the bills before new lawmakers arrive in January, the Senate must start over.",
+   "prediction": "Whether the House votes on the three bills before January is the test; no vote means the Senate must restart the process.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/",
+    "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+    "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "east_asia": 5,
+    "south_asia": 5,
+    "latam": 1,
+    "middle_east": 1,
+    "western": 2
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Nvidia",
+    "AI chip export controls",
+    "House of Representatives",
+    "China"
+   ]
+  },
+  {
+   "story_title": "Houthi drone hits Jeddah gas plant; Saudi-led strikes kill 10 in Sanaa, Houthis say",
+   "why_important": "A Houthi drone struck Khazeen Gas Co in Jeddah on Sunday, hours after the group threatened Saudi Red Sea ports. The Saudi-led coalition vowed a firm response. Saudi strikes on Sanaa killed 10 people, the Houthis said.",
+   "what_overlooked": "The Houthis called it retaliation for Saudi raids on Ras Isa, a port they hold. Both sides now hit ports and energy sites, not just battlefield targets.",
+   "prediction": "The coalition promised a 'firm response'. Whether it strikes Sanaa or Houthi-held ports within three days will show if this round widens.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.thehindu.com/news/international/saudi-coalition-reports-houthi-attack-on-jeddah-lpg-firm/article71838216.ece",
+    "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+    "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "middle_east",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 3,
+    "east_asia": 2,
+    "western": 1,
+    "middle_east": 2,
+    "russian_state": 4
+   },
+   "coverage_outlets": 9,
+   "signal_terms": [
+    "Houthis",
+    "Jeddah",
+    "Khazeen Gas",
+    "Ras Isa"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Hezbollah held its largest protest yet in Beirut against Lebanon's disarmament push; gunfire afterward killed one person.",
+   "region": "middle_east",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/"
+  },
+  {
+   "text": "France's foreign minister urged Israel to withdraw troops from Lebanon and condemned West Bank settlement growth during his first visit since Eisenkot took office.",
+   "region": "middle_east",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/20/france-s-foreign-minister-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion_6809035_4.html"
+  },
+  {
+   "text": "Two people, one a senior expert at an Iranian nuclear technology firm, died in a blast near Tehran that Tasnim called an assassination.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece"
+  },
+  {
+   "text": "The Republican-led Senate confirmed 103 of Trump's nominees in a single 50-47 vote before Democrats take control of the chamber.",
+   "region": "americas",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-103-trump-nominees-in-last-minute-push-before-democrats-take-control-101797791033968.html"
+  },
+  {
+   "text": "Australia's Home Affairs department took some online forms and portals offline while it investigates a cyber incident, the latest in a wave of attacks.",
+   "region": "indo_pacific",
+   "url": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services"
+  }
+ ],
+ "big_number": null,
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post"
+    ],
+    "article_count": 1,
+    "framing": "Democrats' party-line opposition blocked a $1 trillion defence bill, ending a 65-year approval streak.",
+    "quote": "Despite a last-minute push to revive the stalled legislation, the bill failed largely along party lines, unable to reach the 60-vote threshold needed to advance.",
+    "quote_outlet": "South China Morning Post",
+    "quote_url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "chinese_state",
+    "outlets": [
+     "CGTN"
+    ],
+    "article_count": 1,
+    "framing": "Senate failure is a setback to Republicans before Democrats take control of Congress.",
+    "quote": "The US Senate on Sunday failed to advance the annual National Defense Authorization Act, dealing a setback to Republican leaders' efforts",
+    "quote_outlet": "CGTN",
+    "quote_url": "https://news.cgtn.com/news/2026-12-20/news-1T1SaCZ8n6w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "The Hindu"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "Senate failure leaves Ukraine military funding uncertain, stressing Kyiv's stake in US defence budget disputes.",
+    "quote": "US lawmakers have failed to clear the 60-vote threshold on the US$1.15 trillion defence bill, leaving funding for Ukraine uncertain.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068626/",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 4,
+  "counts": {
+   "ukrainian": 1,
+   "south_asia": 1,
+   "east_asia": 1,
+   "chinese_state": 1
+  },
+  "blindspot": "Malaysia's Barisan Nasional coalition withdrew support for Prime Minister Anwar Ibrahim, and its ministers will resign, potentially triggering an early election. The instability could complicate Malaysia's policy agenda and regional investment ties.",
+  "blindspot_url": "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition",
+  "blindspot_outlets": [
+   "Al Jazeera",
+   "Bangkok Post",
+   "Nikkei Asia",
+   "South China Morning Post",
+   "The Hindu",
+   "Times of India"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Lords",
+   "text": "UK Prime Minister Andy Burnham told government sources to stop briefing against King Charles over his plan to replace the House of Lords.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop"
+  },
+  {
+   "storyline": "Kerch",
+   "text": "Ukraine struck the Kerch Bridge for the second time in days, halting traffic ahead of US-brokered holiday ceasefires.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/"
+  },
+  {
+   "storyline": "TEL Aviv",
+   "text": "Prime Minister Gadi Eisenkot vowed not to surrender after Netanyahu supporters' protests in Tel Aviv; police detained 45 and 43 officers were hurt.",
+   "region": "middle_east",
+   "url": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 7.74,
+   "avg_sentence_words": 14.4,
+   "fragment_share": 0.06,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'lords'): UK Prime Minister Andy Burnham told government sources to stop briefin",
+   "Quick hit moved to DEVELOPING (running storyline 'kerch'): Ukraine struck the Kerch Bridge for the second time in days, halting t",
+   "Quick hit moved to DEVELOPING (running storyline 'tel aviv'): Prime Minister Gadi Eisenkot vowed not to surrender after Netanyahu su",
+   "Big number dropped (figure already in the issue): 50 — The death toll at India's Chinakuri coal mine has risen to 5",
+   "Big number backup dropped (not a figure): Tens — OpenAI says tens of AI agents built for chip work began purs",
+   "Big number second chance dropped (figure already in the issue): 103 — The US Senate confirmed 103 Trump nominees in a final Republ",
+   "Big number second chance dropped (figure already in the issue): 45 — Israeli authorities detained 45 people during violent right-",
+   "Big number second chance dropped (figure not in its article): 9",
+   "Big number: none passed the screens — section omitted"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13297,
+  "analysis_output_tokens": 25251,
+  "analysis_cost_usd": 0.01909,
+  "analysis_seconds": 200.3,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00569,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 60,
+   "collected": 1171,
+   "after_dedup": 1143,
+   "events": 233,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 3,
+   "seconds": 385
+  }
+ }
+}
