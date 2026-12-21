@@ -757,3 +757,16 @@ def test_new_israeli_prime_minister_is_a_generic_actor_1216():
              "big_number": "", "blindspot": ""}]
     assert StorylineIndex(hist).match("Israel says it struck Hezbollah sites in Lebanon after Eisenkot took office.",
                                       days=2, kinds={"story"}) is None
+
+
+def test_vote_tally_does_not_block_a_big_number_1221(analyzer):
+    issue = IssueContent(stories=[story("Fresh lead")],
+                         quick_hits=[QuickHit(text="The Senate confirmed 103 of Trump's nominees in a single 50-47 vote.")],
+                         big_number=BigNumber("50", "Miners killed at India's Chinakuri coal mine after a fire on Sunday."))
+    analyzer._apply_editorial_rules(issue, [])
+    assert issue.big_number is not None and issue.big_number.value == "50"
+    issue2 = IssueContent(stories=[story("Fresh lead")],
+                          quick_hits=[QuickHit(text="The Senate confirmed 103 of Trump's nominees in a single 50-47 vote.")],
+                          big_number=BigNumber("103", "Trump nominees confirmed in one vote."))
+    analyzer._apply_editorial_rules(issue2, [])
+    assert issue2.big_number is None
