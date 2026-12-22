@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-22",
+ "title": "Geopolitical Daily",
+ "email_subject": "Eisenkot at Mar-a-Lago: Iran, Gaza, Saudi deal",
+ "preheader": "How Israel's new PM plans to win over a president who openly backed his rival.",
+ "intro_text": "Good morning. It's Tuesday, December 22, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Eisenkot heads to Mar-a-Lago seeking a reset with Trump on Iran and Gaza",
+   "why_important": "Israel's new prime minister, Gadi Eisenkot, meets President Trump on Tuesday at Mar-a-Lago. They will discuss Iran's nuclear program, the Gaza deadlock and a possible Saudi deal to normalize relations with Israel. Eisenkot must convince a president who openly backed Benjamin Netanyahu that Israel's new leader is the reliable ally Washington wants.",
+   "what_overlooked": "Eisenkot says he was never told of a last-minute order to prepare an Iran strike. Netanyahu's party calls that claim a lie, and Eisenkot wants a Knesset panel to question the military and spy chiefs.",
+   "prediction": "Trump may publicly endorse Eisenkot at their appearance, or repeat past praise for Netanyahu. Either would show whether the reset is real.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article-magazine/.highlight/from-tehran-to-gaza-the-high-stakes-of-eisenkots-first-meeting-with-trump/000001a2-983b-d738-adb7-fe7b61290000",
+    "https://www.japantimes.co.jp/news/2026/12/22/world/politics/israeli-pm-trump-ally/",
+    "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+    "https://www.ndtv.com/world-news/israel-pm-gadi-eisenkot-to-meet-trump-today-iran-gaza-among-key-issues-on-agenda-12496780#publisher=newsstand"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.87,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "middle_east": 1,
+    "east_asia": 1,
+    "western": 2,
+    "south_asia": 2
+   },
+   "coverage_outlets": 6,
+   "signal_terms": [
+    "Eisenkot",
+    "Mar-a-Lago",
+    "Netanyahu",
+    "Saudi normalization"
+   ]
+  },
+  {
+   "story_title": "Ukraine's strikes shut road and rail on the Crimean Bridge as Russia hits ports",
+   "why_important": "Ukraine hit the bridge linking Russia to occupied Crimea for the second time in a week. Both road and rail traffic have now stopped there. Russia answered by hitting a bridge in Zaporizhzhia and cargo ships near the Black Sea port of Chornomorsk. It did so despite a US-brokered holiday ceasefire.",
+   "what_overlooked": "The bridge is Russia's only road and rail link to occupied Crimea. Kyiv hit it twice in four days, after agreeing to the ceasefire the US tried to broker.",
+   "prediction": "If rail traffic stays down past the holidays, Russia must supply Crimea by road. Check for reports of truck convoys through occupied southern Ukraine.",
+   "impact_score": 7,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+    "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
+    "https://www.straitstimes.com/world/europe/russia-hits-bridge-in-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says",
+    "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.85,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 3,
+    "russian_exile": 2,
+    "east_asia": 1,
+    "russian_state": 1,
+    "ukrainian": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Crimean Bridge",
+    "Kerch",
+    "Zaporizhzhia",
+    "Aksyonov"
+   ]
+  },
+  {
+   "story_title": "UN names Catherine Pollard caretaker chief as secretary-general race stays deadlocked",
+   "why_important": "The Security Council could not agree on a successor to Antonio Guterres. Its five permanent members backed Guyanese diplomat Catherine Pollard as caretaker from January 1. She has spent decades inside the UN system. Most recently, she held senior management and development roles.",
+   "what_overlooked": "Her stint is reported to run only from January to February 2027. The fight over a full-term secretary-general restarts almost immediately.",
+   "prediction": "If a compromise candidate emerges before February, expect a fresh Security Council recommendation. No name by then means Pollard stays past her term.",
+   "impact_score": 6,
+   "sources": [
+    "https://www.theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock/",
+    "https://www.thehindu.com/news/international/who-is-catherine-pollard-the-new-interim-secretary-general-of-un/article71843706.ece",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+    "https://www.straitstimes.com/world/united-states/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 5,
+   "scope_score": 8,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 6,
+   "confidence": 0.82,
+   "region": "global",
+   "actor_type": "international_org",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "african": 1,
+    "south_asia": 1,
+    "middle_east": 1,
+    "east_asia": 1,
+    "intl_org": 1,
+    "western": 1,
+    "russian_state": 2,
+    "chinese_state": 1,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 10,
+   "signal_terms": [
+    "Catherine Pollard",
+    "Antonio Guterres",
+    "Security Council",
+    "United Nations"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "A drone strike in Iraq killed a Kataeb Hezbollah commander and three Iranians; Baghdad called it a 'flagrant violation' and did not name the attacker.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation"
+  },
+  {
+   "text": "A Lebanese judge indicted former president Michel Aoun and the ex-army chief over the 2020 Beirut port blast that killed 218 people.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece"
+  },
+  {
+   "text": "East Libya's parliament named Saddam Haftar commander-in-chief of the Libyan National Army, replacing his 83-year-old father Khalifa Haftar.",
+   "region": "africa",
+   "url": "https://www.dawn.com/news/2052827/saddam-haftar-replaces-father-as-east-libyas-army-chief"
+  },
+  {
+   "text": "Congress sent Trump three bills tightening AI chip exports to China after a unanimous House vote; Beijing vowed 'resolute measures' and the EU objected.",
+   "region": "global",
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/22/us-lawmakers-pass-chip-export-restrictions-aimed-at-china_6810157_19.html"
+  },
+  {
+   "text": "Australia's signals directorate blamed offshore cybercriminals for a wave of hacks and warned stolen data could fuel a second wave.",
+   "region": "indo_pacific",
+   "url": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks"
+  },
+  {
+   "text": "Hundreds of court cases are disrupting Nigeria's run-up to next month's election; critics say President Tinubu's party uses judges to sideline rivals.",
+   "region": "africa",
+   "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5?syn-25a6b1a6=1"
+  }
+ ],
+ "big_number": {
+  "value": "19",
+  "context": "Death toll from flash floods in Ecuador's coastal town of San Vicente, more than double the earlier count, with five children among the dead.",
+  "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Financial Times",
+     "France 24"
+    ],
+    "article_count": 2,
+    "framing": "Israel’s new prime minister seeks to repair US ties frayed by Netanyahu and the Gaza war.",
+    "quote": "Israel’s new prime minister hopes meeting with Donald Trump will repair frayed ties with Washington",
+    "quote_outlet": "Financial Times",
+    "quote_url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Japan Times"
+    ],
+    "article_count": 1,
+    "framing": "Eisenkot seeks to prove to Trump that he is the right kind of ally.",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Hindustan Times",
+     "NDTV"
+    ],
+    "article_count": 2,
+    "framing": "South Asian media stress Iran and Gaza as key issues shaping Eisenkot’s first Trump meeting.",
+    "quote": "The meeting will take place at Trump's Mar-a-Lago resort and will give the US president an opportunity to understand Eisenkot's views and priorities.",
+    "quote_outlet": "Hindustan Times",
+    "quote_url": "https://www.hindustantimes.com/world-news/iran-war-gaza-peace-plan-issues-that-will-shape-new-israel-pm-eisenkot-first-meeting-with-trump-101797846198580.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Haaretz"
+    ],
+    "article_count": 1,
+    "framing": "Eisenkot must win over Trump, who backed his rival, while Iran, Gaza and Saudi normalization dominate.",
+    "quote": "Israel's new prime minister must first win over a U.S. president who openly backed his rival",
+    "quote_outlet": "Haaretz",
+    "quote_url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article-magazine/.highlight/from-tehran-to-gaza-the-high-stakes-of-eisenkots-first-meeting-with-trump/000001a2-983b-d738-adb7-fe7b61290000",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 6,
+  "counts": {
+   "middle_east": 1,
+   "east_asia": 1,
+   "western": 2,
+   "south_asia": 2
+  },
+  "blindspot": "The US revoked the visas of nine Latin Americans accused of helping China undermine American interests. The decision puts US-China rivalry into visa policy, with possible effects on regional travel and political ties.",
+  "blindspot_url": "https://www.hindustantimes.com/world-news/us-news/us-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests-101797880729054.html",
+  "blindspot_outlets": [
+   "Hindustan Times",
+   "South China Morning Post",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Prva Iskra",
+   "text": "Russia asked to join the probe into the Prva Iskra explosives plant blast that US intelligence blames on Moscow's GRU, as EU investigators arrived.",
+   "region": "europe",
+   "url": "https://meduza.io/en/feature/2026/12/21/u-s-intelligence-suspects-russia-s-gru-was-behind-blasts-at-a-serbian-explosives-plant-bloomberg-reports-the-facility-was-on-a-russian-intelligence-target-list"
+  },
+  {
+   "storyline": "Patriot",
+   "text": "Kuwait intercepted a missile attack after Iran's Revolutionary Guards said they targeted a US Patriot system on its soil.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 11.76,
+   "avg_sentence_words": 19.7,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.05,
+   "rewrite_avg_sentence_words": 13.0,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'prva iskra'): Russia asked to join the probe into the Prva Iskra explosives plant bl",
+   "Quick hit moved to DEVELOPING (running storyline 'patriot'): Kuwait intercepted a missile attack after Iran's Revolutionary Guards "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12436,
+  "analysis_output_tokens": 14838,
+  "analysis_cost_usd": 0.00829,
+  "analysis_seconds": 71.0,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00439,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 74,
+   "collected": 1446,
+   "after_dedup": 1393,
+   "events": 269,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 6,
+   "developing": 2,
+   "seconds": 523
+  }
+ }
+}
