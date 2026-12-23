@@ -317,8 +317,9 @@ def build_pipeline_page(output_dir: Path, *, repo_url: str = "",
                 {_edge(e_cluster)}
                 <li class="flow-node">
                     <h3>Pre-select what the model reads</h3>
-                    <p>Events are ranked by how many outlets confirm them and how many different perspectives
-                    cover them. The biggest events keep up to four articles from different perspectives, all others
+                    <p>A short AI call sorts the event headlines: it removes sport and entertainment, joins
+                    reports of one event and marks the most consequential ones. Next come the events most
+                    outlets and perspectives confirm. The biggest events keep up to four articles from different perspectives, all others
                     two, and places are reserved for Africa, Latin America and Asia. The full text of the
                     selected articles is then fetched where the outlet allows it.</p>
                 </li>

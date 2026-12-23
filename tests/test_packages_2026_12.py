@@ -169,10 +169,10 @@ def test_prompt_is_broad_and_keeps_regional_slots(analyzer):
     for a in chosen:
         per_event[a.cluster_id] = per_event.get(a.cluster_id, 0) + 1
     assert len(chosen) <= 60
-    assert sorted(per_event.values(), reverse=True)[:6] == [4] * 6
-    assert all(n <= 2 for n in sorted(per_event.values(), reverse=True)[6:])
+    assert sorted(per_event.values(), reverse=True)[:5] == [4] * 5
+    assert all(n <= 2 for n in sorted(per_event.values(), reverse=True)[5:])
     for place in ("Kenya", "Peru", "Nepal"):
-        assert sum(1 for c in per_event if c.startswith(place)) == 5, place
+        assert sum(1 for c in per_event if c.startswith(place)) >= 4, place
     assert analyzer.meta["prompt_events"] == len(per_event) >= 21
 
 
@@ -180,6 +180,36 @@ def test_entertainment_never_takes_a_main_slot_1223(analyzer):
     star = _event("star", "Clint Eastwood, actor and Oscar-winning director, dies", 12, ["western_mainstream", "east_asia"])
     chosen = analyzer._prefilter_articles(star + _day(), cap=60)
     assert not any(a.cluster_id == "star" for a in chosen)
+
+
+def test_triage_drops_merges_and_ranks_1223(analyzer, embeddings):
+    """The strikes on Ukraine, split into two small clusters, reach the main
+    slots as one event; the obituary leaves the pool."""
+    small = _event("z1", "Russian missile strikes kill six in Zaporizhzhia", 2, ["ukrainian", "east_asia"]) + \
+        _event("z2", "Russian missile strikes on Zaporizhzhia kill at least six", 2, ["western_mainstream", "south_asia"])
+    pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + _day() + small
+    pool += _event("odd", "Volcano erupts in Iceland", 2, WIDE)
+    listing = {}
+
+    def small_call(prompt):
+        for m in re.finditer(r"^(\d+) \(\d+ outlets\): (.+)$", prompt, re.M):
+            listing[m.group(2)] = int(m.group(1))
+        n = lambda word: next(i for t, i in listing.items() if word in t)
+        return json.dumps({"drop": [n("Hollywood")], "top": [n("kill six"), n("Iran event 3 ")],
+                           "same": [[n("kill six"), n("on Zaporizhzhia")], [n("kill six"), n("Volcano")]]}), 10, 5, 0.001
+    analyzer._small_call = small_call
+    analyzer._triage = analyzer._triage_events(pool)
+    assert {a.cluster_id for a in small} == {"z1"}
+    assert {a.cluster_id for a in pool if "Volcano" in a.title} == {"odd"}     # not close: not merged
+    chosen = analyzer._prefilter_articles(pool, cap=60)
+    assert [a.cluster_id for a in chosen[:4]] == ["z1"] * 4
+    assert "star" not in {a.cluster_id for a in chosen}
+
+
+def test_failed_triage_leaves_report_counts_in_charge(analyzer):
+    replies(analyzer, "no idea")
+    analyzer._triage = analyzer._triage_events(_day())
+    assert len(analyzer._prefilter_articles(_day(), cap=60)) == 60
 
 
 def test_missing_comma_between_lines_does_not_cost_a_second_call_1223(analyzer):
@@ -368,7 +398,8 @@ def test_labels():
 def _checked(analyzer, issue, arts, reply):
     analyzer._bn_soft_dropped = []
     stories = [r for r in reply if r["id"].startswith("S")]
-    calls = replies(analyzer, json.dumps(stories), json.dumps([r for r in reply if r not in stories]))
+    calls = replies(analyzer, *([json.dumps(stories)] * len(issue.stories)),
+                    json.dumps([r for r in reply if r not in stories]))
     analyzer._final_fact_check(issue, arts)
     return calls
 
@@ -393,6 +424,19 @@ def test_fact_check_fixes_errors_and_rejects_invented_figures(analyzer):
     assert "$90 billion" in issue.quick_hits[0].text      # the invented 80 was refused ...
     assert any("H0" in u for u in analyzer.meta["fact_check"]["unresolved"])   # ... and flagged
     assert analyzer.meta["fact_check"]["fixed"] == 2
+
+
+def test_excerpt_blindness_is_not_an_error_1223(analyzer):
+    long_text = "Filler sentence about the region. " * 80 + "It was a 'heinous and inhumane crime' that wounded 20 people."
+    a = art("Strikes hit Paktika", "https://a/0", cluster="c")
+    a.full_content = long_text
+    s = story("Strikes hit Paktika", why="Kabul called it a 'heinous and inhumane crime' and said 20 people were wounded.",
+              sources=["https://a/0"])
+    _checked(analyzer, IssueContent(stories=[s]), [a], [
+        {"id": "S0.why", "error": "unsupported", "detail": "quote not in sources",
+         "fix": "Kabul condemned it and said people were wounded in the strikes."}])
+    assert "heinous" in s.why_important
+    assert analyzer.meta["fact_check"]["unresolved"] == [] and analyzer.meta["fact_check"]["fixed"] == 0
 
 
 def test_fact_check_drops_wrong_items_but_keeps_four_quick_hits(analyzer):

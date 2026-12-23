@@ -42,6 +42,11 @@ def _source_text(article: Article, chars: int) -> str:
     return f"{article.title}. {text}"[:chars]
 
 
+def _label(article: Article) -> str:
+    when = getattr(article, "published_date", None)
+    return article.source + (f" ({when.strftime('%d %b %H:%M')})" if when else "")
+
+
 def _story_articles(story, by_url: Dict[str, Article], articles: List[Article]) -> List[Article]:
     """The story's cited articles, then other reports of the same event."""
     cited = [by_url[u] for u in (story.sources or []) if u in by_url]
@@ -67,7 +72,7 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
             sources[f"S{i}.{key}"] = " ".join(_source_text(a, 20000) for a in arts)
             lines.append(f"S{i}.{key}: {getattr(story, attr)}")
         story_blocks.append("\n".join(lines) + "\nSOURCES:\n" + "\n".join(
-            f"- {a.source}: {_source_text(a, STORY_SOURCE_CHARS)}" for a in arts))
+            f"- {_label(a)}: {_source_text(a, STORY_SOURCE_CHARS)}" for a in arts))
 
     singles = [(f"H{i}", h.text, h.url) for i, h in enumerate(issue.quick_hits)]
     singles += [(f"D{i}", d.text, d.url) for i, d in enumerate(issue.developing or [])]
@@ -77,15 +82,19 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
         art = by_url.get(url)
         if art is None:
             continue
-        texts[key], sources[key] = text, _source_text(art, 20000)
-        item_blocks.append(f"{key}: {text}\nSOURCE: {art.source}: {_source_text(art, ITEM_SOURCE_CHARS)}")
+        # Tolls differ between reports, so the other headlines count as well
+        event = getattr(art, "cluster_id", None)
+        others = [a for a in articles if event and getattr(a, "cluster_id", None) == event and a is not art][:4]
+        texts[key] = text
+        sources[key] = " ".join([_source_text(art, 20000)] + [_source_text(a, 2000) for a in others])
+        item_blocks.append(f"{key}: {text}\nSOURCE: {_label(art)}: {_source_text(art, ITEM_SOURCE_CHARS)}"
+                           + "".join(f"\nALSO: {_label(a)}: {a.title}" for a in others))
     summary = {"checked": len(texts), "fixed": 0, "dropped": 0, "unresolved": []}
-    # Two shorter questions instead of one of ~8k tokens: less to reason over,
-    # and one unusable reply does not lose the other half
+    # One question per story and one for the short items: three stories in one
+    # call took 29,600 output tokens (12-23 shadow run), and one unusable
+    # reply does not lose the rest
     answers = []
-    for blocks in (story_blocks, item_blocks):
-        if not blocks:
-            continue
+    for blocks in [[b] for b in story_blocks] + ([item_blocks] if item_blocks else []):
         found = _ask(blocks, call, today)
         if found is None:
             note("Fact check: no JSON in a reply")
@@ -110,9 +119,11 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
             fix = re.sub(r"^\s*" + re.escape(issue.big_number.value) + r"\s*[—–-]\s*", "", fix)
             old = issue.big_number.context
         problem = _fix_problem(key, old, fix, sources[key])
+        if not problem and raw.get("error") == "unsupported" and _supported(old, fix, sources[key]):
+            problem = "the sources do contain it"
         if problem:
             note(f"Fact check fix rejected for {key} ({problem}) — {why}")
-            if raw.get("error") != "vague":
+            if raw.get("error") != "vague" and problem not in ("the sources do contain it", "no change"):
                 summary["unresolved"].append(f"{key} {why}")
             continue
         _set(issue, key, fix)
@@ -141,13 +152,17 @@ def _ask(blocks: List[str], call: Callable[[str], str], today: str):
         f"You are the fact checker of a daily world-news brief. Today is {today}. Compare each text "
         "below with its own source articles and report ONLY errors:\n"
         "1. \"contradiction\": the sources say something different (who did it, what, where, when, how "
-        "many, what is confirmed and what is only claimed).\n"
+        "many, what is confirmed and what is only claimed). When sources differ, trust the later report: "
+        "'did not comment' is outdated once another source quotes a comment, and a higher toll replaces "
+        "a lower one.\n"
         "2. \"unsupported\": a specific figure, date, name, title or quotation that is nowhere in the "
         "sources. Excerpts are incomplete, so general background you know to be true is NOT an error.\n"
         "3. \"vague\": only for .watch texts — the text names no concrete upcoming event, or uses a time "
         "window (\"in the next 72 hours\") or silence as the outcome. Replace it with the next scheduled "
         "or expected event in the sources (a vote, meeting, deadline, ruling, report), with its date if "
-        "a source gives one, and what its outcome would show. Never invent a date. Max 25 words.\n"
+        "a source gives one, and what its outcome would show. If the sources schedule nothing, name the "
+        "next decision or act the parties have announced or face. A mere comment, reply, confirmation "
+        "or clarification by someone is never the event. Never invent a date. Max 25 words.\n"
         "For every error write \"fix\": the COMPLETE corrected text, changed as little as possible, in "
         "plain English, no longer than the original; for B give only the corrected sentence after the "
         "dash. The texts of one story (S0.headline, S0.why, ...) must agree with each other: when a "
@@ -162,6 +177,19 @@ def _ask(blocks: List[str], call: Callable[[str], str], today: str):
         return json.loads(match.group()) if match else None
     except json.JSONDecodeError:
         return None
+
+
+def _supported(old: str, fix: str, source: str) -> bool:
+    """Everything specific the fix removes (figures, quotations) is in the
+    full source after all: the model only saw excerpts of it."""
+    def quotes(text):
+        return {q.lower() for q in re.findall(r"['\"‘“]([^'\"’”]{8,})['\"’”]", text)}
+    gone_figures = numbers_in(old) - numbers_in(fix)
+    gone_quotes = quotes(old) - quotes(fix)
+    if not gone_figures and not gone_quotes:
+        return False
+    plain = re.sub(r"\s+", " ", source).lower()
+    return gone_figures <= numbers_in(source) and all(q in plain for q in gone_quotes)
 
 
 def _fix_problem(key: str, old: str, fix: str, source: str) -> str:

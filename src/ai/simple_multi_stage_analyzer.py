@@ -99,6 +99,9 @@ class SimplifiedMultiStageAnalyzer:
             issue.meta = {"provider": "mock", "model": "mock", "served_model": "mock"}
             return issue
 
+        self._extra = [0, 0, 0.0]
+        # What is world news, what is one event, what matters most
+        self._triage = self._triage_events(articles)
         # Event-aware pre-filter: keep corroborated, perspective-diverse events
         sorted_articles = self._prefilter_articles(articles, cap=60)
         prompt_article_count = len(sorted_articles)
@@ -106,7 +109,6 @@ class SimplifiedMultiStageAnalyzer:
         # own enrichment is skipped above 100 articles, i.e. every day)
         from ..content.selected_fulltext import fetch_full_texts
         self.meta["full_text"] = fetch_full_texts(sorted_articles)
-        self._extra = [0, 0, 0.0]
 
         # Build the comprehensive prompt for single API call
         # No reserve story in the prompt: a fourth story plus extra quick hits
@@ -246,19 +248,112 @@ class SimplifiedMultiStageAnalyzer:
     # Breadth of the prompt (2026-12-23: 60 articles came from only ~15 of
     # ~280 events because every event could bring four; Africa had 4 of 147
     # big stories in 11-12/2026)
-    MAIN_EVENTS = 6            # the day's biggest events keep up to 4 articles
+    MAIN_EVENTS = 5            # the day's biggest events keep up to 4 articles
     MAIN_EVENT_ARTICLES = 4
     EVENT_ARTICLES = 2         # every other event
     RESERVED_REGIONS = ("africa", "latam", "asia")
-    RESERVED_EVENTS = 5        # events per reserved region, main ones included
-    SINGLES = 6                # single-outlet reports of high relevance
+    RESERVED_EVENTS = 4        # events per reserved region, main ones included
+    SINGLES = 4                # single-outlet reports of high relevance
+
+    @staticmethod
+    def _event_score(members: List[Article]) -> float:
+        """Corroboration x perspective diversity x source weight."""
+        perspectives = {getattr(m, 'source_perspective', '') for m in members}
+        return sum(m.source_weight or 1.0 for m in members) * (1 + 0.5 * (len(perspectives) - 1))
+
+    TRIAGE_EVENTS = 100
+    TRIAGE_TOP = 12
+    # Two clusters the model calls one event must also be close in meaning
+    MERGE_COSINE = 0.55
+
+    def _triage_events(self, articles: List[Article]) -> dict:
+        """One short call over the day's event headlines, before anything is
+        cut: {"drop": event ids that can never run, "top": the most
+        consequential ones}. Clusters that report one event are merged in the
+        articles themselves, so coverage counts and the grid see one event.
+
+        Report counts alone chose the prompt until the 12-23 shadow run: a
+        film star's death, a football verdict and a rocket landing held 10 of
+        60 places while the day's deadly strikes on Ukraine, split into small
+        clusters, never reached the model. {} when the call fails."""
+        from collections import defaultdict
+        events = defaultdict(list)
+        for a in articles:
+            if getattr(a, 'cluster_id', None):
+                events[a.cluster_id].append(a)
+        ranked = sorted(events, key=lambda c: -self._event_score(events[c]))[:self.TRIAGE_EVENTS]
+        if len(ranked) < 10:
+            return {}
+
+        def headline(ms):
+            return min(ms, key=lambda m: (bool(getattr(m, 'state_affiliated', False)), -(m.source_weight or 1.0))).title
+
+        listing = "\n".join(f"{i} ({len({m.source for m in events[c]})} outlets): {headline(events[c])[:140]}"
+                            for i, c in enumerate(ranked))
+        prompt = (
+            "You are the news editor of a daily world-affairs brief. Below are the day's events, each with "
+            "one headline. Sort them, quickly and without explaining:\n"
+            "- drop: numbers that can never run: sports, entertainment, celebrity news and obituaries, "
+            "lifestyle, space launches, domestic crime, accidents and local politics with no weight outside "
+            "the country, and entries that are not one news event (yearbooks, photo series, opinion).\n"
+            "- same: groups of numbers that report one and the same event of the last day (for example "
+            "several headlines about one night of strikes, or about one meeting). Not merely the same topic.\n"
+            f"- top: the {self.TRIAGE_TOP} most consequential events, most consequential first: deadly attacks in "
+            "wars, decisions between governments, elections and changes of power, sanctions, disasters with "
+            "many dead. How many outlets report an event matters less than its consequence.\n\n"
+            + listing + '\n\nReturn ONLY {"drop": [3, 9], "same": [[1, 4], [7, 12, 30]], "top": [1, 7]}.')
+        try:
+            match = re.search(r"\{.*\}", self._tracked_call(prompt) or "", re.DOTALL)
+            data = json.loads(match.group()) if match else {}
+
+            def ids(values):
+                return [ranked[v] for v in values or [] if isinstance(v, int) and 0 <= v < len(ranked)]
+            drop, top = set(ids(data.get("drop"))), ids(data.get("top"))
+            merged = self._merge_events([ids(g) for g in data.get("same") or [] if isinstance(g, list)], events)
+            top = list(dict.fromkeys(merged.get(c, c) for c in top))[:self.TRIAGE_TOP]
+            drop = {merged.get(c, c) for c in drop} - set(top)
+            self.meta["triage"] = {"events": len(ranked), "dropped": len(drop), "merged": len(merged), "top": len(top)}
+            return {"drop": drop, "top": top}
+        except Exception as e:
+            logger.warning(f"Event triage failed, report counts decide: {e}")
+            self.meta["triage"] = {"error": str(e)[:120]}
+            return {}
+
+    def _merge_events(self, groups: List[List[str]], events: Dict[str, List[Article]]) -> Dict[str, str]:
+        """Give the clusters of each group one cluster_id. Returns the
+        mapping old -> new for the clusters that moved."""
+        from . import semantic
+        moved: Dict[str, str] = {}
+
+        def centre(members):
+            vectors = semantic.article_vectors(members)
+            if vectors is None:
+                return None
+            mean = vectors.mean(axis=0)
+            return mean / ((mean ** 2).sum() ** 0.5 or 1.0)
+
+        for group in groups:
+            group = [c for c in dict.fromkeys(group) if c not in moved]
+            if len(group) < 2:
+                continue
+            into = max(group, key=lambda c: self._event_score(events[c]))
+            target = centre(events[into])
+            for c in group:
+                own = centre(events[c]) if c != into and target is not None else None
+                if own is None or float(own @ target) < self.MERGE_COSINE:
+                    continue
+                for a in events[c]:
+                    a.cluster_id = into
+                moved[c] = into
+        return moved
 
     def _prefilter_articles(self, articles: List[Article], cap: int = 60) -> List[Article]:
         """Event-aware pre-filter to keep the prompt affordable and broad.
 
-        Events rank by corroboration x perspective diversity x source weight.
-        The top MAIN_EVENTS bring up to 4 articles from distinct
-        perspectives; then Africa, Latin America and Asia are filled up to
+        Events rank by the triage's list of consequential events, then by
+        corroboration x perspective diversity x source weight. The first
+        MAIN_EVENTS bring up to 4 articles from distinct perspectives, the
+        triage's other picks 2; then Africa, Latin America and Asia are filled up to
         RESERVED_EVENTS each; the remaining events follow with up to 2
         articles, and a few high-relevance single reports close the list."""
         from collections import defaultdict
@@ -267,12 +362,15 @@ class SimplifiedMultiStageAnalyzer:
         # Sports and entertainment can never run, but a film star's death is
         # reported everywhere and took main-event slots (12-23 shadow run)
         from .perspective_analyzer import PerspectiveAnalyzer
+        triage = getattr(self, "_triage", None) or {}
+        top = {cid: i for i, cid in enumerate(triage.get("top") or [])}
         titles = defaultdict(list)
         for a in articles:
             titles[getattr(a, 'cluster_id', None) or a.url].append(
                 PerspectiveAnalyzer._off_topic(a) or bool(is_off_brand(a.title)))
         on_topic = [a for a in articles
-                    if sum(t := titles[getattr(a, 'cluster_id', None) or a.url]) * 2 < len(t)]
+                    if sum(t := titles[getattr(a, 'cluster_id', None) or a.url]) * 2 < len(t)
+                    and getattr(a, 'cluster_id', None) not in triage.get("drop", ())]
         if len(on_topic) >= cap:
             articles = on_topic
         events = defaultdict(list)
@@ -290,11 +388,6 @@ class SimplifiedMultiStageAnalyzer:
             for cid, ms in events.items()}
         if len(articles) <= cap:
             return articles
-
-        def event_score(members):
-            perspectives = {getattr(m, 'source_perspective', '') for m in members}
-            weight_sum = sum(m.source_weight or 1.0 for m in members)
-            return weight_sum * (1 + 0.5 * (len(perspectives) - 1))
 
         def event_region(members):
             regions = [r for r in (region_of(m.title, m.summary) for m in members) if r]
@@ -314,7 +407,7 @@ class SimplifiedMultiStageAnalyzer:
                     break
             return chosen
 
-        ranked = sorted(events.items(), key=lambda kv: event_score(kv[1]), reverse=True)
+        ranked = sorted(events.items(), key=lambda kv: (top.get(kv[0], len(top)), -self._event_score(kv[1])))
         regions = {cid: event_region(ms) for cid, ms in ranked}
         by_relevance = sorted(singles, key=lambda a: -(getattr(a, 'relevance_score', 0) or 0))
         selected: List[Article] = []
@@ -328,6 +421,8 @@ class SimplifiedMultiStageAnalyzer:
 
         for cid, members in ranked[:self.MAIN_EVENTS]:
             add(cid, members, self.MAIN_EVENT_ARTICLES)
+        for cid, members in ranked[:len(top)]:
+            add(cid, members, self.EVENT_ARTICLES)
         used_singles = []
         for region in self.RESERVED_REGIONS:
             have = sum(1 for cid in taken if regions[cid] == region)
@@ -345,7 +440,7 @@ class SimplifiedMultiStageAnalyzer:
                     selected.append(a)
                     have += 1
         for cid, members in ranked:
-            if len(selected) >= cap - self.SINGLES:
+            if len(selected) >= cap - min(self.SINGLES, len(singles) - len(used_singles)):
                 break
             add(cid, members, self.EVENT_ARTICLES)
         rest = [a for a in by_relevance if a not in used_singles]

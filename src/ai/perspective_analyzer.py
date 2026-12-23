@@ -277,7 +277,7 @@ class PerspectiveAnalyzer:
         return None
 
     def _blindspot_candidates(self, stories: List[AIAnalysis], articles: List[Article],
-                              limit: int = 4,
+                              limit: int = 8,
                               exclude_urls: Optional[List[str]] = None) -> List[List[Article]]:
         """Events well covered outside Western media but absent from it —
         and not any of the issue's selected stories (excluded by cited URL
@@ -597,10 +597,12 @@ class PerspectiveAnalyzer:
                "decision, an attack, casualties, a vote, an arrest, a deal or new data — never "
                "a statement, speech, warning or opinion on its own. Never a decision, law, "
                "sanction, court case or product of a Western government or company, and never "
-               "the same confrontation as the main event above. Only "
+               "the same confrontation as the main event above. It must have consequences beyond "
+               "the country it happened in: never road safety, ordinary crime, a local accident or "
+               "routine domestic politics. Only "
                "political, economic, security or humanitarian events qualify: never sports, "
                "entertainment, celebrities or lifestyle — if no candidate qualifies, "
-               "return \"blindspot\": null.\n\n"
+               "return \"blindspot\": null rather than a weak one.\n\n"
                if blindspot_section else "")
             + "Plain English, active voice, no jargon.\n"
             "Return ONLY this JSON object, no markdown fences:\n"
