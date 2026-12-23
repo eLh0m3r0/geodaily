@@ -318,7 +318,9 @@ def build_pipeline_page(output_dir: Path, *, repo_url: str = "",
                 <li class="flow-node">
                     <h3>Pre-select what the model reads</h3>
                     <p>Events are ranked by how many outlets confirm them and how many different perspectives
-                    cover them; up to four articles per event are kept, from different perspectives.</p>
+                    cover them. The biggest events keep up to four articles from different perspectives, all others
+                    two, and places are reserved for Africa, Latin America and Asia. The full text of the
+                    selected articles is then fetched where the outlet allows it.</p>
                 </li>
                 {_edge(e_prompt)}
                 <li class="flow-node ai">
@@ -334,14 +336,19 @@ def build_pipeline_page(output_dir: Path, *, repo_url: str = "",
                     <h3>Editorial rules, enforced in code</h3>
                     <p>Running storylines move to <em>Developing</em>; items that repeat recent issues are
                     dropped; links are checked against the text they sit under; headlines are set in
-                    sentence case; off-topic items (crime, celebrity, sport) are removed.</p>
+                    sentence case; off-topic items (crime, celebrity, sport) are removed. The lead must be
+                    reported by at least five outlets from three perspectives unless the event is
+                    extraordinary.</p>
+                    <p class="flow-aside"><b>Fact check:</b> a short AI call compares each text with its own
+                    sources; corrections that would add a figure found in no source are refused.</p>
                 </li>
                 {_edge("every decision is logged in the issue's JSON")}
                 <li class="flow-node ai">
                     <h3>AI call 2 &mdash; how the world covers it</h3>
                     <p>For the big story the model gets the event's articles grouped by perspective and returns
                     each group's framing plus one quote. The <em>Blindspot</em> is picked by code: an event
-                    reported by at least two outlets we track, none of them Western.</p>
+                    reported by at least two outlets we track, none of them Western, and not a Western government's
+                    or company's own step.</p>
                     <p class="flow-aside"><b>Quote check:</b> a quote must appear word for word in the source
                     article, or it is dropped.</p>
                 </li>
