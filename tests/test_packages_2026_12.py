@@ -104,6 +104,12 @@ def test_amount_keeps_its_currency():
     assert f("They won 45 seats")[1] == "45"
 
 
+def test_short_units_are_written_out_1223():
+    f = SimplifiedMultiStageAnalyzer._plain_amount
+    assert [f(v) for v in ("$2bn", "€1.5m", "3 tn yen", "12 m", "35%")] == \
+        ["$2 billion", "€1.5 million", "3 trillion yen", "12 m", "35%"]
+
+
 def test_shared_figure_blocks_only_the_same_topic_1221(analyzer):
     mine = BigNumber("50", "Miners killed when the Chinakuri coal shaft in India collapsed.")
     issue = IssueContent(stories=[story("Fresh lead")],
@@ -168,6 +174,19 @@ def test_prompt_is_broad_and_keeps_regional_slots(analyzer):
     for place in ("Kenya", "Peru", "Nepal"):
         assert sum(1 for c in per_event if c.startswith(place)) == 5, place
     assert analyzer.meta["prompt_events"] == len(per_event) >= 21
+
+
+def test_entertainment_never_takes_a_main_slot_1223(analyzer):
+    star = _event("star", "Clint Eastwood, actor and Oscar-winning director, dies", 12, ["western_mainstream", "east_asia"])
+    chosen = analyzer._prefilter_articles(star + _day(), cap=60)
+    assert not any(a.cluster_id == "star" for a in chosen)
+
+
+def test_missing_comma_between_lines_does_not_cost_a_second_call_1223(analyzer):
+    broken = '{"big_stories": [\n  {"a": "x"}\n  {"a": "y"\n   "b": 2}\n]}'
+    assert analyzer._loads_issue(broken) == {"big_stories": [{"a": "x"}, {"a": "y", "b": 2}]}
+    with pytest.raises(json.JSONDecodeError):
+        analyzer._loads_issue('{"a": "he said "no" today"}')
 
 
 def test_event_line_tells_how_widely_an_event_is_reported(analyzer, monkeypatch):
@@ -348,7 +367,8 @@ def test_labels():
 
 def _checked(analyzer, issue, arts, reply):
     analyzer._bn_soft_dropped = []
-    calls = replies(analyzer, json.dumps(reply))
+    stories = [r for r in reply if r["id"].startswith("S")]
+    calls = replies(analyzer, json.dumps(stories), json.dumps([r for r in reply if r not in stories]))
     analyzer._final_fact_check(issue, arts)
     return calls
 

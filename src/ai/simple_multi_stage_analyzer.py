@@ -264,6 +264,17 @@ class SimplifiedMultiStageAnalyzer:
         from collections import defaultdict
         from ..perspectives import group_of
         from .geo import region_of
+        # Sports and entertainment can never run, but a film star's death is
+        # reported everywhere and took main-event slots (12-23 shadow run)
+        from .perspective_analyzer import PerspectiveAnalyzer
+        titles = defaultdict(list)
+        for a in articles:
+            titles[getattr(a, 'cluster_id', None) or a.url].append(
+                PerspectiveAnalyzer._off_topic(a) or bool(is_off_brand(a.title)))
+        on_topic = [a for a in articles
+                    if sum(t := titles[getattr(a, 'cluster_id', None) or a.url]) * 2 < len(t)]
+        if len(on_topic) >= cap:
+            articles = on_topic
         events = defaultdict(list)
         singles = []
         for a in articles:
@@ -805,6 +816,7 @@ FIELD DEFINITIONS:
 
     def _small_call(self, prompt: str):
         """One short model call: (text, in_tok, out_tok, cost)."""
+        start = time.time()
         response = self.client.messages.create(
             model=Config.AI_MODEL,
             max_tokens=Config.AI_MAX_TOKENS or 16000,
@@ -812,6 +824,8 @@ FIELD DEFINITIONS:
         )
         text = extract_response_text(response)
         in_tok, out_tok, cost = response_tokens_and_cost(response, prompt, text)
+        print(f"   • Small call ({' '.join(prompt.split()[:7])} …): {in_tok:,} in / {out_tok:,} out, "
+              f"{time.time() - start:.0f}s")
         return text, in_tok, out_tok, cost
 
     def _repair_issue(self, issue: IssueContent, articles: List[Article],
@@ -923,7 +937,7 @@ FIELD DEFINITIONS:
         for raw in json.loads(match.group()):
             if not (isinstance(raw, dict) and raw.get("value") and raw.get("context")):
                 continue
-            bn = BigNumber(value=str(raw["value"]).strip(), context=str(raw["context"]).strip(),
+            bn = BigNumber(value=self._plain_amount(raw["value"]), context=str(raw["context"]).strip(),
                            url=self._article_url(raw.get("article_index"), articles))
             if not bn.url:
                 continue
@@ -999,6 +1013,18 @@ FIELD DEFINITIONS:
         r"(?![\w-]*\d)")
     _CURRENCY_SIGNS = {"euro": "€", "euros": "€", "dollar": "$", "dollars": "$",
                        "pound": "£", "pounds": "£", "yen": "¥"}
+
+    _SHORT_UNITS = {"bn": "billion", "b": "billion", "tn": "trillion", "trn": "trillion",
+                    "mn": "million", "m": "million"}
+
+    @classmethod
+    def _plain_amount(cls, value) -> str:
+        """'$2bn' -> '$2 billion', as the rest of the issue writes amounts.
+        A bare b or m counts only after a currency sign ('5m' may be metres)."""
+        def full(m):
+            return f"{m.group(1)} {cls._SHORT_UNITS[m.group(2).lower()]}"
+        text = re.sub(r"(\d)\s?(bn|tn|trn|mn)\b", full, str(value).strip(), flags=re.I)
+        return re.sub(r"([$€£¥]\s?[\d.,]*\d)\s?([bm])\b", full, text, flags=re.I)
 
     @classmethod
     def _striking_figure(cls, text: str) -> Optional[Tuple[float, str]]:
@@ -1440,6 +1466,23 @@ FIELD DEFINITIONS:
             kept.append(hit)
         return kept
 
+    @staticmethod
+    def _loads_issue(text: str) -> dict:
+        """json.loads that restores commas missing at a line end ("...}\\n  {"):
+        one of them cost a second full analysis call (12-23 shadow run). Any
+        other defect still raises, and the corrective retry takes over."""
+        for _ in range(6):
+            try:
+                return json.loads(text)
+            except json.JSONDecodeError as e:
+                before = text[:e.pos].rstrip()
+                gap = text[len(before):e.pos]
+                if not (e.msg.startswith("Expecting ',' delimiter") and "\n" in gap
+                        and before[-1:] in '"}]0123456789' and text[e.pos:e.pos + 1] in '"{'):
+                    raise
+                text = before + "," + text[len(before):]
+        return json.loads(text)
+
     def _parse_issue_response(self, response_text: str, articles: List[Article]) -> IssueContent:
         """Parse the issue-format response (object with big_stories/quick_hits/
         big_number). Falls back to the legacy array-of-stories format."""
@@ -1458,7 +1501,7 @@ FIELD DEFINITIONS:
                 return IssueContent(stories=stories)
 
             try:
-                data = json.loads(obj_match.group())
+                data = self._loads_issue(obj_match.group())
             except json.JSONDecodeError as je:
                 logger.error(f"JSON decode error: {je}")
                 return IssueContent()
@@ -1495,7 +1538,7 @@ FIELD DEFINITIONS:
 
             def _bn(raw):
                 if isinstance(raw, dict) and raw.get('value') and raw.get('context'):
-                    return BigNumber(value=str(raw['value']).strip(), context=str(raw['context']).strip(),
+                    return BigNumber(value=self._plain_amount(raw['value']), context=str(raw['context']).strip(),
                                      url=self._article_url(raw.get('article_index'), articles))
                 return None
             big_number = _bn(data.get('big_number'))

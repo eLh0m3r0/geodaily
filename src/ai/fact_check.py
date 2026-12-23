@@ -56,7 +56,8 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
     """Run the check and apply accepted corrections in place. Returns a
     summary for the issue's meta; raises only if the model call does."""
     by_url = {a.url: a for a in articles}
-    texts, sources, blocks = {}, {}, []
+    texts, sources = {}, {}
+    story_blocks, item_blocks = [], []
 
     for i, story in enumerate(issue.stories):
         arts = _story_articles(story, by_url, articles)
@@ -65,7 +66,7 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
             texts[f"S{i}.{key}"] = getattr(story, attr)
             sources[f"S{i}.{key}"] = " ".join(_source_text(a, 20000) for a in arts)
             lines.append(f"S{i}.{key}: {getattr(story, attr)}")
-        blocks.append("\n".join(lines) + "\nSOURCES:\n" + "\n".join(
+        story_blocks.append("\n".join(lines) + "\nSOURCES:\n" + "\n".join(
             f"- {a.source}: {_source_text(a, STORY_SOURCE_CHARS)}" for a in arts))
 
     singles = [(f"H{i}", h.text, h.url) for i, h in enumerate(issue.quick_hits)]
@@ -77,37 +78,23 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
         if art is None:
             continue
         texts[key], sources[key] = text, _source_text(art, 20000)
-        blocks.append(f"{key}: {text}\nSOURCE: {art.source}: {_source_text(art, ITEM_SOURCE_CHARS)}")
+        item_blocks.append(f"{key}: {text}\nSOURCE: {art.source}: {_source_text(art, ITEM_SOURCE_CHARS)}")
     summary = {"checked": len(texts), "fixed": 0, "dropped": 0, "unresolved": []}
-    if not blocks:
-        return summary
-
-    prompt = (
-        f"You are the fact checker of a daily world-news brief. Today is {today}. Compare each text "
-        "below with its own source articles and report ONLY errors:\n"
-        "1. \"contradiction\": the sources say something different (who did it, what, where, when, how "
-        "many, what is confirmed and what is only claimed).\n"
-        "2. \"unsupported\": a specific figure, date, name, title or quotation that is nowhere in the "
-        "sources. Excerpts are incomplete, so general background you know to be true is NOT an error.\n"
-        "3. \"vague\": only for .watch texts — the text names no concrete upcoming event, or uses a time "
-        "window (\"in the next 72 hours\") or silence as the outcome. Replace it with the next scheduled "
-        "or expected event in the sources (a vote, meeting, deadline, ruling, report), with its date if "
-        "a source gives one, and what its outcome would show. Never invent a date. Max 25 words.\n"
-        "For every error write \"fix\": the COMPLETE corrected text, changed as little as possible, in "
-        "plain English, no longer than the original; for B give only the corrected sentence after the "
-        "dash. Use \"fix\": \"drop\" only when an H, D or B text is wrong at its core.\n\n"
-        + "\n\n".join(blocks) +
-        '\n\nReturn ONLY a JSON array, [] if everything is right: [{"id": "S0.why", "error": '
-        '"contradiction", "detail": "max 15 words", "fix": "..."}]. No commentary.')
-    cleaned = re.sub(r"```(?:json)?\s*", "", call(prompt) or "").strip("`").strip()
-    match = re.search(r"\[.*\]", cleaned, re.DOTALL)
-    if not match:
-        note("Fact check: no JSON in the reply")
-        summary["unresolved"].append("no reply")
-        return summary
+    # Two shorter questions instead of one of ~8k tokens: less to reason over,
+    # and one unusable reply does not lose the other half
+    answers = []
+    for blocks in (story_blocks, item_blocks):
+        if not blocks:
+            continue
+        found = _ask(blocks, call, today)
+        if found is None:
+            note("Fact check: no JSON in a reply")
+            summary["unresolved"].append("no reply")
+        else:
+            answers.extend(found)
 
     drops = []
-    for raw in json.loads(match.group()):
+    for raw in answers:
         if not isinstance(raw, dict) or raw.get("id") not in texts:
             continue
         key, old = raw["id"], texts[raw["id"]]
@@ -146,6 +133,35 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
         summary["dropped"] += 1
         note(f"Fact check dropped {key} — {why}: {text[:60]}")
     return summary
+
+
+def _ask(blocks: List[str], call: Callable[[str], str], today: str):
+    """The errors the model reports for these blocks, None without JSON."""
+    prompt = (
+        f"You are the fact checker of a daily world-news brief. Today is {today}. Compare each text "
+        "below with its own source articles and report ONLY errors:\n"
+        "1. \"contradiction\": the sources say something different (who did it, what, where, when, how "
+        "many, what is confirmed and what is only claimed).\n"
+        "2. \"unsupported\": a specific figure, date, name, title or quotation that is nowhere in the "
+        "sources. Excerpts are incomplete, so general background you know to be true is NOT an error.\n"
+        "3. \"vague\": only for .watch texts — the text names no concrete upcoming event, or uses a time "
+        "window (\"in the next 72 hours\") or silence as the outcome. Replace it with the next scheduled "
+        "or expected event in the sources (a vote, meeting, deadline, ruling, report), with its date if "
+        "a source gives one, and what its outcome would show. Never invent a date. Max 25 words.\n"
+        "For every error write \"fix\": the COMPLETE corrected text, changed as little as possible, in "
+        "plain English, no longer than the original; for B give only the corrected sentence after the "
+        "dash. The texts of one story (S0.headline, S0.why, ...) must agree with each other: when a "
+        "correction makes another of them wrong, correct that one too. Use \"fix\": \"drop\" only when "
+        "an H, D or B text is wrong at its core.\n\n"
+        + "\n\n".join(blocks) +
+        '\n\nReturn ONLY a JSON array, [] if everything is right: [{"id": "S0.why", "error": '
+        '"contradiction", "detail": "max 15 words", "fix": "..."}]. No commentary.')
+    cleaned = re.sub(r"```(?:json)?\s*", "", call(prompt) or "").strip("`").strip()
+    match = re.search(r"\[.*\]", cleaned, re.DOTALL)
+    try:
+        return json.loads(match.group()) if match else None
+    except json.JSONDecodeError:
+        return None
 
 
 def _fix_problem(key: str, old: str, fix: str, source: str) -> str:

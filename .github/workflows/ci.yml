@@ -110,6 +110,14 @@ jobs:
           keep = ('date', 'email_subject', 'preheader', 'stories', 'developing', 'quick_hits', 'big_number', 'perspective_grid', 'signals', 'meta')
           print("SHADOW_ISSUE_JSON " + json.dumps({k: d[k] for k in keep if k in d}, ensure_ascii=False))
           PY
+          # What the model could choose from: the selected headlines by event
+          python - <<'PY' || true
+          import glob, json, re
+          for path in sorted(glob.glob('ai_archive/**/request_000.json', recursive=True))[-1:]:
+              prompt = json.load(open(path, encoding='utf-8'))['full_prompt']
+              for m in re.finditer(r'^\[(\d+)\] (.+)\nSource: (.+?) \(perspective: ([^,]+).*\n(?:Event: (.*))?', prompt, re.M):
+                  print('PROMPT', m.group(1), '|', m.group(5) or '-', '|', m.group(3), '|', m.group(2)[:110])
+          PY
           grep -h -o '"message": "[^"]*Cost[^"]*"' logs/*.log 2>/dev/null | tail -3 || true
           grep -h -o '"message": "Quote failed[^"]*"' logs/*.log 2>/dev/null | wc -l || true
           python scripts/issue_quality_report.py "$f" || true
