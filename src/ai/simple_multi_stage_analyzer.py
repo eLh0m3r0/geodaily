@@ -100,7 +100,7 @@ class SimplifiedMultiStageAnalyzer:
             return issue
 
         self._extra = [0, 0, 0.0]
-        # What is world news, what is one event, what matters most
+        # What can never run, and which clusters are one event
         self._triage = self._triage_events(articles)
         # Event-aware pre-filter: keep corroborated, perspective-diverse events
         sorted_articles = self._prefilter_articles(articles, cap=60)
@@ -261,99 +261,104 @@ class SimplifiedMultiStageAnalyzer:
         perspectives = {getattr(m, 'source_perspective', '') for m in members}
         return sum(m.source_weight or 1.0 for m in members) * (1 + 0.5 * (len(perspectives) - 1))
 
-    TRIAGE_EVENTS = 100
-    TRIAGE_TOP = 12
-    # Two clusters the model calls one event must also be close in meaning
-    MERGE_COSINE = 0.55
+    TRIAGE_EVENTS = 70
+    # Pairs of clusters this close may be one event (from 0.85 up the
+    # clusterer has already merged them); the model decides each pair
+    SAME_EVENT_COSINE = 0.65
+    MAX_PAIRS = 14
 
     def _triage_events(self, articles: List[Article]) -> dict:
-        """One short call over the day's event headlines, before anything is
-        cut: {"drop": event ids that can never run, "top": the most
-        consequential ones}. Clusters that report one event are merged in the
-        articles themselves, so coverage counts and the grid see one event.
+        """One short call over the day's biggest events, before anything is
+        cut: which can never run ({"drop": event ids}), and which pairs of
+        clusters are one event. Those are merged in the articles themselves,
+        so coverage counts and the grid see one event.
 
-        Report counts alone chose the prompt until the 12-23 shadow run: a
+        Report counts alone chose the prompt until the 12-23 shadow runs: a
         film star's death, a football verdict and a rocket landing held 10 of
         60 places while the day's deadly strikes on Ukraine, split into small
-        clusters, never reached the model. {} when the call fails."""
+        clusters, never reached the model. The question stays small on
+        purpose: asked to rank and group 100 events at once, DeepSeek
+        reasoned through 32,000 tokens without answering. {} on failure."""
         from collections import defaultdict
         events = defaultdict(list)
         for a in articles:
             if getattr(a, 'cluster_id', None):
                 events[a.cluster_id].append(a)
-        ranked = sorted(events, key=lambda c: -self._event_score(events[c]))[:self.TRIAGE_EVENTS]
+        ranked = sorted(events, key=lambda c: -self._event_score(events[c]))
         if len(ranked) < 10:
             return {}
 
-        def headline(ms):
-            return min(ms, key=lambda m: (bool(getattr(m, 'state_affiliated', False)), -(m.source_weight or 1.0))).title
+        def headline(cid):
+            return min(events[cid], key=lambda m: (bool(getattr(m, 'state_affiliated', False)),
+                                                   -(m.source_weight or 1.0))).title[:130]
 
-        listing = "\n".join(f"{i} ({len({m.source for m in events[c]})} outlets): {headline(events[c])[:140]}"
-                            for i, c in enumerate(ranked))
-        prompt = (
-            "You are the news editor of a daily world-affairs brief. Below are the day's events, each with "
-            "one headline. Sort them, quickly and without explaining:\n"
-            "- drop: numbers that can never run: sports, entertainment, celebrity news and obituaries, "
-            "lifestyle, space launches, domestic crime, accidents and local politics with no weight outside "
-            "the country, and entries that are not one news event (yearbooks, photo series, opinion).\n"
-            "- same: groups of numbers that report one and the same event of the last day (for example "
-            "several headlines about one night of strikes, or about one meeting). Not merely the same topic.\n"
-            f"- top: the {self.TRIAGE_TOP} most consequential events, most consequential first: deadly attacks in "
-            "wars, decisions between governments, elections and changes of power, sanctions, disasters with "
-            "many dead. How many outlets report an event matters less than its consequence.\n\n"
-            + listing + '\n\nReturn ONLY {"drop": [3, 9], "same": [[1, 4], [7, 12, 30]], "top": [1, 7]}.')
+        shown = ranked[:self.TRIAGE_EVENTS]
         try:
-            match = re.search(r"\{.*\}", self._tracked_call(prompt) or "", re.DOTALL)
-            data = json.loads(match.group()) if match else {}
-
-            def ids(values):
-                return [ranked[v] for v in values or [] if isinstance(v, int) and 0 <= v < len(ranked)]
-            drop, top = set(ids(data.get("drop"))), ids(data.get("top"))
-            merged = self._merge_events([ids(g) for g in data.get("same") or [] if isinstance(g, list)], events)
-            top = list(dict.fromkeys(merged.get(c, c) for c in top))[:self.TRIAGE_TOP]
-            drop = {merged.get(c, c) for c in drop} - set(top)
-            self.meta["triage"] = {"events": len(ranked), "dropped": len(drop), "merged": len(merged), "top": len(top)}
-            return {"drop": drop, "top": top}
+            pairs = self._close_pairs(ranked, events)
+            prompt = (
+                "Two quick yes/no checks for a daily world-affairs brief. Decide at first sight, do not "
+                "deliberate.\n\n1. EVENTS. List the numbers that can never run: sports, entertainment, "
+                "celebrities and their deaths, lifestyle, space launches, yearbooks and photo series.\n"
+                + "\n".join(f"{i}: {headline(c)}" for i, c in enumerate(shown))
+                + ("\n\n2. PAIRS. List the pairs whose two headlines report the same news event of the last "
+                   "day (one meeting, one night of strikes, one disaster), not merely the same topic.\n"
+                   + "\n".join(f"P{i}: {headline(a)} || {headline(b)}" for i, (_, a, b) in enumerate(pairs))
+                   if pairs else "")
+                + '\n\nReturn ONLY {"drop": [3, 9], "same": ["P0", "P4"]}.')
+            match = re.search(r"\{.*\}", self._tracked_call(prompt, max_tokens=8000) or "", re.DOTALL)
+            if not match:
+                raise ValueError("no JSON in the triage reply")
+            data = json.loads(match.group())
+            merged: Dict[str, str] = {}
+            notes = []
+            for ref in data.get("same") or []:
+                m = re.fullmatch(r"P?(\d+)", str(ref))
+                if not m or int(m.group(1)) >= len(pairs):
+                    continue
+                cosine, a, b = pairs[int(m.group(1))]
+                note = f"{cosine:.2f} {headline(a)[:60]} + {headline(b)[:60]}"
+                into, gone = merged.get(a, a), merged.get(b, b)
+                if into == gone:
+                    continue
+                for article in events[gone]:
+                    article.cluster_id = into
+                events[into] = events[into] + events.pop(gone)
+                merged = {k: (into if v == gone else v) for k, v in merged.items()}
+                merged[gone] = into
+                notes.append(note)
+            drop = {merged.get(shown[v], shown[v]) for v in data.get("drop") or []
+                    if isinstance(v, int) and 0 <= v < len(shown)}
+            self.meta["triage"] = {"events": len(shown), "pairs": len(pairs), "merged": notes,
+                                   "dropped": [headline(c)[:60] for c in drop]}
+            return {"drop": drop}
         except Exception as e:
             logger.warning(f"Event triage failed, report counts decide: {e}")
             self.meta["triage"] = {"error": str(e)[:120]}
             return {}
 
-    def _merge_events(self, groups: List[List[str]], events: Dict[str, List[Article]]) -> Dict[str, str]:
-        """Give the clusters of each group one cluster_id. Returns the
-        mapping old -> new for the clusters that moved."""
+    def _close_pairs(self, ranked: List[str], events: Dict[str, List[Article]]) -> List[Tuple[float, str, str]]:
+        """(cosine, bigger event, smaller event) of clusters whose centres
+        are close enough to be one event, closest first."""
         from . import semantic
-        moved: Dict[str, str] = {}
-
-        def centre(members):
-            vectors = semantic.article_vectors(members)
-            if vectors is None:
-                return None
-            mean = vectors.mean(axis=0)
-            return mean / ((mean ** 2).sum() ** 0.5 or 1.0)
-
-        for group in groups:
-            group = [c for c in dict.fromkeys(group) if c not in moved]
-            if len(group) < 2:
-                continue
-            into = max(group, key=lambda c: self._event_score(events[c]))
-            target = centre(events[into])
-            for c in group:
-                own = centre(events[c]) if c != into and target is not None else None
-                if own is None or float(own @ target) < self.MERGE_COSINE:
-                    continue
-                for a in events[c]:
-                    a.cluster_id = into
-                moved[c] = into
-        return moved
+        ranked = ranked[:150]
+        if semantic.article_vectors([a for c in ranked for a in events[c]]) is None:
+            return []
+        import numpy as np
+        centres = np.vstack([semantic.article_vectors(events[c]).mean(axis=0) for c in ranked])
+        norms = np.linalg.norm(centres, axis=1, keepdims=True)
+        norms[norms == 0] = 1.0
+        centres = centres / norms
+        scores = centres @ centres.T
+        pairs = [(float(scores[i, j]), ranked[i], ranked[j]) for i in range(len(ranked))
+                 for j in range(i + 1, len(ranked)) if scores[i, j] >= self.SAME_EVENT_COSINE]
+        return sorted(pairs, key=lambda p: -p[0])[:self.MAX_PAIRS]
 
     def _prefilter_articles(self, articles: List[Article], cap: int = 60) -> List[Article]:
         """Event-aware pre-filter to keep the prompt affordable and broad.
 
-        Events rank by the triage's list of consequential events, then by
-        corroboration x perspective diversity x source weight. The first
-        MAIN_EVENTS bring up to 4 articles from distinct perspectives, the
-        triage's other picks 2; then Africa, Latin America and Asia are filled up to
+        Events rank by corroboration x perspective diversity x source weight.
+        The top MAIN_EVENTS bring up to 4 articles from distinct
+        perspectives; then Africa, Latin America and Asia are filled up to
         RESERVED_EVENTS each; the remaining events follow with up to 2
         articles, and a few high-relevance single reports close the list."""
         from collections import defaultdict
@@ -363,7 +368,6 @@ class SimplifiedMultiStageAnalyzer:
         # reported everywhere and took main-event slots (12-23 shadow run)
         from .perspective_analyzer import PerspectiveAnalyzer
         triage = getattr(self, "_triage", None) or {}
-        top = {cid: i for i, cid in enumerate(triage.get("top") or [])}
         titles = defaultdict(list)
         for a in articles:
             titles[getattr(a, 'cluster_id', None) or a.url].append(
@@ -407,7 +411,7 @@ class SimplifiedMultiStageAnalyzer:
                     break
             return chosen
 
-        ranked = sorted(events.items(), key=lambda kv: (top.get(kv[0], len(top)), -self._event_score(kv[1])))
+        ranked = sorted(events.items(), key=lambda kv: -self._event_score(kv[1]))
         regions = {cid: event_region(ms) for cid, ms in ranked}
         by_relevance = sorted(singles, key=lambda a: -(getattr(a, 'relevance_score', 0) or 0))
         selected: List[Article] = []
@@ -421,8 +425,6 @@ class SimplifiedMultiStageAnalyzer:
 
         for cid, members in ranked[:self.MAIN_EVENTS]:
             add(cid, members, self.MAIN_EVENT_ARTICLES)
-        for cid, members in ranked[:len(top)]:
-            add(cid, members, self.EVENT_ARTICLES)
         used_singles = []
         for region in self.RESERVED_REGIONS:
             have = sum(1 for cid in taken if regions[cid] == region)
@@ -909,12 +911,12 @@ FIELD DEFINITIONS:
 
     STALE_RERUN_OVERLAP = 0.4
 
-    def _small_call(self, prompt: str):
+    def _small_call(self, prompt: str, max_tokens: Optional[int] = None):
         """One short model call: (text, in_tok, out_tok, cost)."""
         start = time.time()
         response = self.client.messages.create(
             model=Config.AI_MODEL,
-            max_tokens=Config.AI_MAX_TOKENS or 16000,
+            max_tokens=max_tokens or Config.AI_MAX_TOKENS or 16000,
             messages=[{"role": "user", "content": prompt}],
         )
         text = extract_response_text(response)
@@ -1281,9 +1283,9 @@ FIELD DEFINITIONS:
         m = (getattr(self, "storylines", None) or StorylineIndex([])).match(text, terms, days=days, kinds=kinds)
         return Link(m[0], label_for(m[1]), how="name") if m else None
 
-    def _tracked_call(self, prompt: str) -> str:
+    def _tracked_call(self, prompt: str, max_tokens: Optional[int] = None) -> str:
         """A small model call whose usage lands in the issue's totals."""
-        text, in_tok, out_tok, cost = self._small_call(prompt)
+        text, in_tok, out_tok, cost = self._small_call(prompt, **({'max_tokens': max_tokens} if max_tokens else {}))
         extra = getattr(self, "_extra", None) or [0, 0, 0.0]
         self._extra = [extra[0] + in_tok, extra[1] + out_tok, extra[2] + cost]
         return text

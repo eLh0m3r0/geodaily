@@ -182,28 +182,26 @@ def test_entertainment_never_takes_a_main_slot_1223(analyzer):
     assert not any(a.cluster_id == "star" for a in chosen)
 
 
-def test_triage_drops_merges_and_ranks_1223(analyzer, embeddings):
-    """The strikes on Ukraine, split into two small clusters, reach the main
-    slots as one event; the obituary leaves the pool."""
-    small = _event("z1", "Russian missile strikes kill six in Zaporizhzhia", 2, ["ukrainian", "east_asia"]) + \
-        _event("z2", "Russian missile strikes on Zaporizhzhia kill at least six", 2, ["western_mainstream", "south_asia"])
+def test_triage_drops_and_merges_1223(analyzer, embeddings):
+    """The strikes on Ukraine, split into two small clusters, become one
+    event with a main slot; the obituary leaves the prompt."""
+    a = "Russian missile strikes kill six in Zaporizhzhia overnight"
+    b = "Russian missile strikes on Zaporizhzhia kill six"
+    small = _event("z1", a, 4, WIDE) + _event("z2", b, 3, ["ukrainian", "east_asia", "latam"])
     pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + _day() + small
-    pool += _event("odd", "Volcano erupts in Iceland", 2, WIDE)
-    listing = {}
 
-    def small_call(prompt):
-        for m in re.finditer(r"^(\d+) \(\d+ outlets\): (.+)$", prompt, re.M):
-            listing[m.group(2)] = int(m.group(1))
-        n = lambda word: next(i for t, i in listing.items() if word in t)
-        return json.dumps({"drop": [n("Hollywood")], "top": [n("kill six"), n("Iran event 3 ")],
-                           "same": [[n("kill six"), n("on Zaporizhzhia")], [n("kill six"), n("Volcano")]]}), 10, 5, 0.001
+    def small_call(prompt, max_tokens=None):
+        drop = int(re.search(r"^(\d+): Hollywood", prompt, re.M).group(1))
+        same = re.search(r"^(P\d+): .*Zaporizhzhia.* \|\| .*Zaporizhzhia", prompt, re.M).group(1)
+        return json.dumps({"drop": [drop], "same": [same]}), 10, 5, 0.001
+    analyzer.MAX_PAIRS = 10_000      # the made-up day's titles are all alike
     analyzer._small_call = small_call
     analyzer._triage = analyzer._triage_events(pool)
-    assert {a.cluster_id for a in small} == {"z1"}
-    assert {a.cluster_id for a in pool if "Volcano" in a.title} == {"odd"}     # not close: not merged
+    assert len({x.cluster_id for x in small}) == 1
+    assert analyzer.meta["triage"]["merged"] and analyzer.meta["triage"]["dropped"]
     chosen = analyzer._prefilter_articles(pool, cap=60)
-    assert [a.cluster_id for a in chosen[:4]] == ["z1"] * 4
-    assert "star" not in {a.cluster_id for a in chosen}
+    assert sum(1 for x in chosen if "Zaporizhzhia" in x.title) == 4
+    assert "star" not in {x.cluster_id for x in chosen}
 
 
 def test_failed_triage_leaves_report_counts_in_charge(analyzer):
@@ -398,8 +396,9 @@ def test_labels():
 def _checked(analyzer, issue, arts, reply):
     analyzer._bn_soft_dropped = []
     stories = [r for r in reply if r["id"].startswith("S")]
+    # one call per story, then the short items in groups of five
     calls = replies(analyzer, *([json.dumps(stories)] * len(issue.stories)),
-                    json.dumps([r for r in reply if r not in stories]))
+                    json.dumps([r for r in reply if r not in stories]), "[]", "[]")
     analyzer._final_fact_check(issue, arts)
     return calls
 

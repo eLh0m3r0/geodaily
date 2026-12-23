@@ -26,6 +26,7 @@ STORY_SOURCES = 5
 STORY_SOURCE_CHARS = 1600
 ITEM_SOURCE_CHARS = 900
 MIN_QUICK_HITS = 4
+ITEMS_PER_CALL = 5
 STORY_FIELDS = {"headline": "story_title", "why": "why_important",
                 "overlooked": "what_overlooked", "watch": "prediction"}
 
@@ -90,11 +91,12 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
         item_blocks.append(f"{key}: {text}\nSOURCE: {_label(art)}: {_source_text(art, ITEM_SOURCE_CHARS)}"
                            + "".join(f"\nALSO: {_label(a)}: {a.title}" for a in others))
     summary = {"checked": len(texts), "fixed": 0, "dropped": 0, "unresolved": []}
-    # One question per story and one for the short items: three stories in one
-    # call took 29,600 output tokens (12-23 shadow run), and one unusable
-    # reply does not lose the rest
+    # Small questions: three stories in one call took 29,600 output tokens and
+    # ten short items 27,200 (12-23 shadow runs), beyond the 16k budget, and
+    # one unusable reply does not lose the rest
+    chunks = [item_blocks[i:i + ITEMS_PER_CALL] for i in range(0, len(item_blocks), ITEMS_PER_CALL)]
     answers = []
-    for blocks in [[b] for b in story_blocks] + ([item_blocks] if item_blocks else []):
+    for blocks in [[b] for b in story_blocks] + chunks:
         found = _ask(blocks, call, today)
         if found is None:
             note("Fact check: no JSON in a reply")
@@ -150,7 +152,8 @@ def _ask(blocks: List[str], call: Callable[[str], str], today: str):
     """The errors the model reports for these blocks, None without JSON."""
     prompt = (
         f"You are the fact checker of a daily world-news brief. Today is {today}. Compare each text "
-        "below with its own source articles and report ONLY errors:\n"
+        "below ONCE with its own source articles and report ONLY clear errors; a detail that is merely "
+        "left out, rounded or worded differently is not an error:\n"
         "1. \"contradiction\": the sources say something different (who did it, what, where, when, how "
         "many, what is confirmed and what is only claimed). When sources differ, trust the later report: "
         "'did not comment' is outdated once another source quotes a comment, and a higher toll replaces "
