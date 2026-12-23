@@ -206,6 +206,13 @@ def test_triage_drops_and_merges_1223(analyzer, embeddings):
     assert "star" not in {x.cluster_id for x in chosen}
 
 
+def test_deadly_news_is_never_dropped_as_off_topic_1223(analyzer):
+    pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + \
+        _event("z", "Mother and two daughters killed in Russian attack on Zaporizhzhia", 11, WIDE) + _day()
+    replies(analyzer, "[0, 1]", "[0, 1]")
+    assert analyzer._triage_events(pool)["drop"] == {"star"}
+
+
 def test_drop_answer_survives_a_failed_merge_answer_1223(analyzer, embeddings):
     pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + _day()
     replies(analyzer, "no idea", "[0]")
@@ -222,8 +229,10 @@ def test_failed_triage_leaves_report_counts_in_charge(analyzer):
 def test_missing_comma_between_lines_does_not_cost_a_second_call_1223(analyzer):
     broken = '{"big_stories": [\n  {"a": "x"}\n  {"a": "y"\n   "b": 2}\n]}'
     assert analyzer._loads_issue(broken) == {"big_stories": [{"a": "x"}, {"a": "y", "b": 2}]}
+    quoted = '{"big_stories": [\n  {\n    "a": "Trump says "no plan" on Iran, "for now"",\n    "b": 2}]}'
+    assert analyzer._loads_issue(quoted) == {"big_stories": [{"a": 'Trump says "no plan" on Iran, "for now"', "b": 2}]}
     with pytest.raises(json.JSONDecodeError):
-        analyzer._loads_issue('{"a": "he said "no" today"}')
+        analyzer._loads_issue('{"a": 1, "b": }')
 
 
 def test_event_line_tells_how_widely_an_event_is_reported(analyzer, monkeypatch):

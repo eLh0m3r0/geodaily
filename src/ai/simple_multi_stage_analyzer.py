@@ -266,6 +266,9 @@ class SimplifiedMultiStageAnalyzer:
     # clusterer has already merged them); the model decides each pair
     SAME_EVENT_COSINE = 0.65
     MAX_PAIRS = 10
+    _DEADLY_NEWS = re.compile(
+        r"\b(?:(?:kill|wound|injur)(?:s|ed|ing)|(?:air ?|drone |missile )strikes?|missiles?|shelling|bomb(?:s|ed|ing)?|"
+        r"war|troops|earthquake|floods?|landslide|mudslide)\b", re.I)
 
     def _triage_events(self, articles: List[Article]) -> dict:
         """Two short calls over the day's biggest events, before anything is
@@ -326,8 +329,11 @@ class SimplifiedMultiStageAnalyzer:
         try:
             out = ask("Which of these headlines can never run in a daily world-affairs brief: sports, "
                       "entertainment, celebrities and their deaths, lifestyle, space launches, yearbooks, "
-                      "photo series?", [f"{i}: {titles[c]}" for i, c in enumerate(shown)], "[3, 9]")
-            dropped = [shown[i] for i in sorted(out) if i < len(shown)]
+                      "photo series? People killed by an attack, a war or a disaster are always world news.",
+                      [f"{i}: {titles[c]}" for i, c in enumerate(shown)], "[3, 9]")
+            # "Mother and two daughters killed in Russian attack" was named too
+            dropped = [shown[i] for i in sorted(out)
+                       if i < len(shown) and not self._DEADLY_NEWS.search(titles[shown[i]])]
             report["dropped"] = [titles[c][:60] for c in dropped]
             return {"drop": {merged.get(c, c) for c in dropped}}
         except Exception as e:
@@ -1564,19 +1570,26 @@ FIELD DEFINITIONS:
 
     @staticmethod
     def _loads_issue(text: str) -> dict:
-        """json.loads that restores commas missing at a line end ("...}\\n  {"):
-        one of them cost a second full analysis call (12-23 shadow run). Any
-        other defect still raises, and the corrective retry takes over."""
-        for _ in range(6):
+        """json.loads that repairs the two defects seen in real replies: a
+        comma missing at a line end ("...}\\n  {") and an unescaped quote inside
+        a text ("Trump says "no plan" on Iran"). Each cost a second full
+        analysis call (12-23 shadow runs). Any other defect still raises, and
+        the corrective retry takes over."""
+        for _ in range(40):
             try:
                 return json.loads(text)
             except json.JSONDecodeError as e:
                 before = text[:e.pos].rstrip()
                 gap = text[len(before):e.pos]
-                if not (e.msg.startswith("Expecting ',' delimiter") and "\n" in gap
-                        and before[-1:] in '"}]0123456789' and text[e.pos:e.pos + 1] in '"{'):
+                if not e.msg.startswith("Expecting ',' delimiter"):
                     raise
-                text = before + "," + text[len(before):]
+                if "\n" in gap and before[-1:] in '"}]0123456789' and text[e.pos:e.pos + 1] in '"{':
+                    text = before + "," + text[len(before):]
+                elif "\n" not in gap and before[-1:] == '"':
+                    # the text went on after this quote, so it did not end there
+                    text = before[:-1] + '\\"' + text[len(before):]
+                else:
+                    raise
         return json.loads(text)
 
     def _parse_issue_response(self, response_text: str, articles: List[Article]) -> IssueContent:
@@ -1599,7 +1612,7 @@ FIELD DEFINITIONS:
             try:
                 data = self._loads_issue(obj_match.group())
             except json.JSONDecodeError as je:
-                logger.error(f"JSON decode error: {je}")
+                logger.error(f"JSON decode error: {je} near {je.doc[max(0, je.pos - 60):je.pos + 40]!r}")
                 return IssueContent()
 
             stories = [self._story_from_data(s, articles)
