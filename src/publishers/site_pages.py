@@ -317,7 +317,7 @@ def build_pipeline_page(output_dir: Path, *, repo_url: str = "",
                 {_edge(e_cluster)}
                 <li class="flow-node">
                     <h3>Pre-select what the model reads</h3>
-                    <p>A short AI call removes sport and entertainment and joins clusters that report one
+                    <p>Two short AI calls remove sport and entertainment and join clusters that report one
                     event. Events are then ranked by how many outlets and how many different perspectives
                     cover them. The biggest events keep up to four articles from different perspectives, all others
                     two, and places are reserved for Africa, Latin America and Asia. The full text of the

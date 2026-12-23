@@ -261,14 +261,14 @@ class SimplifiedMultiStageAnalyzer:
         perspectives = {getattr(m, 'source_perspective', '') for m in members}
         return sum(m.source_weight or 1.0 for m in members) * (1 + 0.5 * (len(perspectives) - 1))
 
-    TRIAGE_EVENTS = 70
+    TRIAGE_EVENTS = 40
     # Pairs of clusters this close may be one event (from 0.85 up the
     # clusterer has already merged them); the model decides each pair
     SAME_EVENT_COSINE = 0.65
-    MAX_PAIRS = 14
+    MAX_PAIRS = 10
 
     def _triage_events(self, articles: List[Article]) -> dict:
-        """One short call over the day's biggest events, before anything is
+        """Two short calls over the day's biggest events, before anything is
         cut: which can never run ({"drop": event ids}), and which pairs of
         clusters are one event. Those are merged in the articles themselves,
         so coverage counts and the grid see one event.
@@ -276,9 +276,10 @@ class SimplifiedMultiStageAnalyzer:
         Report counts alone chose the prompt until the 12-23 shadow runs: a
         film star's death, a football verdict and a rocket landing held 10 of
         60 places while the day's deadly strikes on Ukraine, split into small
-        clusters, never reached the model. The question stays small on
-        purpose: asked to rank and group 100 events at once, DeepSeek
-        reasoned through 32,000 tokens without answering. {} on failure."""
+        clusters, never reached the model. The questions stay small on
+        purpose: ranking and grouping 100 events at once used up 32,000
+        tokens without an answer, 70 events and 14 pairs in one call 23,000.
+        Each half fails on its own; without it report counts decide."""
         from collections import defaultdict
         events = defaultdict(list)
         for a in articles:
@@ -287,53 +288,51 @@ class SimplifiedMultiStageAnalyzer:
         ranked = sorted(events, key=lambda c: -self._event_score(events[c]))
         if len(ranked) < 10:
             return {}
-
-        def headline(cid):
-            return min(events[cid], key=lambda m: (bool(getattr(m, 'state_affiliated', False)),
-                                                   -(m.source_weight or 1.0))).title[:130]
-
+        titles = {c: min(ms, key=lambda m: (bool(getattr(m, 'state_affiliated', False)),
+                                            -(m.source_weight or 1.0))).title[:130]
+                  for c, ms in events.items()}
         shown = ranked[:self.TRIAGE_EVENTS]
+        report = self.meta["triage"] = {"events": len(shown), "pairs": 0, "merged": [], "dropped": []}
+
+        def ask(question, lines, example):
+            reply = self._tracked_call(f"{question} Decide at first sight, do not deliberate.\n\n"
+                                       + "\n".join(lines) + f"\n\nReturn ONLY a JSON list of ids, e.g. {example}, or [].")
+            match = re.search(r"\[[^\[\]]*\]", reply or "")
+            if not match:
+                raise ValueError("no list in the reply")
+            return {int(n) for n in re.findall(r"\d+", match.group())}
+
+        merged: Dict[str, str] = {}
         try:
             pairs = self._close_pairs(ranked, events)
-            prompt = (
-                "Two quick yes/no checks for a daily world-affairs brief. Decide at first sight, do not "
-                "deliberate.\n\n1. EVENTS. List the numbers that can never run: sports, entertainment, "
-                "celebrities and their deaths, lifestyle, space launches, yearbooks and photo series.\n"
-                + "\n".join(f"{i}: {headline(c)}" for i, c in enumerate(shown))
-                + ("\n\n2. PAIRS. List the pairs whose two headlines report the same news event of the last "
-                   "day (one meeting, one night of strikes, one disaster), not merely the same topic.\n"
-                   + "\n".join(f"P{i}: {headline(a)} || {headline(b)}" for i, (_, a, b) in enumerate(pairs))
-                   if pairs else "")
-                + '\n\nReturn ONLY {"drop": [3, 9], "same": ["P0", "P4"]}.')
-            match = re.search(r"\{.*\}", self._tracked_call(prompt, max_tokens=8000) or "", re.DOTALL)
-            if not match:
-                raise ValueError("no JSON in the triage reply")
-            data = json.loads(match.group())
-            merged: Dict[str, str] = {}
-            notes = []
-            for ref in data.get("same") or []:
-                m = re.fullmatch(r"P?(\d+)", str(ref))
-                if not m or int(m.group(1)) >= len(pairs):
-                    continue
-                cosine, a, b = pairs[int(m.group(1))]
-                note = f"{cosine:.2f} {headline(a)[:60]} + {headline(b)[:60]}"
+            report["pairs"] = len(pairs)
+            same = ask("Which of these pairs of headlines report the same news event of the last day (one "
+                       "meeting, one night of strikes, one disaster), not merely the same topic?",
+                       [f"P{i}: {titles[a]} || {titles[b]}" for i, (_, a, b) in enumerate(pairs)],
+                       '["P0", "P4"]') if pairs else set()
+            for i, (cosine, a, b) in enumerate(pairs):
                 into, gone = merged.get(a, a), merged.get(b, b)
-                if into == gone:
+                if i not in same or into == gone:
                     continue
                 for article in events[gone]:
                     article.cluster_id = into
                 events[into] = events[into] + events.pop(gone)
                 merged = {k: (into if v == gone else v) for k, v in merged.items()}
                 merged[gone] = into
-                notes.append(note)
-            drop = {merged.get(shown[v], shown[v]) for v in data.get("drop") or []
-                    if isinstance(v, int) and 0 <= v < len(shown)}
-            self.meta["triage"] = {"events": len(shown), "pairs": len(pairs), "merged": notes,
-                                   "dropped": [headline(c)[:60] for c in drop]}
-            return {"drop": drop}
+                report["merged"].append(f"{cosine:.2f} {titles[a][:60]} + {titles[b][:60]}")
+        except Exception as e:
+            logger.warning(f"Merging split events failed: {e}")
+            report["merge_error"] = str(e)[:120]
+        try:
+            out = ask("Which of these headlines can never run in a daily world-affairs brief: sports, "
+                      "entertainment, celebrities and their deaths, lifestyle, space launches, yearbooks, "
+                      "photo series?", [f"{i}: {titles[c]}" for i, c in enumerate(shown)], "[3, 9]")
+            dropped = [shown[i] for i in sorted(out) if i < len(shown)]
+            report["dropped"] = [titles[c][:60] for c in dropped]
+            return {"drop": {merged.get(c, c) for c in dropped}}
         except Exception as e:
             logger.warning(f"Event triage failed, report counts decide: {e}")
-            self.meta["triage"] = {"error": str(e)[:120]}
+            report["error"] = str(e)[:120]
             return {}
 
     def _close_pairs(self, ranked: List[str], events: Dict[str, List[Article]]) -> List[Tuple[float, str, str]]:
@@ -911,12 +910,12 @@ FIELD DEFINITIONS:
 
     STALE_RERUN_OVERLAP = 0.4
 
-    def _small_call(self, prompt: str, max_tokens: Optional[int] = None):
+    def _small_call(self, prompt: str):
         """One short model call: (text, in_tok, out_tok, cost)."""
         start = time.time()
         response = self.client.messages.create(
             model=Config.AI_MODEL,
-            max_tokens=max_tokens or Config.AI_MAX_TOKENS or 16000,
+            max_tokens=Config.AI_MAX_TOKENS or 16000,
             messages=[{"role": "user", "content": prompt}],
         )
         text = extract_response_text(response)
@@ -1283,9 +1282,9 @@ FIELD DEFINITIONS:
         m = (getattr(self, "storylines", None) or StorylineIndex([])).match(text, terms, days=days, kinds=kinds)
         return Link(m[0], label_for(m[1]), how="name") if m else None
 
-    def _tracked_call(self, prompt: str, max_tokens: Optional[int] = None) -> str:
+    def _tracked_call(self, prompt: str) -> str:
         """A small model call whose usage lands in the issue's totals."""
-        text, in_tok, out_tok, cost = self._small_call(prompt, **({'max_tokens': max_tokens} if max_tokens else {}))
+        text, in_tok, out_tok, cost = self._small_call(prompt)
         extra = getattr(self, "_extra", None) or [0, 0, 0.0]
         self._extra = [extra[0] + in_tok, extra[1] + out_tok, extra[2] + cost]
         return text

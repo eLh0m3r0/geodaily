@@ -190,10 +190,12 @@ def test_triage_drops_and_merges_1223(analyzer, embeddings):
     small = _event("z1", a, 4, WIDE) + _event("z2", b, 3, ["ukrainian", "east_asia", "latam"])
     pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + _day() + small
 
-    def small_call(prompt, max_tokens=None):
-        drop = int(re.search(r"^(\d+): Hollywood", prompt, re.M).group(1))
-        same = re.search(r"^(P\d+): .*Zaporizhzhia.* \|\| .*Zaporizhzhia", prompt, re.M).group(1)
-        return json.dumps({"drop": [drop], "same": [same]}), 10, 5, 0.001
+    def small_call(prompt):
+        if "pairs of headlines" in prompt:
+            reply = re.findall(r"^(P\d+): .*Zaporizhzhia.* \|\| .*Zaporizhzhia", prompt, re.M)
+        else:       # the merged event may be named again: must not fail
+            reply = [int(re.search(r"^(\d+): Hollywood", prompt, re.M).group(1))]
+        return json.dumps(reply), 10, 5, 0.001
     analyzer.MAX_PAIRS = 10_000      # the made-up day's titles are all alike
     analyzer._small_call = small_call
     analyzer._triage = analyzer._triage_events(pool)
@@ -202,6 +204,13 @@ def test_triage_drops_and_merges_1223(analyzer, embeddings):
     chosen = analyzer._prefilter_articles(pool, cap=60)
     assert sum(1 for x in chosen if "Zaporizhzhia" in x.title) == 4
     assert "star" not in {x.cluster_id for x in chosen}
+
+
+def test_drop_answer_survives_a_failed_merge_answer_1223(analyzer, embeddings):
+    pool = _event("star", "Hollywood titan dead at 96", 12, WIDE) + _day()
+    replies(analyzer, "no idea", "[0]")
+    triage = analyzer._triage_events(pool)
+    assert triage == {"drop": {"star"}} and "merge_error" in analyzer.meta["triage"]
 
 
 def test_failed_triage_leaves_report_counts_in_charge(analyzer):
@@ -423,6 +432,16 @@ def test_fact_check_fixes_errors_and_rejects_invented_figures(analyzer):
     assert "$90 billion" in issue.quick_hits[0].text      # the invented 80 was refused ...
     assert any("H0" in u for u in analyzer.meta["fact_check"]["unresolved"])   # ... and flagged
     assert analyzer.meta["fact_check"]["fixed"] == 2
+
+
+def test_corrected_toll_reaches_the_preheader_1223(analyzer):
+    a = art("Strikes on Kyiv kill 14", "https://a/0", summary="At least 14 people were killed.", cluster="c")
+    s = story("Strikes hit Kyiv", why="At least 10 people were killed in the strikes.", sources=["https://a/0"])
+    issue = IssueContent(stories=[s], preheader="At least 10 killed as missiles hit Kyiv.")
+    _checked(analyzer, issue, [a], [
+        {"id": "S0.why", "error": "contradiction", "detail": "14 killed", "fix": "At least 14 people were killed in the strikes."},
+        {"id": "S0.preheader", "error": "contradiction", "detail": "14 killed", "fix": "At least 14 killed as missiles hit Kyiv."}])
+    assert "14" in s.why_important and issue.preheader == "At least 14 killed as missiles hit Kyiv."
 
 
 def test_excerpt_blindness_is_not_an_error_1223(analyzer):

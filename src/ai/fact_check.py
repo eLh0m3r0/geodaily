@@ -29,6 +29,8 @@ MIN_QUICK_HITS = 4
 ITEMS_PER_CALL = 5
 STORY_FIELDS = {"headline": "story_title", "why": "why_important",
                 "overlooked": "what_overlooked", "watch": "prediction"}
+# What the inbox shows about the lead (field of the issue, longest allowed)
+INBOX_FIELDS = {"S0.subject": ("email_subject", 60), "S0.preheader": ("preheader", 110)}
 
 # An outlook that names no event: a time window, or silence as the outcome
 VAGUE_OUTLOOK = re.compile(
@@ -72,6 +74,12 @@ def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[st
             texts[f"S{i}.{key}"] = getattr(story, attr)
             sources[f"S{i}.{key}"] = " ".join(_source_text(a, 20000) for a in arts)
             lines.append(f"S{i}.{key}: {getattr(story, attr)}")
+        if i == 0:
+            # A corrected toll left the old one in the preheader (12-23 shadow run)
+            for key, (attr, _) in INBOX_FIELDS.items():
+                if getattr(issue, attr, ""):
+                    texts[key], sources[key] = getattr(issue, attr), sources["S0.why"]
+                    lines.append(f"{key}: {texts[key]}")
         story_blocks.append("\n".join(lines) + "\nSOURCES:\n" + "\n".join(
             f"- {_label(a)}: {_source_text(a, STORY_SOURCE_CHARS)}" for a in arts))
 
@@ -204,6 +212,8 @@ def _fix_problem(key: str, old: str, fix: str, source: str) -> str:
     new_figures = numbers_in(fix) - numbers_in(old) - numbers_in(source)
     if new_figures:
         return f"figure not in the sources: {sorted(new_figures)}"
+    if key in INBOX_FIELDS and len(fix) > INBOX_FIELDS[key][1]:
+        return "too long for the inbox"
     if key.endswith(".watch"):
         return "still vague" if VAGUE_OUTLOOK.search(fix) else ""
     if key.endswith(".headline") and (len(fix) > 90 or fix.endswith("?")):
@@ -214,7 +224,9 @@ def _fix_problem(key: str, old: str, fix: str, source: str) -> str:
 
 
 def _set(issue: IssueContent, key: str, text: str) -> None:
-    if key[0] == "S":
+    if key in INBOX_FIELDS:
+        setattr(issue, INBOX_FIELDS[key][0], text)
+    elif key[0] == "S":
         index, _, field = key[1:].partition(".")
         if field == "headline":
             text = text.rstrip(".")
