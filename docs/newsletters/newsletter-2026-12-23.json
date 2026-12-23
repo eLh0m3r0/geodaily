@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-23",
+ "title": "Geopolitical Daily",
+ "email_subject": "Ceasefire tested by Russian missiles",
+ "preheader": "At least 12 killed in Kyiv and other cities two days before the holiday truce.",
+ "intro_text": "Good morning. It's Wednesday, December 23, 2026 — the 2 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Russian missile strikes kill at least 12 in Ukraine ahead of ceasefire",
+   "why_important": "Russian ballistic missiles hit Kyiv and other cities, killing at least 12 people. They damaged homes, a school and basic systems two days before a holiday ceasefire both sides pledged to observe.",
+   "what_overlooked": "Ukraine's armed forces said they hit eight Russian targets in occupied Luhansk and Donetsk overnight. The ceasefire will follow active fighting on both sides.",
+   "prediction": "The ceasefire starts in two days, and whether both sides stop cross-border strikes will show if it holds.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+    "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+    "https://www.straitstimes.com/world/europe/russian-attacks-on-kyiv-hit-apartment-buildings-injure-two",
+    "https://www.ukrinform.net/rubric-ato/4197927-ukrainian-forces-strike-russian-depots-and-drone-base-in-luhansk-and-donetsk-regions.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 1,
+    "western": 1,
+    "east_asia": 2,
+    "ukrainian": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Kyiv",
+    "Zaporizhzhia",
+    "holiday ceasefire",
+    "ballistic missiles"
+   ]
+  },
+  {
+   "story_title": "Trump says no immediate plan for Iran strikes after meeting Eisenkot",
+   "why_important": "At their first meeting, Trump told Israel's new prime minister there is no immediate plan for new armed action against Iran. Eisenkot called Trump Israel's 'best friend' and said they discussed Iran, Gaza and Syria.",
+   "what_overlooked": "Trump also said he would talk with Eisenkot about US arms aid to Israel. Democratic election winners have threatened to cut that aid.",
+   "prediction": "If Eisenkot announces no change in Iran policy or US arms aid talks, the visit likely changed little.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/23/new-israel-pm-eisenkot-hails-trump-as-israel-s-best-friend_6810786_4.html",
+    "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+    "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "https://www.straitstimes.com/world/united-states/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran",
+    "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
+    "https://www.haaretz.com/us-news/2026-12-22/ty-article/.premium/eisenkot-to-meet-trump-with-iran-gaza-and-u-s-aid-on-the-table/000001a2-9f73-da91-afeb-ffff04bc0000",
+    "https://www.hindustantimes.com/world-news/eisenkot-calls-trump-israel-s-best-friend-after-chalking-out-strategy-on-iran-syria-at-maralago-101797987756303.html",
+    "https://www.semafor.com/article/12/22/2026/eisenkot-heads-to-high-stakes-trump-meeting"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.9,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "western": 4,
+    "south_asia": 6,
+    "middle_east": 6,
+    "east_asia": 3,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 16,
+   "signal_terms": [
+    "Mar-a-Lago",
+    "Gadi Eisenkot",
+    "Iran",
+    "Donald Trump"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "European officials rejected Jared Kushner's plan to tie US security guarantees for Ukraine to a wider deal with Russia, Politico Europe reported.",
+   "region": "europe",
+   "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
+   "text": "The US military held maritime and amphibious drills in the Caribbean, including near its Guantanamo Bay base in Cuba.",
+   "region": "americas",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/22/us-holds-military-drills-near-cuba_6810763_4.html"
+  },
+  {
+   "text": "Jailed Hong Kong pro-democracy media tycoon Jimmy Lai was taken to hospital, reports said, while serving a 20-year sentence under the security law.",
+   "region": "indo_pacific",
+   "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1"
+  },
+  {
+   "text": "The UN's weather agency said the strongest El Nino since 1950 will peak in January and stay very strong for three months.",
+   "region": "global",
+   "url": "https://www.dawn.com/news/2053032/el-nino-to-peak-in-january-then-stay-strong-un"
+  },
+  {
+   "text": "Britain is reportedly blocking UAE diplomat Lana Nusseibeh's bid for UN secretary-general, opening a diplomatic rift with Abu Dhabi.",
+   "region": "global",
+   "url": "https://www.middleeasteye.net/video/lana-nusseibeh-uaes-bid-uns-top-job"
+  },
+  {
+   "text": "Lebanon indicted more than 50 former officials over the 2020 Beirut port blast, including former Prime Minister Hassan Diab.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/former-lebanese-prime-minister-and-president-among-those-indicted-over"
+  }
+ ],
+ "big_number": {
+  "value": "$25 million",
+  "context": "Price Trump's presidential library foundation agreed to pay for the American Red Cross headquarters, a fraction of its assessed value.",
+  "url": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "France 24"
+    ],
+    "article_count": 1,
+    "framing": "Holds Russia responsible for deadly missile strikes and stresses civilian and infrastructure damage ahead of holiday ceasefires.",
+    "quote": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure.",
+    "quote_outlet": "France 24",
+    "quote_url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "Bangkok Post",
+     "The Straits Times"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "The Hindu"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrinform"
+    ],
+    "article_count": 1,
+    "framing": "Frames Ukrainian strikes on Russian depots and drone bases in occupied territory as justified counterattacks against invaders.",
+    "quote": "On the night of 22 December, the Ukrainian Defence Forces struck eight targets belonging to the Russian invaders",
+    "quote_outlet": "Ukrinform",
+    "quote_url": "https://www.ukrinform.net/rubric-ato/4197927-ukrainian-forces-strike-russian-depots-and-drone-base-in-luhansk-and-donetsk-regions.html",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 5,
+  "counts": {
+   "south_asia": 1,
+   "western": 1,
+   "east_asia": 2,
+   "ukrainian": 1
+  },
+  "blindspot": "Israeli forces raided a refugee camp in the occupied West Bank and dismantled a settler outpost; Palestinian officials said a Palestinian teen was killed in a Tubas raid. The violence risks deepening Israeli-Palestinian tensions.",
+  "blindspot_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost",
+  "blindspot_outlets": [
+   "Dawn",
+   "Middle East Eye",
+   "The Hindu"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Houthis",
+   "text": "US approves $12 billion missile warning sale to Saudi Arabia.",
+   "region": "middle_east",
+   "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/"
+  },
+  {
+   "storyline": "Hasina",
+   "text": "Bangladesh's exiled former prime minister Sheikh Hasina promised to return in days, raising tensions with India as her Awami League protests grow.",
+   "region": "indo_pacific",
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 11.43,
+   "avg_sentence_words": 19.8,
+   "fragment_share": 0.0,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 8.46,
+   "rewrite_avg_sentence_words": 14.7,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-17 story 'Israeli artillery kills four UN peacekeepers in so'): Israel said an artillery shell inadvertently killed four Nepali UN pea",
+   "Story demoted to DEVELOPING (running storyline 'houthis'): US approves $12 billion missile warning sale to Saudi Arabia",
+   "Quick hit moved to DEVELOPING (running storyline 'hasina'): Bangladesh's exiled former prime minister Sheikh Hasina promised to re"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13057,
+  "analysis_output_tokens": 31167,
+  "analysis_cost_usd": 0.01294,
+  "analysis_seconds": 472.5,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00361,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 74,
+   "collected": 1504,
+   "after_dedup": 1462,
+   "events": 282,
+   "prompt_articles": 60,
+   "stories": 2,
+   "quick_hits": 6,
+   "developing": 2,
+   "seconds": 659
+  }
+ }
+}
