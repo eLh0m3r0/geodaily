@@ -30,10 +30,11 @@ from .api_utils import extract_response_text, response_tokens_and_cost
 from .llm_client import build_llm_client, ai_credentials_present
 from .editorial import content_words, history_texts, load_issue_history, overlap
 from .storylines import StorylineIndex, distinctive_tokens, text_has
+from .continuity import ContinuityJudge
+from . import geo, semantic
 
 logger = logging.getLogger(__name__)
 
-MAX_ARTICLES_PER_GROUP = 3
 EXCERPT_CHARS = 450
 WIRE_COPY_PREFIX = "runs wire copy"
 
@@ -84,9 +85,55 @@ class PerspectiveAnalyzer:
         else:
             members = cited
         members = self._focus_members(story, members, source_urls)
+        members = members + self._same_event_elsewhere(story, members, articles)
         # Stable order: cited articles first, then by source weight
         members.sort(key=lambda a: (a.url not in source_urls, -(a.source_weight or 1.0)))
         return members
+
+    def story_articles(self, story: AIAnalysis, articles: List[Article]) -> List[Article]:
+        """The reports the grid will compare, cited ones first."""
+        return self._story_articles(story, articles)
+
+    # An article this close to the centre of the story's own articles reports
+    # the same event (the clusterer attaches noise at 0.75 to a centroid)
+    SAME_EVENT_COSINE = 0.72
+
+    def _same_event_elsewhere(self, story: AIAnalysis, members: List[Article],
+                              articles: List[Article]) -> List[Article]:
+        """Reports of the story's event that the clusterer filed elsewhere.
+
+        Seven of 52 issues in 11-12/2026 had a lead with no Western row in the
+        grid and 16 leads counted 5 outlets or fewer, although the event was
+        reported widely: HDBSCAN splits one event and leaves outliers alone.
+        An outside article joins when it is close to the centre of the
+        story's articles AND names one of its distinctive names or both of
+        its countries. Needs embeddings; without them nothing is added."""
+        if getattr(self, 'mock_mode', True) or len(members) < 2:
+            return []
+        inside = {a.url for a in members}
+        outside = [a for a in articles if a.url not in inside]
+        own = semantic.article_vectors(members)
+        vectors = semantic.article_vectors(outside) if own is not None and outside else None
+        if vectors is None:
+            return []
+        centre = own.mean(axis=0)
+        centre = centre / ((centre ** 2).sum() ** 0.5 or 1.0)
+        scores = vectors @ centre
+        names = set()
+        for term in story.signal_terms or []:
+            names |= distinctive_tokens(term, any_case=" " not in term.strip())
+        countries = geo.countries_in(f"{story.story_title} {' '.join(story.signal_terms or [])}")
+        added = []
+        for a, score in zip(outside, scores):
+            if score < self.SAME_EVENT_COSINE:
+                continue
+            text = f"{a.title} {(a.summary or '')[:300]}"
+            if any(text_has(text.lower(), n) for n in names) or \
+                    (countries and len(countries & geo.countries_in(text)) >= min(2, len(countries))):
+                added.append(a)
+        if added:
+            logger.info(f"Story coverage: {len(added)} more reports of the same event found outside its cluster")
+        return added
 
     @staticmethod
     def _focus_members(story: AIAnalysis, members: List[Article], source_urls: set) -> List[Article]:
@@ -116,11 +163,13 @@ class PerspectiveAnalyzer:
         return focused
 
     def _group_articles(self, members: List[Article]) -> Dict[str, List[Article]]:
+        """Every member by perspective group. (Until 2026-12-23 this cut each
+        group to its first 3 articles, so the outlet lists stopped at three
+        names and _top_members' news-first pick never saw the rest.)"""
         groups = defaultdict(list)
         for a in members:
             g = group_of(getattr(a, 'source_perspective', 'western_mainstream'))
-            if len(groups[g]) < MAX_ARTICLES_PER_GROUP:
-                groups[g].append(a)
+            groups[g].append(a)
         return dict(groups)
 
     # A blindspot is today's news, not a backlog item: members older than
@@ -293,8 +342,21 @@ class PerspectiveAnalyzer:
                 logger.info(f"Blindspot candidate skipped (a Western outlet ran it: {western[:60]}): "
                             f"{members[0].title[:70]}")
                 continue
+            # 12 of 50 blindspots in 11-12/2026 were a Western government's or
+            # company's own step (US sanctions, a US House bill, an OpenAI
+            # launch): announced in the West, so not what the West missed.
+            actor = self._western_step(members)
+            if actor:
+                logger.info(f"Blindspot candidate skipped (a step by {actor}): {members[0].title[:70]}")
+                self._note(f"Blindspot candidate skipped (a step by {actor}): {members[0].title[:90]}")
+                continue
+            if stories and self._leads_topic(members, stories[0]):
+                logger.info(f"Blindspot candidate skipped (the lead's topic): {members[0].title[:70]}")
+                self._note(f"Blindspot candidate skipped (the lead's topic): {members[0].title[:90]}")
+                continue
             covered = self._covered_storyline(members, stories)
             if covered:
+                self._note(f"Blindspot candidate skipped (already covered: {covered}): {members[0].title[:90]}")
                 logger.info(f"Blindspot candidate skipped (our own storyline '{covered}'): {members[0].title[:70]}")
                 continue
             candidates.append(members)
@@ -305,16 +367,56 @@ class PerspectiveAnalyzer:
             -sum((m.source_weight or 1.0) * (0.5 if self._is_state(m) else 1.0) for m in ms)))
         return candidates[:limit]
 
+    def _note(self, action: str) -> None:
+        """Editorial decisions about the grid and blindspot, for the issue's meta."""
+        actions = self.meta.setdefault("grid_actions", [])
+        if len(actions) < 15:
+            actions.append(action[:200])
+
+    @staticmethod
+    def _western_step(members: List[Article]) -> Optional[str]:
+        """The Western government or company that acts in at least half of
+        the event's headlines, else None."""
+        actors = [geo.western_actor(m.title) for m in members]
+        named = [a for a in actors if a]
+        return max(set(named), key=named.count).title() if len(named) * 2 >= len(members) else None
+
+    # A candidate this close in meaning to the lead is the lead's topic
+    LEAD_TOPIC_COSINE = 0.55
+
+    def _leads_topic(self, members: List[Article], lead: AIAnalysis) -> bool:
+        """The candidate is about the lead's own confrontation: the same two
+        countries (12-15: the lead was tankers on fire in Hormuz, the
+        blindspot Iran's order to strike US ships), or close in meaning."""
+        lead_text = f"{lead.story_title} {' '.join(lead.signal_terms or [])}"
+        shared = geo.countries_in(lead_text + " " + (lead.why_important or "").split(". ")[0]) & \
+            set().union(*(geo.countries_in(m.title) for m in members))
+        if len(shared) >= 2:
+            return True
+        if getattr(self, 'mock_mode', True):
+            return False
+        score = semantic.max_similarity(lead.story_title, [m.title for m in members])
+        return score is not None and score >= self.LEAD_TOPIC_COSINE
+
     def _covered_storyline(self, members: List[Article], stories: List[AIAnalysis]) -> Optional[str]:
         """The distinctive name tying a candidate to today's stories or to
         anything the last 5 issues covered, else None."""
         text = " ".join(f"{m.title} {(m.summary or '')[:300]}" for m in members)
         today = StorylineIndex([{"date": "today", "stories": [s.story_title for s in stories],
                                  "story_terms": [s.signal_terms for s in stories]}])
-        for index, days in ((today, 1), (getattr(self, "storylines", None) or StorylineIndex([]), 5)):
-            hit = index.match(text, days=days)
-            if hit:
-                return hit[1]
+        recent = getattr(self, "storylines", None) or StorylineIndex([])
+        for index, days in ((today, 1), (recent, 5)):
+            if getattr(self, 'mock_mode', True):
+                hit = index.match(text, days=days)
+                if hit:
+                    return hit[1]
+                continue
+            # by meaning: a shared name alone no longer rules an event out
+            judge = ContinuityJudge(index)
+            for m in members[:3]:
+                link = judge.link(m.title, days=days)
+                if link:
+                    return link.label
         return None
 
     @staticmethod
@@ -493,7 +595,9 @@ class PerspectiveAnalyzer:
                "shows the outlets. Never pick a candidate from the same storyline as a recent "
                "blindspot listed above. Use the candidate's index. It must be an EVENT — a "
                "decision, an attack, casualties, a vote, an arrest, a deal or new data — never "
-               "a statement, speech, warning or opinion on its own. Only "
+               "a statement, speech, warning or opinion on its own. Never a decision, law, "
+               "sanction, court case or product of a Western government or company, and never "
+               "the same confrontation as the main event above. Only "
                "political, economic, security or humanitarian events qualify: never sports, "
                "entertainment, celebrities or lifestyle — if no candidate qualifies, "
                "return \"blindspot\": null.\n\n"

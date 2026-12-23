@@ -79,6 +79,10 @@ class EmbeddingClusterer:
         from sklearn.cluster import HDBSCAN
 
         vectors = self._embed(articles)
+        # Later editorial steps compare against the same vectors
+        from ..ai import semantic
+        semantic.set_model(self._model)
+        semantic.remember([a.url for a in articles], vectors)
 
         # HDBSCAN with euclidean on unit vectors is monotonic in cosine distance.
         labels = HDBSCAN(min_cluster_size=MIN_CLUSTER_SIZE, metric="euclidean").fit_predict(vectors)

@@ -1,0 +1,180 @@
+"""
+Final fact check: every sentence of the issue against its own sources.
+
+The copy is written by one long call, then rewritten for readability and
+edited by the guardrails; until 2026-12 nothing compared the result with the
+articles again. One model call now gets each text next to the articles it
+links and reports only errors: a contradiction, or a specific figure, date,
+name, title or quote its sources do not contain. Fixes are checked in code
+before they are accepted (no figure that is in neither the sources nor the
+original), and an item that cannot be fixed is dropped where the issue can
+spare it. The same call replaces vague outlooks ("in the next 72 hours",
+60 of 147 predictions in 11-12/2026) with the next concrete event.
+"""
+
+import json
+import logging
+import re
+from typing import Callable, Dict, List
+
+from ..models import Article, IssueContent
+from .editorial import numbers_in, overlap
+
+logger = logging.getLogger(__name__)
+
+STORY_SOURCES = 5
+STORY_SOURCE_CHARS = 1600
+ITEM_SOURCE_CHARS = 900
+MIN_QUICK_HITS = 4
+STORY_FIELDS = {"headline": "story_title", "why": "why_important",
+                "overlooked": "what_overlooked", "watch": "prediction"}
+
+# An outlook that names no event: a time window, or silence as the outcome
+VAGUE_OUTLOOK = re.compile(
+    r"\b(?:(?:next|coming|within|in) (?:the )?(?:next |coming )?(?:\d+|few|two|three|several) (?:hours|days)|"
+    r"72 hours|silence (?:would|will|from)|if (?:nothing|no one) )", re.I)
+
+
+def _source_text(article: Article, chars: int) -> str:
+    body = getattr(article, "full_content", None) or ""
+    summary = article.summary or ""
+    text = body if len(body) > len(summary) else summary
+    return f"{article.title}. {text}"[:chars]
+
+
+def _story_articles(story, by_url: Dict[str, Article], articles: List[Article]) -> List[Article]:
+    """The story's cited articles, then other reports of the same event."""
+    cited = [by_url[u] for u in (story.sources or []) if u in by_url]
+    clusters = {getattr(a, "cluster_id", None) for a in cited} - {None}
+    more = [a for a in articles if getattr(a, "cluster_id", None) in clusters and a not in cited]
+    more.sort(key=lambda a: -len(getattr(a, "full_content", None) or ""))
+    return (cited + more)[:STORY_SOURCES]
+
+
+def check_issue(issue: IssueContent, articles: List[Article], call: Callable[[str], str],
+                note: Callable[[str], None], today: str) -> dict:
+    """Run the check and apply accepted corrections in place. Returns a
+    summary for the issue's meta; raises only if the model call does."""
+    by_url = {a.url: a for a in articles}
+    texts, sources, blocks = {}, {}, []
+
+    for i, story in enumerate(issue.stories):
+        arts = _story_articles(story, by_url, articles)
+        lines = []
+        for key, attr in STORY_FIELDS.items():
+            texts[f"S{i}.{key}"] = getattr(story, attr)
+            sources[f"S{i}.{key}"] = " ".join(_source_text(a, 20000) for a in arts)
+            lines.append(f"S{i}.{key}: {getattr(story, attr)}")
+        blocks.append("\n".join(lines) + "\nSOURCES:\n" + "\n".join(
+            f"- {a.source}: {_source_text(a, STORY_SOURCE_CHARS)}" for a in arts))
+
+    singles = [(f"H{i}", h.text, h.url) for i, h in enumerate(issue.quick_hits)]
+    singles += [(f"D{i}", d.text, d.url) for i, d in enumerate(issue.developing or [])]
+    if issue.big_number:
+        singles.append(("B", f"{issue.big_number.value} — {issue.big_number.context}", issue.big_number.url))
+    for key, text, url in singles:
+        art = by_url.get(url)
+        if art is None:
+            continue
+        texts[key], sources[key] = text, _source_text(art, 20000)
+        blocks.append(f"{key}: {text}\nSOURCE: {art.source}: {_source_text(art, ITEM_SOURCE_CHARS)}")
+    summary = {"checked": len(texts), "fixed": 0, "dropped": 0, "unresolved": []}
+    if not blocks:
+        return summary
+
+    prompt = (
+        f"You are the fact checker of a daily world-news brief. Today is {today}. Compare each text "
+        "below with its own source articles and report ONLY errors:\n"
+        "1. \"contradiction\": the sources say something different (who did it, what, where, when, how "
+        "many, what is confirmed and what is only claimed).\n"
+        "2. \"unsupported\": a specific figure, date, name, title or quotation that is nowhere in the "
+        "sources. Excerpts are incomplete, so general background you know to be true is NOT an error.\n"
+        "3. \"vague\": only for .watch texts — the text names no concrete upcoming event, or uses a time "
+        "window (\"in the next 72 hours\") or silence as the outcome. Replace it with the next scheduled "
+        "or expected event in the sources (a vote, meeting, deadline, ruling, report), with its date if "
+        "a source gives one, and what its outcome would show. Never invent a date. Max 25 words.\n"
+        "For every error write \"fix\": the COMPLETE corrected text, changed as little as possible, in "
+        "plain English, no longer than the original; for B give only the corrected sentence after the "
+        "dash. Use \"fix\": \"drop\" only when an H, D or B text is wrong at its core.\n\n"
+        + "\n\n".join(blocks) +
+        '\n\nReturn ONLY a JSON array, [] if everything is right: [{"id": "S0.why", "error": '
+        '"contradiction", "detail": "max 15 words", "fix": "..."}]. No commentary.')
+    cleaned = re.sub(r"```(?:json)?\s*", "", call(prompt) or "").strip("`").strip()
+    match = re.search(r"\[.*\]", cleaned, re.DOTALL)
+    if not match:
+        note("Fact check: no JSON in the reply")
+        summary["unresolved"].append("no reply")
+        return summary
+
+    drops = []
+    for raw in json.loads(match.group()):
+        if not isinstance(raw, dict) or raw.get("id") not in texts:
+            continue
+        key, old = raw["id"], texts[raw["id"]]
+        fix = str(raw.get("fix") or "").strip().strip('"')
+        why = f"{raw.get('error', 'error')}: {str(raw.get('detail') or '')[:80]}"
+        if fix.lower() == "drop":
+            if key[0] in "HDB":
+                drops.append((key, why))
+            else:
+                summary["unresolved"].append(f"{key} {why}")
+            continue
+        if key == "B":
+            fix = re.sub(r"^\s*" + re.escape(issue.big_number.value) + r"\s*[—–-]\s*", "", fix)
+            old = issue.big_number.context
+        problem = _fix_problem(key, old, fix, sources[key])
+        if problem:
+            note(f"Fact check fix rejected for {key} ({problem}) — {why}")
+            if raw.get("error") != "vague":
+                summary["unresolved"].append(f"{key} {why}")
+            continue
+        _set(issue, key, fix)
+        summary["fixed"] += 1
+        note(f"Fact check fixed {key} — {why}")
+
+    # from the back, so earlier positions stay valid
+    for key, why in sorted(drops, key=lambda d: (d[0][0], -int(d[0][1:] or 0))):
+        if key[0] == "H":
+            if len(issue.quick_hits) <= MIN_QUICK_HITS:
+                summary["unresolved"].append(f"{key} {why}")
+                continue
+            text = issue.quick_hits.pop(int(key[1:])).text
+        elif key[0] == "D":
+            text = issue.developing.pop(int(key[1:])).text
+        else:
+            text, issue.big_number = issue.big_number.value, None
+        summary["dropped"] += 1
+        note(f"Fact check dropped {key} — {why}: {text[:60]}")
+    return summary
+
+
+def _fix_problem(key: str, old: str, fix: str, source: str) -> str:
+    """Why a proposed correction cannot be used, or ''."""
+    if not fix or fix == old:
+        return "no change"
+    if len(fix.split()) > len(old.split()) * 1.25 + 6:
+        return "too long"
+    new_figures = numbers_in(fix) - numbers_in(old) - numbers_in(source)
+    if new_figures:
+        return f"figure not in the sources: {sorted(new_figures)}"
+    if key.endswith(".watch"):
+        return "still vague" if VAGUE_OUTLOOK.search(fix) else ""
+    if key.endswith(".headline") and (len(fix) > 90 or fix.endswith("?")):
+        return "not a headline"
+    if overlap(old, fix) < 0.3:
+        return "a different text"
+    return ""
+
+
+def _set(issue: IssueContent, key: str, text: str) -> None:
+    if key[0] == "S":
+        index, _, field = key[1:].partition(".")
+        if field == "headline":
+            text = text.rstrip(".")
+        setattr(issue.stories[int(index)], STORY_FIELDS[field], text)
+    elif key[0] == "H":
+        issue.quick_hits[int(key[1:])].text = text
+    elif key[0] == "D":
+        issue.developing[int(key[1:])].text = text
+    else:
+        issue.big_number.context = text

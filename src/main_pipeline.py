@@ -600,6 +600,13 @@ def run_complete_pipeline() -> bool:
                             story_item.coverage_outlets = outlets
                         except Exception:
                             pass
+                    # Excerpts and quotes come from real article text for
+                    # the lead's reports, not only for the ones in the prompt
+                    if not perspective_analyzer.mock_mode:
+                        from .content.selected_fulltext import fetch_full_texts
+                        issue_meta["grid_full_text"] = fetch_full_texts(
+                            perspective_analyzer.story_articles(analyses[0], scored_articles)[:30],
+                            budget_s=45)
                     perspective_grid = perspective_analyzer.build_grid(
                         analyses[0], scored_articles, all_stories=analyses,
                         exclude_urls=[h.url for h in quick_hits if getattr(h, 'url', '')])
@@ -672,6 +679,7 @@ def run_complete_pipeline() -> bool:
                                 a.cluster_id for a in scored_articles
                                 if getattr(a, 'cluster_id', None)).values() if n >= 2),
                             "prompt_articles": int(issue_meta.get("prompt_articles") or 0),
+                            "prompt_events": int(issue_meta.get("prompt_events") or 0),
                             "stories": len(analyses),
                             "quick_hits": len(quick_hits or []),
                             "developing": len(developing or []),

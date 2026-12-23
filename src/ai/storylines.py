@@ -276,8 +276,9 @@ def distinctive_tokens(term: str, any_case: bool = False) -> Set[str]:
         if ((any_case or w[:1].isupper()) and (len(t) >= 4 or acronym) and t not in GENERIC_TERMS
                 and t not in _COMMON_CAPS and t not in _NOT_ALONE and not t.isdigit()):
             name_tokens.add(t)
-            clean = w.strip(" .,'\"")
-            if _fold(clean) != clean:
+            clean = re.sub(r"['’]s$", "", w.strip(" .,'\""))
+            if _fold(clean) != clean or (clean != _capitalize(t) and clean[:1].isupper()
+                                         and not (clean.isupper() and len(clean) > 5)):
                 _DISPLAY.setdefault(t, clean)
     out = set()
     # The phrase is the name without its furniture: titles and generic
@@ -293,7 +294,9 @@ def distinctive_tokens(term: str, any_case: bool = False) -> Set[str]:
     if len(core) > 1 and (name_tokens or re.search(r"\d", phrase)):
         out.add(phrase)
         shown = " ".join(core).strip(" .,'\"")
-        if _fold(shown) != shown:
+        # also names whose spelling a word-by-word capital would get wrong
+        # ("de la Espriella", "Abu Dhabi" ran as "DE LA", "ABU" in 11/12-2026)
+        if _fold(shown) != shown or shown != _capitalize(phrase):
             _DISPLAY.setdefault(phrase, shown)
     return out | name_tokens
 
@@ -426,12 +429,27 @@ class StorylineIndex:
         return groups
 
 
+# Two- and three-letter name parts that are words, not acronyms
+_SMALL_NAME_WORDS = frozenset("abu tel los las san el al la le de da do du di del der den van von bin ibn ben "
+                              "son dos das ter ali kim lee xi li mar rio new hong ho chi".split())
+
+
+def _capitalize(term: str) -> str:
+    def cap(i: int, w: str) -> str:
+        if len(w) <= 3 and w.isalpha():
+            if w not in _SMALL_NAME_WORDS:
+                return w.upper()
+            if i and w in ("de", "da", "do", "du", "di", "del", "der", "den", "van", "von", "bin", "ibn", "dos",
+                           "das", "la"):
+                return w
+        return w.capitalize()
+    return " ".join("-".join(cap(i, p) for p in w.split("-")) for i, w in enumerate(term.split()))
+
+
 def label_for(term: str) -> str:
     """Display label for a storyline term ("raf fairford" -> "RAF Fairford",
     "aleksandar vucic" -> "Aleksandar Vučić" when the name was seen with its
     diacritics)."""
     if term in _DISPLAY:
         return _DISPLAY[term]
-    def cap(w: str) -> str:
-        return w.upper() if len(w) <= 3 and w.isalpha() else w.capitalize()
-    return " ".join("-".join(cap(p) for p in w.split("-")) for w in term.split())
+    return _capitalize(term)
