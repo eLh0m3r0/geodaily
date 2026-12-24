@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-24",
+ "title": "Geopolitical Daily",
+ "email_subject": "Tariffs on hold until July 2027",
+ "preheader": "SpaceX admits slowing Ukraine's Starlink; Finland downs object from Russia.",
+ "intro_text": "Good morning. It's Thursday, December 24, 2026 — the 3 stories that matter most today, plus 3 updates on stories you're following and 4 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US and China extend trade truce six months to July 2027",
+   "why_important": "Washington and Beijing agreed to delay new tariffs until July 10, 2027. The move extends a truce that has kept their trade war from widening. The pause covers a time when Democrats will control Congress; they want tougher rules on China.",
+   "what_overlooked": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the deal. Beijing did not immediately spell out its side of the bargain.",
+   "prediction": "A named US-China negotiating round before February would show the truce is holding; silence would suggest both sides are drifting.",
+   "impact_score": 8,
+   "sources": [
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+    "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+    "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "indo_pacific",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "east_asia": 1,
+    "south_asia": 2,
+    "western": 2,
+    "middle_east": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "US-China trade truce",
+    "Scott Bessent",
+    "Jamieson Greer",
+    "Beijing"
+   ]
+  },
+  {
+   "story_title": "SpaceX says it slowed Starlink speeds for Ukraine over drone use",
+   "why_important": "SpaceX acknowledged for the first time that it slowed Starshield, its military satellite service, in Ukraine. It said Kyiv broke contract terms by using Starshield for drone attacks. Ukraine says it was never told, and a private US company's control over battlefield communications is now public.",
+   "what_overlooked": "Kyiv says it was never told it had misused the service. The dispute now turns on contract wording neither side has published.",
+   "prediction": "If SpaceX restores full Starshield speeds within days, it would suggest a technical fix; continued limits would show a lasting policy limit.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/23/spacex-confirms-limiting-starlink-starshield-in-ukraine_6811477_4.html",
+    "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+    "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
+    "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 6,
+   "novelty_score": 9,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.8,
+   "region": "europe",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 3,
+    "east_asia": 3,
+    "middle_east": 1,
+    "south_asia": 4,
+    "russian_state": 4,
+    "ukrainian": 1
+   },
+   "coverage_outlets": 13,
+   "signal_terms": [
+    "Starshield",
+    "SpaceX",
+    "Starlink",
+    "Ukraine"
+   ]
+  },
+  {
+   "story_title": "Finland shoots down suspected drone or missile from Russia",
+   "why_important": "A Finnish fighter jet shot down an unidentified object that crossed into Finland from Russia. Officials do not know if it was a drone or a missile, and have opened an investigation. Finland has not downed an object in its airspace since the 1940s.",
+   "what_overlooked": "Officials have not said whether the object carried explosives or who launched it. Russia has not commented, so the probe may end without a clear answer.",
+   "prediction": "If Finnish investigators identify the wreckage within 72 hours, it would clarify whether this was a stray Ukrainian air-defense missile or a Russian probe.",
+   "impact_score": 6,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/23/finnish-fighter-jet-shoots-down-unidentified-object-that-crossed-from-russia_6811312_4.html",
+    "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+    "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 5,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 6,
+   "confidence": 0.72,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 1,
+    "east_asia": 1,
+    "middle_east": 1
+   },
+   "coverage_outlets": 3,
+   "signal_terms": [
+    "Finland",
+    "Finnish Air Force",
+    "Lapland War"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "A 48-hour Christmas truce took hold in Ukraine late Wednesday, after Russian missile and drone strikes killed at least a dozen people.",
+   "region": "europe",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/24/ukraine-truce-begins-after-day-of-massive-russian-attacks_6811576_4.html"
+  },
+  {
+   "text": "A US federal judge temporarily blocked the Trump administration from deporting about 4,400 Somali refugees while a legal challenge proceeds.",
+   "region": "americas",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-judge-temporarily-blocks-trump-administration-from-deporting-4-400-somali-refugees-101798055179836.html"
+  },
+  {
+   "text": "Kenya's health ministry declared the country Ebola-free after 42 days without a new infection, though the outbreak continues in the Democratic Republic of Congo.",
+   "region": "africa",
+   "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/"
+  },
+  {
+   "text": "UN chief António Guterres said he was 'deeply troubled' by racist violence against Arab citizens in Israel, where Haifa bus drivers planned a strike.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel"
+  }
+ ],
+ "big_number": {
+  "value": "1.4 million",
+  "context": "People in Gaza enduring harsh winter conditions, UN chief António Guterres said in a Christmas address, warning of 'immense suffering' in the territory.",
+  "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW"
+    ],
+    "article_count": 2,
+    "framing": "Washington’s AI chip curbs and US political volatility make the truce brittle.",
+    "quote": "But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "Nikkei Asia"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "The Hindu"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 5,
+  "counts": {
+   "east_asia": 1,
+   "south_asia": 2,
+   "western": 2,
+   "middle_east": 1
+  },
+  "blindspot": "A 40-year-old bus driver died after Singapore police shot him following a two-hour expressway chase, Channel News Asia reports. The fatal police shooting raises questions about use of force and public safety in the financial hub.",
+  "blindspot_url": "https://www.scmp.com/news/asia/southeast-asia/article/3379172/bus-singapore-stopped-after-police-chase-shots-fired-incident",
+  "blindspot_outlets": [
+   "AllAfrica",
+   "CNA",
+   "Hindustan Times",
+   "NDTV",
+   "South China Morning Post"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hasina",
+   "text": "Bangladesh's exiled former prime minister Sheikh Hasina plans to return home from India by land on Saturday, her aide said, despite a death sentence.",
+   "region": "indo_pacific",
+   "url": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide"
+  },
+  {
+   "storyline": "Hezbollah",
+   "text": "Hezbollah supporters blocked roads and burned tires across Lebanon, demanding the government reverse a ban on the group's military activity.",
+   "region": "middle_east",
+   "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000"
+  },
+  {
+   "storyline": "Hong Kong",
+   "text": "Britain renewed calls to release jailed Hong Kong publisher Jimmy Lai after reports he was hospitalized; China said foreign forces were exploiting the case.",
+   "region": "indo_pacific",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.62,
+   "avg_sentence_words": 18.5,
+   "fragment_share": 0.07,
+   "rewrite": "applied",
+   "rewrite_grade": 8.89,
+   "rewrite_avg_sentence_words": 14.7,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'hasina'): Bangladesh's exiled former prime minister Sheikh Hasina plans to retur",
+   "Quick hit moved to DEVELOPING (running storyline 'hezbollah'): Hezbollah supporters blocked roads and burned tires across Lebanon, de",
+   "Quick hit moved to DEVELOPING (running storyline 'hong kong'): Britain renewed calls to release jailed Hong Kong publisher Jimmy Lai ",
+   "Quick hit dropped (running storyline 'guantanamo bay'): President Trump kept up threats against Cuba as US Marines reportedly "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12179,
+  "analysis_output_tokens": 28844,
+  "analysis_cost_usd": 0.02361,
+  "analysis_seconds": 263.6,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00259,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 75,
+   "collected": 1519,
+   "after_dedup": 1471,
+   "events": 279,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 4,
+   "developing": 3,
+   "seconds": 499
+  }
+ }
+}
