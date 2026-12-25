@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-25",
+ "title": "Geopolitical Daily",
+ "email_subject": "Trump chip bill threatens US-China truce",
+ "preheader": "Beijing warns of countermeasures as Trump says he will sign export controls.",
+ "intro_text": "Good morning. It's Friday, December 25, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Trump says he will sign bill curbing China's AI chip access",
+   "why_important": "Trump said he will sign a bill that adds stricter US limits on exports of advanced AI chips and chipmaking gear. Beijing warned it would fight back firmly, raising the risk of a new trade fight just after both sides extended their truce.",
+   "what_overlooked": "According to Semafor, Trump had earlier suggested he would veto the bill. His reversal now removes a key obstacle for Congress.",
+   "prediction": "Whether Beijing names specific ways it will hit back within 72 hours will show if it wants a trade fight now.",
+   "impact_score": 9,
+   "sources": [
+    "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+    "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+    "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 9,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.9,
+   "region": "global",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "south_asia": 1,
+    "east_asia": 5,
+    "middle_east": 1,
+    "western": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "China",
+    "AI chips",
+    "Trump",
+    "export controls"
+   ]
+  },
+  {
+   "story_title": "Trump says he will decide within weeks on Cuba military action",
+   "why_important": "Trump said he will decide within weeks whether to order military action against Cuba, easing fears of an immediate strike. He called Cuba weakened and said Secretary of State Rubio is talking to Havana.",
+   "what_overlooked": "Trump also said 'nobody knows' if military force would change Cuba's leadership. That is a rare public doubt in his year-long pressure campaign.",
+   "prediction": "If Rubio's talks produce a prisoner or migration deal within 72 hours, it would signal Washington prefers talks over strikes.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/24/trump-says-he-ll-decide-within-weeks-on-possible-cuba-military-operations_6812236_4.html",
+    "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+    "https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 7,
+    "south_asia": 8,
+    "east_asia": 6,
+    "middle_east": 3,
+    "chinese_state": 1,
+    "russian_state": 2
+   },
+   "coverage_outlets": 18,
+   "signal_terms": [
+    "Cuba",
+    "Trump",
+    "Rubio"
+   ]
+  },
+  {
+   "story_title": "Suicide bombing at Pakistan funeral kills at least 27",
+   "why_important": "A suicide bomber killed at least 27 people at a funeral in northwest Pakistan, near the Afghan border. It is one of the country's deadliest attacks in years and shows militant violence is rising again.",
+   "what_overlooked": "No group immediately claimed responsibility, but the village sits in an area where Islamist militants operate across the Afghan border.",
+   "prediction": "Next 72 hours will show whether Pakistan blames a specific group and strikes across the border, or limits its response at home.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/bombing-funeral-northwest-pakistan-kills-least-19-police-say",
+    "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+    "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+    "https://www.hindustantimes.com/world-news/pakistan-several-killed-suspected-suicide-bombing-khyber-pakhtunkhwa-funeral-afghan-border-death-toll-101798096960886.html"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 6,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.9,
+   "region": "indo_pacific",
+   "actor_type": "non_state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 1,
+    "western": 3,
+    "east_asia": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 6,
+   "signal_terms": [
+    "Pakistan",
+    "Khyber Pakhtunkhwa",
+    "Qambar Khel",
+    "suicide bombing"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "France's Macron asked Iran's president to stop 'hostile actions' after supermarket cyberattacks; Tehran denied involvement.",
+   "region": "middle_east",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html"
+  },
+  {
+   "text": "Israel's new PM Eisenkot spoke with US Democratic leaders Jeffries and Schumer and UK PM Burnham, vowing to dismantle Hamas.",
+   "region": "middle_east",
+   "url": "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/eisenkot-speaks-with-house-democratic-leader-jeffries-amid-rift-over-israel/000001a2-a9a9-df37-aff6-bbbb072a0000"
+  },
+  {
+   "text": "Flooding in Kinshasa killed at least 115 people this week, Congo's health ministry said, with 5,600 households affected.",
+   "region": "africa",
+   "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece"
+  },
+  {
+   "text": "Ukraine received $1.2 billion from the World Bank, backed by UK guarantees, to fund pensions and social aid.",
+   "region": "europe",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069335/"
+  },
+  {
+   "text": "Serbia's presidential election on Sunday is overshadowed by a deadly weapons factory blast that halted campaigning.",
+   "region": "europe",
+   "url": "https://www.bangkokpost.com/world/3378515/serbias-presidential-election-overshadowed-by-deadly-blast"
+  },
+  {
+   "text": "France moved its 2027 presidential election forward by a week, citing candidate complaints and May Day unrest concerns.",
+   "region": "europe",
+   "url": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/"
+  },
+  {
+   "text": "A Dutch court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, citing covert filming risks.",
+   "region": "europe",
+   "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
+  }
+ ],
+ "big_number": {
+  "value": "7,400+",
+  "context": "Flights delayed across the US on Thursday as storms disrupted holiday travel, according to FlightAware.",
+  "url": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Semafor"
+    ],
+    "article_count": 1,
+    "framing": "Frames the chip bill as Trump’s reversal from a veto threat, stressing White House decision-making over China’s response.",
+    "quote": "The president earlier suggested he would veto the legislation.",
+    "quote_outlet": "Semafor",
+    "quote_url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Japan Times"
+    ],
+    "article_count": 5,
+    "framing": "Treats Trump’s chip curbs as the trigger for US-China trade tensions, Beijing’s countermeasures and selective enforcement.",
+    "quote": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+    "quote_outlet": "The Japan Times",
+    "quote_url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "Frames the chip bill around Beijing’s accusation that Washington is weaponising trade and its warning of countermeasures.",
+    "quote": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 7,
+  "counts": {
+   "south_asia": 1,
+   "east_asia": 5,
+   "middle_east": 1,
+   "western": 1
+  },
+  "blindspot": "Bangladesh signed a government-to-government deal with China to buy J-10CE multirole fighter jets, one of its largest military purchases in decades. The deal deepens China’s defense ties in South Asia and could affect the region’s military balance.",
+  "blindspot_url": "https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces",
+  "blindspot_outlets": [
+   "Dawn",
+   "Hindustan Times",
+   "NDTV",
+   "South China Morning Post",
+   "The Hindu"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hasina",
+   "text": "The UN urged India and Bangladesh to resolve Sheikh Hasina's planned return in a spirit of good neighborly relations.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 11.54,
+   "avg_sentence_words": 18.8,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.28,
+   "rewrite_avg_sentence_words": 16.8,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'hasina'): The UN urged India and Bangladesh to resolve Sheikh Hasina's planned r"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12228,
+  "analysis_output_tokens": 24767,
+  "analysis_cost_usd": 0.00932,
+  "analysis_seconds": 185.2,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.0039,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 71,
+   "collected": 1301,
+   "after_dedup": 1256,
+   "events": 223,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 7,
+   "developing": 1,
+   "seconds": 400
+  }
+ }
+}
