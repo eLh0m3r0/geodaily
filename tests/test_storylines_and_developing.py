@@ -770,3 +770,12 @@ def test_vote_tally_does_not_block_a_big_number_1221(analyzer):
                           big_number=BigNumber("103", "Trump nominees confirmed in one vote."))
     analyzer._apply_editorial_rules(issue2, [])
     assert issue2.big_number is None
+
+
+def test_holiday_names_are_not_storylines_1226():
+    hist = [{"date": "2026-12-25", "stories": ["Russia and Ukraine hold an Orthodox Christmas truce in Zaporizhzhia"],
+             "story_terms": [["Orthodox Christmas", "Zaporizhzhia"]], "quick_hits": [], "developing": [],
+             "big_number": "", "blindspot": ""}]
+    idx = StorylineIndex(hist)
+    assert idx.match("A stampede at a Christmas charity event in southern Nigeria killed 22.") is None
+    assert idx.match("Shelling resumed in Zaporizhzhia after the truce.")[1] == "zaporizhzhia"

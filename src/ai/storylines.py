@@ -166,7 +166,8 @@ GENERIC_TERMS = GENERIC_TERMS | _COUNTRIES | _US_STATES | _GEOGRAPHY | _CAPITALS
 # Capitalised words that are titles, months or sentence furniture, not names.
 # Common nouns capitalised inside a name count as furniture too (12-07..12-11:
 # 'Nobel Peace Prize', 'Kingdom Tower', 'Flight MH370', 'Wall Street' keyed
-# storylines 'peace', 'tower', 'flight', 'wall' that tied unrelated items).
+# storylines 'peace', 'tower', 'flight', 'wall' that tied unrelated items;
+# 12-26: 'christmas' tied a Nigerian charity stampede to the Ukraine truce).
 _COMMON_CAPS = frozenset("""
 the a an and or but of in on at for with as by from to into after before
 president prime minister ministers minister's foreign defense defence interior
@@ -212,6 +213,7 @@ first second third last next early late total number percent cases toll killed d
 wounded injured missing arrested detained
 peace prize prizes award awards tower towers flight flights wall street guard guards task
 data asian asians republicans democrats democrat diplomats
+christmas easter ramadan eid diwali hanukkah passover lunar thanksgiving holiday holidays
 """.split())
 
 _CAP_SEQ = re.compile(r"\b([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,2})")
