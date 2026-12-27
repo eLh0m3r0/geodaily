@@ -1,8 +1,14 @@
 {
-  "last_updated": "2026-12-26T06:15:30.539290",
+  "last_updated": "2026-12-27T06:20:32.396373",
   "total_newsletters": 10,
   "max_newsletters": 10,
   "newsletters": [
+    {
+      "filename": "newsletter-2026-12-27.html",
+      "date": "2026-12-27T00:00:00",
+      "formatted_date": "December 27, 2026",
+      "relative_path": "newsletters/newsletter-2026-12-27.html"
+    },
     {
       "filename": "newsletter-2026-12-26.html",
       "date": "2026-12-26T00:00:00",
@@ -56,12 +62,6 @@
       "date": "2026-12-18T00:00:00",
       "formatted_date": "December 18, 2026",
       "relative_path": "newsletters/newsletter-2026-12-18.html"
-    },
-    {
-      "filename": "newsletter-2026-12-17.html",
-      "date": "2026-12-17T00:00:00",
-      "formatted_date": "December 17, 2026",
-      "relative_path": "newsletters/newsletter-2026-12-17.html"
     }
   ]
 }

@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-27",
+ "title": "Geopolitical Daily",
+ "email_subject": "Hezbollah chief of staff killed near Beirut",
+ "preheader": "It was the closest strike to Beirut since June and the first under Israel's new PM.",
+ "intro_text": "Good morning. It's Sunday, December 27, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Israel kills Hezbollah's chief of staff south of Beirut",
+   "why_important": "Hezbollah confirmed that Israel's military killed its chief of staff, Abu Issa, in a strike on Mount Lebanon. It was the closest strike to Beirut since a June ceasefire and the first such killing under Israel's new government. This raises the risk that Hezbollah will strike back.",
+   "what_overlooked": "Israel says Abu Issa was the third Hezbollah military leader it has killed. Hezbollah has not said whether it will respond.",
+   "prediction": "Whether Hezbollah hits back at Abu Issa's funeral in the next 72 hours will show if the June ceasefire survives.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-hezbollah-commander-group-says",
+    "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
+    "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.87,
+   "region": "middle_east",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 9,
+    "south_asia": 3,
+    "east_asia": 5,
+    "western": 2,
+    "russian_state": 3
+   },
+   "coverage_outlets": 16,
+   "signal_terms": [
+    "Hezbollah",
+    "Abu Issa",
+    "Beirut",
+    "Israel"
+   ]
+  },
+  {
+   "story_title": "Sudan border clashes hit Ethiopian towns and alarm Addis Ababa",
+   "why_important": "Sudan's army and the RSF fought near the Ethiopian border, and artillery hit Ethiopian towns and injured dozens. Khartoum accused the RSF of attacking from Ethiopian soil. Ethiopia denied that and called the fighting alarming, raising fears the war could widen.",
+   "what_overlooked": "Ethiopia's prime minister said he told RSF fighters to stay away from the border. That denial also suggests the group operates nearby.",
+   "prediction": "Whether Ethiopia sends troops toward the border or recalls its ambassador in 72 hours will show if it is being drawn in.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
+    "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+    "https://www.straitstimes.com/world/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "africa",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 1,
+    "western": 1,
+    "east_asia": 1,
+    "middle_east_state": 3
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Sudan",
+    "Ethiopia",
+    "RSF",
+    "Abiy Ahmed"
+   ]
+  },
+  {
+   "story_title": "Boko Haram kills 56 Chadian soldiers in Lake Chad ambush",
+   "why_important": "Chad's army said Boko Haram fighters ambushed a Chadian military patrol near Lake Chad on December 24. The attack killed 56 soldiers and wounded 145. It was one of the deadliest attacks on Chad's military, a key Western ally against Sahel jihadists.",
+   "what_overlooked": "The ambush hit a patrol in the Lake Chad basin. This marshy area borders Nigeria, Cameroon and Niger, and militant attacks there have been rising.",
+   "prediction": "Whether Chad launches a counterattack into the Lake Chad islands within 72 hours will show if it treats this as a turning point.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+    "https://www.premiumtimesng.com/foreign/world-foreign/935000-boko-haram-kills-56-chadian-soldiers-in-lake-chad-ambush.html",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870174"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 6,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.82,
+   "region": "africa",
+   "actor_type": "mixed",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 1,
+    "african": 1,
+    "east_asia": 2,
+    "western": 5,
+    "middle_east_state": 3,
+    "middle_east": 1
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Boko Haram",
+    "Chad",
+    "Lake Chad",
+    "Chadian army"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "A second rally called by Benjamin Netanyahu against Israel's new government turned violent in Tel Aviv, injuring 31 police officers and leading to 29 arrests.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/thousands-rally-against-israels-new-govt-sparking-clashes-police"
+  },
+  {
+   "text": "Poland's army said a Russian drone entered its airspace and crashed near Hrubieszow in the southeast, the latest incursion into NATO territory.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/27/world/poland-russian-drone-crash/"
+  },
+  {
+   "text": "A second Christmas food handout stampede, in Bauchi, killed 20 women, bringing Nigeria's two-day toll to 39.",
+   "region": "africa",
+   "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials"
+  },
+  {
+   "text": "China's transport ministry said it finished a second 'maritime traffic law enforcement' operation in waters east of Taiwan.",
+   "region": "indo_pacific",
+   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
+  },
+  {
+   "text": "A US Navy warship, the Hershel 'Woody' Williams, was spotted off Cuba's coast as Trump weighs military action against Havana.",
+   "region": "americas",
+   "url": "https://www.bangkokpost.com/world/3378882/us-warship-spotted-off-cuba-as-invasion-fears-mount"
+  },
+  {
+   "text": "Attacks on shipping in the Strait of Hormuz have caused 'catastrophic' oil spills that threaten fish stocks, the Financial Times reported.",
+   "region": "middle_east",
+   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f"
+  }
+ ],
+ "big_number": {
+  "value": "16 foreign nationals",
+  "context": "Among 24 people wounded in Riyadh by debris from an intercepted Houthi missile, Saudi Arabia's civil defense said; they came from seven countries.",
+  "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "BBC",
+     "France 24"
+    ],
+    "article_count": 2,
+    "framing": "Presents Israel’s strike as a major attack under new leadership, stressing Hezbollah confirmation and ceasefire proximity.",
+    "quote": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "quote_outlet": "BBC",
+    "quote_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "CNA",
+     "South China Morning Post",
+     "The Straits Times"
+    ],
+    "article_count": 5,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "Hindustan Times",
+     "The Hindu"
+    ],
+    "article_count": 3,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor",
+     "Middle East Eye"
+    ],
+    "article_count": 9,
+    "framing": "Questions Israeli claims, stressing uncertainty over the commander’s identity and death and Hezbollah’s silence.",
+    "quote": "It did not yet provide any details about the member's identity.",
+    "quote_outlet": "Middle East Eye",
+    "quote_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "RT",
+     "TASS"
+    ],
+    "article_count": 3,
+    "framing": "Adopts Israeli 'terrorist' language and the 'immediate threat' justification for the strike.",
+    "quote": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Lebanon Mountain area in order to remove an immediate threat",
+    "quote_outlet": "TASS",
+    "quote_url": "https://tass.com/world/2241541",
+    "state_affiliated": true,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 16,
+  "counts": {
+   "middle_east": 9,
+   "south_asia": 3,
+   "east_asia": 5,
+   "western": 2,
+   "russian_state": 3
+  },
+  "blindspot": "A wave of U.S. military aircraft deployments near Cuba is fueling speculation about a possible attack, while some Republican lawmakers warn against military action. Military escalation there could affect Caribbean security and U.S. regional relations.",
+  "blindspot_url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+  "blindspot_outlets": [
+   "CGTN",
+   "CNA",
+   "Hindustan Times",
+   "The Japan Times",
+   "The Korea Times",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hezbollah",
+   "text": "Hezbollah supporters blocked roads to Beirut's airport for hours, forcing authorities to suspend Sunday morning flights.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade"
+  },
+  {
+   "storyline": "Hamas",
+   "text": "Israeli strikes killed at least nine Palestinians in Gaza, including a child, and Hamas said one of its officials was also killed.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 11.61,
+   "avg_sentence_words": 20.8,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 8.48,
+   "rewrite_avg_sentence_words": 14.3,
+   "rewrite_fragment_share": 0.06,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'hezbollah'): Hezbollah supporters blocked roads to Beirut's airport for hours, forc",
+   "Quick hit moved to DEVELOPING (running storyline 'hamas'): Israeli strikes killed at least nine Palestinians in Gaza, including a"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 12520,
+  "analysis_output_tokens": 27721,
+  "analysis_cost_usd": 0.00859,
+  "analysis_seconds": 384.4,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00418,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 59,
+   "collected": 990,
+   "after_dedup": 971,
+   "events": 167,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 6,
+   "developing": 2,
+   "seconds": 544
+  }
+ }
+}
