@@ -779,21 +779,28 @@ FIELD DEFINITIONS:
     def _big_number_second_chance(self, issue: IssueContent, articles: List[Article], call) -> None:
         """Ask for three big-number candidates from articles that are not
         about today's stories; run the first that passes every screen."""
-        story_urls = {u for s in issue.stories for u in (s.sources or [])}
-        story_clusters = {getattr(a, 'cluster_id', None) for a in articles if a.url in story_urls} - {None}
+        # Articles behind anything already in the issue are out: on 12-28 the
+        # pool still held the quick hits' and DEVELOPING's events, and two
+        # of three candidates were dropped as repeats
+        used_urls = ({u for s in issue.stories for u in (s.sources or [])}
+                     | {h.url for h in issue.quick_hits if h.url}
+                     | {d.url for d in getattr(issue, 'developing', []) or [] if d.url})
+        used_clusters = {getattr(a, 'cluster_id', None) for a in articles if a.url in used_urls} - {None}
         pool = [(i, a) for i, a in enumerate(articles)
-                if a.url not in story_urls and getattr(a, 'cluster_id', None) not in story_clusters
+                if a.url not in used_urls and getattr(a, 'cluster_id', None) not in used_clusters
                 and re.search(r"\d", f"{a.title} {(a.summary or '')[:300]}")][:self.BIG_NUMBER_POOL]
         if not pool:
             return
         listing = "\n".join(f"[{i}] {a.source}: {a.title} — {(a.summary or '')[:300]}" for i, a in pool)
-        covered = "\n".join(f"- {s.story_title}" for s in issue.stories)
+        covered = "\n".join([f"- {s.story_title}" for s in issue.stories]
+                            + [f"- {h.text}" for h in issue.quick_hits]
+                            + [f"- {d.text}" for d in getattr(issue, 'developing', []) or []])
         prompt = (
             "You pick THE BIG NUMBER for a world-news brief: one striking, verifiable figure from one "
             "of the articles below that tells the reader something about a world event of the last day. "
             "Rules: the figure must appear in the article text; it must describe today's event, not a "
             "past year's background; no zero; no sports, entertainment, celebrity, domestic crime or "
-            "accidents; not about these stories, which the issue already covers:\n" + covered + "\n\n"
+            "accidents; not about these items, which the issue already covers:\n" + covered + "\n\n"
             "Articles:\n" + listing + "\n\n"
             "Return ONLY a JSON array of up to 3 candidates from DIFFERENT events, best first: "
             '[{"value": "1.4 million", "context": "One sentence, max 25 words: what the number is and '
@@ -821,6 +828,8 @@ FIELD DEFINITIONS:
             reason = self._big_number_reason(bn, issue, by_url)
             if reason:
                 self._note(f"Big number second chance dropped ({reason}): {bn.value} — {bn.context[:60]}")
+                if reason in self.BIG_NUMBER_SOFT_REASONS:
+                    self._bn_soft_dropped = list(getattr(self, "_bn_soft_dropped", []) or []) + [(reason, bn)]
                 continue
             self._note(f"Big number second chance used: {bn.value} — {bn.context[:60]}")
             issue.big_number = bn
