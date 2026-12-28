@@ -779,3 +779,30 @@ def test_holiday_names_are_not_storylines_1226():
     idx = StorylineIndex(hist)
     assert idx.match("A stampede at a Christmas charity event in southern Nigeria killed 22.") is None
     assert idx.match("Shelling resumed in Zaporizhzhia after the truce.")[1] == "zaporizhzhia"
+
+
+def test_second_chance_skips_articles_the_issue_already_uses_1228(analyzer):
+    arts = [art("Lead event", "https://a/0", cluster="c0"),
+            art("Saicic wins Serbia vote with 86.6%", "https://a/1", cluster="c1"),
+            art("Mozambique floods displace 41,000", "https://a/2", cluster="c2")]
+    issue = IssueContent(stories=[story("Lead event", sources=["https://a/0"])],
+                         quick_hits=[QuickHit(text="Radomir Saicic won Serbia's presidency with 86.6%.", url="https://a/1")])
+    analyzer._apply_editorial_rules(issue, arts)
+    reply = json.dumps([{"value": "41,000", "context": "People displaced by floods in Mozambique this week.",
+                         "article_index": 2}])
+    calls = _with_replies(analyzer, reply)
+    analyzer._repair_issue(issue, arts)
+    listing = calls[0].split("Articles:")[1]
+    assert "Saicic wins" not in listing and "Mozambique" in listing
+    assert issue.big_number.value == "41,000"
+
+
+def test_second_chance_storyline_candidate_is_the_last_resort_1228(analyzer):
+    arts = [art("Lead event", "https://a/0", cluster="c0"),
+            art("Mekelle shelling injures 120", "https://a/1", cluster="c1")]
+    issue = IssueContent(stories=[story("Lead event", sources=["https://a/0"])])
+    analyzer._apply_editorial_rules(issue, arts)
+    _with_replies(analyzer, json.dumps([{"value": "120", "context": "People injured in Mekelle shelling in Tigray.",
+                                         "article_index": 1}]))
+    analyzer._repair_issue(issue, arts)
+    assert issue.big_number.value == "120"
