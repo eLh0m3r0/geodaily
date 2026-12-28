@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-28",
+ "title": "Geopolitical Daily",
+ "email_subject": "Ukraine's own missiles hit inside Russia",
+ "preheader": "Kyiv hit a Bryansk arms plant with only home-made missiles, a first, Zelensky says.",
+ "intro_text": "Good morning. It's Monday, December 28, 2026 — the 2 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Ukraine says it hit a Russian arms plant with only its own missiles",
+   "why_important": "Ukraine said it struck the Elektrodetal plant in Russia's Bryansk region using only Ukrainian-made missiles, including ballistic ones. If confirmed, Kyiv can now hit deep inside Russia without asking allies for permission or weapons. That weakens one of Moscow's main reasons for escalating and changes what Ukraine can threaten.",
+   "what_overlooked": "Moscow has not confirmed the plant was hit. Zelensky gave no range or damage details, and the claim rests on Ukrainian officials' account.",
+   "prediction": "Russian retaliation against Ukraine's missile plants within days would show Moscow now treats Kyiv's domestic production as its main new threat.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+    "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "https://www.pravda.com.ua/eng/news/2026/12/27/8069607/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "russian_exile": 1,
+    "western": 1,
+    "ukrainian": 1,
+    "south_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Elektrodetal",
+    "Bryansk",
+    "Zelensky",
+    "Ukraine"
+   ]
+  },
+  {
+   "story_title": "Trump will let a bill curbing AI chip exports to China become law",
+   "why_important": "President Trump refused to sign the Export Controls Modernization Act, but it will become law on January 2. It tightens rules on selling advanced AI chips to China, a market US chipmakers depend on. Trump warned the law will harm relations with Beijing.",
+   "what_overlooked": "Trump reversed his position from three days earlier, when he said he would sign it. The limits now take effect while the president publicly argues they hurt US interests.",
+   "prediction": "The Commerce Department's first enforcement rules, expected within weeks of January 2, will show how hard the new limits actually bite.",
+   "impact_score": 8,
+   "sources": [
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
+    "https://www.lemonde.fr/en/international/article/2026/12/28/trump-says-he-won-t-sign-chip-export-control-bill-but-will-allow-it-to-become-law_6814448_4.html",
+    "https://www.dawn.com/news/2054339/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 6,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "global",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "east_asia": 5,
+    "western": 6,
+    "south_asia": 2,
+    "middle_east": 1,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 15,
+   "signal_terms": [
+    "Export Controls Modernization Act",
+    "Trump",
+    "China",
+    "AI chips"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Serbia's student-backed Radomir Saicic won the presidency with about 86.6% of the vote, his movement said, and EU chief Ursula von der Leyen congratulated him.",
+   "region": "europe",
+   "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/"
+  },
+  {
+   "text": "Trump said he will order a ban on US money transfers to Somalia, claiming without evidence the funds reach criminals and militants.",
+   "region": "africa",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia"
+  },
+  {
+   "text": "Hackers using AI hit more than 50 Chinese payment firms and Japanese government data over the holiday weekend, one firm losing millions of yuan.",
+   "region": "indo_pacific",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870183"
+  },
+  {
+   "text": "Singapore prosecutors charged cloud firm Megaspeed in a case over alleged transfers of advanced Nvidia chips to China.",
+   "region": "indo_pacific",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "A confidential RAND review for the US Air Force found rebuilding weapons stocks used in the Iran war could take five to 10 years.",
+   "region": "americas",
+   "url": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness"
+  }
+ ],
+ "big_number": null,
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW"
+    ],
+    "article_count": 1,
+    "framing": "It treats Ukraine’s domestic missile production as enabling a first strike on Russia, stressing self-reliance.",
+    "quote": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
+    "quote_outlet": "DW",
+    "quote_url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "NDTV"
+    ],
+    "article_count": 1,
+    "framing": "It treats the strike as a Ukrainian attack on a Russian missile plant in Bryansk, relying on Zelensky’s account.",
+    "quote": "The attack targeted the Elektrodetal plant in the Bryansk region",
+    "quote_outlet": "NDTV",
+    "quote_url": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "The Moscow Times"
+    ],
+    "article_count": 1,
+    "framing": "It attributes to Zelensky the claim of a first entirely domestic Ukrainian strike on Russian territory, stressing exclusivity.",
+    "quote": "For the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine’s own missile and ballistic capabilities",
+    "quote_outlet": "The Moscow Times",
+    "quote_url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "It frames the strike as Ukraine’s first entirely domestic hit on a Bryansk plant, stressing four missile types.",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 4,
+  "counts": {
+   "russian_exile": 1,
+   "western": 1,
+   "ukrainian": 1,
+   "south_asia": 1
+  },
+  "blindspot": "Japan executed Satoshi Uematsu for the 2016 Sagamihara care-home killings, which left 19 dead and 26 injured. The case matters outside Japan because it involves the death penalty and the safety of people with disabilities.",
+  "blindspot_url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
+  "blindspot_outlets": [
+   "Al Jazeera",
+   "Bangkok Post",
+   "CNA",
+   "South China Morning Post",
+   "The Hindu",
+   "The Japan Times",
+   "The Korea Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hezbollah",
+   "text": "Israel strikes Lebanon's Bekaa Valley after killing Hezbollah's military chief.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+  },
+  {
+   "storyline": "Hasina",
+   "text": "Sheikh Hasina reached Bangladesh's border from India as clashes killed one and injured 20; Dhaka says it will arrest her if she enters.",
+   "region": "indo_pacific",
+   "url": "https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-reaches-indian-border-for-risky-return-as-deadly-violence-erupts"
+  },
+  {
+   "storyline": "RSF",
+   "text": "Sudan declared Ethiopia an 'aggressor state' over alleged cross-border RSF attacks, as nearly 5,000 people fled the border town of Gallabat.",
+   "region": "africa",
+   "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.24,
+   "avg_sentence_words": 17.5,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.11,
+   "rewrite_avg_sentence_words": 14.8,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-25 story 'Trump says he will decide within weeks on Cuba mil'): The Caribbean bloc CARICOM offered to mediate between the US and Cuba,",
+   "Story demoted to DEVELOPING (running storyline 'hezbollah'): Israel strikes Lebanon's Bekaa Valley after killing Hezbollah's military chief",
+   "Quick hit moved to DEVELOPING (running storyline 'hasina'): Sheikh Hasina reached Bangladesh's border from India as clashes killed",
+   "Quick hit moved to DEVELOPING (running storyline 'rsf'): Sudan declared Ethiopia an 'aggressor state' over alleged cross-border",
+   "Big number: the analyzer returned none",
+   "Big number second chance dropped (figure already in the issue): 86.6% — Radomir Saicic won Serbia’s presidential election with 86.6%",
+   "Big number second chance dropped (figure already in the issue): nearly 5,000 — Nearly 5,000 people fled Sudan’s Gallabat crossing into Ethi",
+   "Big number second chance dropped (part of a running storyline): more than 120 — More than 120 people were injured in clashes in Tel Aviv as ",
+   "Big number: none passed the screens — section omitted"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13979,
+  "analysis_output_tokens": 27364,
+  "analysis_cost_usd": 0.0176,
+  "analysis_seconds": 109.3,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00527,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 61,
+   "collected": 1105,
+   "after_dedup": 1079,
+   "events": 209,
+   "prompt_articles": 60,
+   "stories": 2,
+   "quick_hits": 5,
+   "developing": 3,
+   "seconds": 295
+  }
+ }
+}

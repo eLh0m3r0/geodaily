@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Sun, 27 Dec 2026 06:20:32 GMT</pubDate>
-        <lastBuildDate>Sun, 27 Dec 2026 06:20:32 GMT</lastBuildDate>
+        <pubDate>Mon, 28 Dec 2026 06:16:27 GMT</pubDate>
+        <lastBuildDate>Mon, 28 Dec 2026 06:16:27 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,19 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - December 28, 2026]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-28.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Monday, December 28, 2026 — the 2 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Ukraine says it hit a Russian arms plant with only its own missiles</strong>: Ukraine said it struck the Elektrodetal plant in Russia's Bryansk region using only Ukrainian-made missiles, including ballistic ones. If confirmed, Kyiv can now hit deep inside Russia without asking ...</li></ul><p><em>Published: December 28, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20261228</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Russia]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-28.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - December 27, 2026]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-27.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Sunday, December 27, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Israel kills Hezbollah's chief of staff south of Beirut</strong>: Hezbollah confirmed that Israel's military killed its chief of staff, Abu Issa, in a strike on Mount Lebanon. It was the closest strike to Beirut since a June ceasefire and the first such killing unde...</li></ul><p><em>Published: December 27, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -181,20 +194,6 @@
         <category><![CDATA[Russia]]></category>
         <category><![CDATA[Europe]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-19.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - December 18, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-18.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Friday, December 18, 2026 — the 3 stories that matter most today, plus 8 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Iran hits at least eight oil tankers in a day, maritime sources say</strong>: Maritime security sources said Iran struck at least eight oil tankers across the Middle East in 24 hours. That is the biggest one-day wave since the US-Israeli war with Iran began. The attacks threate...</li></ul><p><em>Published: December 18, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261218</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Middle East]]></category>
-        <category><![CDATA[Security]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-18.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
