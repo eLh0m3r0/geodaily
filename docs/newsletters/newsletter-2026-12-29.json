@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-29",
+ "title": "Geopolitical Daily",
+ "email_subject": "Trump hits Havana, gives Cuba little time",
+ "preheader": "Cuba says one person was hurt, cuts ties and takes the case to the UN Security Council.",
+ "intro_text": "Good morning. It's Tuesday, December 29, 2026 — the 3 stories that matter most today, plus 2 updates on stories you're following and 3 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US strikes Havana naval base and warns Cuba to negotiate",
+   "why_important": "US warplanes struck a naval shipyard and drone warehouses in Havana early Monday. Trump called the sites a direct threat to America and gave Cuba a short window to negotiate. He warned of a stronger attack if Havana acts, and Cuba cut ties. Cuba called for an urgent UN Security Council meeting.",
+   "what_overlooked": "Unnamed US spy sources told CNN the Cuban drones were hobby drones. Washington has published no evidence Havana planned a strike on US soil.",
+   "prediction": "The Security Council meets Tuesday, and whether Russia and China win even weak criticism of Washington will show whether the US stands alone.",
+   "impact_score": 9,
+   "sources": [
+    "https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/",
+    "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana",
+    "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
+    "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 9,
+   "scope_score": 8,
+   "novelty_score": 8,
+   "credibility_score": 9,
+   "impact_dimension_score": 9,
+   "confidence": 0.88,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "south_asia": 2,
+    "middle_east": 1,
+    "east_asia": 3,
+    "african": 1
+   },
+   "coverage_outlets": 9,
+   "signal_terms": [
+    "Cuba",
+    "Havana",
+    "Díaz-Canel",
+    "UN Security Council"
+   ]
+  },
+  {
+   "story_title": "Gaza's death toll passes 75,000, health ministry says",
+   "why_important": "Gaza's health ministry said the death toll passed 75,000 on Monday, more than a year after a US-brokered ceasefire. It counts 1,849 Palestinians killed since the truce began. Israel's new foreign minister said the crisis for civilians adds nothing to Israel's safety.",
+   "what_overlooked": "Thousands of bodies still lie under rubble in an area of 2.1 million people. So the ministry's count is a minimum, not a final figure.",
+   "prediction": "Israel's new government may ease aid restrictions now that its own foreign minister calls the crisis for civilians a safety burden.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry",
+    "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
+    "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+   ],
+   "content_type": "analysis",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 5,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "humanitarian",
+   "coverage_counts": {
+    "middle_east": 1,
+    "east_asia": 4,
+    "south_asia": 2,
+    "western": 1
+   },
+   "coverage_outlets": 8,
+   "signal_terms": [
+    "Gaza",
+    "Gaza Health Ministry",
+    "Yair Lapid",
+    "Hamas"
+   ]
+  },
+  {
+   "story_title": "Putin apologizes to Finland for missile in its airspace",
+   "why_important": "Finland's president said Putin called him Monday to say sorry after a Russian Kh-101 cruise missile crossed into Finnish airspace. Finnish jets shot it down, and Putin blamed a technical malfunction. It is the first reported case of a Russian missile shot down over NATO soil since the war began.",
+   "what_overlooked": "Several Russian drones have strayed into Finland over the past year. A single sorry does not prove Moscow will keep its missiles and drones out.",
+   "prediction": "NATO may publish its own account of the shootdown, and Helsinki may ask allies for more air-defense help.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/28/putin-admits-responsibility-for-missile-entering-finland_6814942_4.html",
+    "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+    "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+    "https://www.pravda.com.ua/eng/news/2026/12/28/8069794/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 6,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.87,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "western": 3,
+    "russian_exile": 1,
+    "south_asia": 1,
+    "ukrainian": 3,
+    "east_asia": 3,
+    "russian_state": 1
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Finland",
+    "Vladimir Putin",
+    "Alexander Stubb",
+    "Kh-101"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Sudan recalled its ambassador to Ethiopia after declaring it an aggressor state; the UN chief warned of 'devastating consequences' if fighting spreads.",
+   "region": "africa",
+   "url": "https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/"
+  },
+  {
+   "text": "Trump said the chip export law he is letting take effect makes a Chinese attack on Taiwan 'inevitable', Semafor reported.",
+   "region": "americas",
+   "url": "https://www.semafor.com/article/12/28/2026/trump-says-he-will-not-veto-chip-restrictions-bill"
+  },
+  {
+   "text": "Nigeria's police set new rules for public gift handouts after stampedes killed 39 people in two days, France 24 reported.",
+   "region": "africa",
+   "url": "https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/"
+  }
+ ],
+ "big_number": {
+  "value": "$200",
+  "context": "Price of the Chinese commercial drone kit analysts say matches one of the systems the US destroyed in Havana.",
+  "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "Financial Times",
+     "Foreign Policy"
+    ],
+    "article_count": 2,
+    "framing": "Washington gives Havana a short negotiation window and threatens more strikes, stressing US ultimatum and military pressure.",
+    "quote": "President declines to set out demands but threatens further military action if Havana resists talks",
+    "quote_outlet": "Financial Times",
+    "quote_url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "South China Morning Post",
+     "The Korea Times",
+     "The Straits Times"
+    ],
+    "article_count": 3,
+    "framing": "The US threat claim is treated skeptically, with analysts doubting Cuba's drone capability and Havana denying offensive weapons.",
+    "quote": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba were capable of posing a direct threat to the US homeland",
+    "quote_outlet": "South China Morning Post",
+    "quote_url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn",
+     "The Hindu"
+    ],
+    "article_count": 2,
+    "framing": "US strike on Cuba is framed around international condemnation, Havana's emergency UNSC bid, and Washington's shifting justifications.",
+    "quote": "The international community has largely condemned the U.S. attack in the wee hours of Monday (December 28, 2026) on a naval shipyard in Havana",
+    "quote_outlet": "The Hindu",
+    "quote_url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al Jazeera"
+    ],
+    "article_count": 1,
+    "framing": "The US strike is framed as illegal, with legal experts and congressional Democrats demanding condemnation and accountability.",
+    "quote": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+    "quote_outlet": "Al Jazeera",
+    "quote_url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "african",
+    "outlets": [
+     "Nation"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 9,
+  "counts": {
+   "western": 2,
+   "south_asia": 2,
+   "middle_east": 1,
+   "east_asia": 3,
+   "african": 1
+  },
+  "blindspot": "The US removed Chinese memory chipmaker CXMT from the Pentagon's list of companies accused of aiding China's military. The decision matters because it affects US-China technology competition and global semiconductor supply chains.",
+  "blindspot_url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+  "blindspot_outlets": [
+   "Hindustan Times",
+   "South China Morning Post",
+   "The Express Tribune"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hasina",
+   "text": "Bangladesh turned back ousted prime minister Sheikh Hasina at the border; sentenced to death at home, she vows to try again next month.",
+   "region": "indo_pacific",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/29/barred-at-the-border-sheikh-hasina-vows-to-try-again-to-return-to-bangladesh_6815140_4.html"
+  },
+  {
+   "storyline": "Radomir Saicic",
+   "text": "Serbia's former ruling party boycotted the presidential election, which Radomir Saicic won with 84.75% of votes as counting neared its end.",
+   "region": "europe",
+   "url": "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 11.24,
+   "avg_sentence_words": 18.4,
+   "fragment_share": 0.07,
+   "rewrite": "applied (2 passes)",
+   "rewrite_grade": 8.62,
+   "rewrite_avg_sentence_words": 14.6,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied",
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'hasina'): Bangladesh turned back ousted prime minister Sheikh Hasina at the bord",
+   "Quick hit moved to DEVELOPING (running storyline 'radomir saicic'): Serbia's former ruling party boycotted the presidential election, whic",
+   "Big number dropped (same event as a story): $200 — Price of the Chinese commercial drone kit analysts say match",
+   "Big number backup dropped (figure already in the issue): 84.75% — Share of the vote Radomir Saicic won in Serbia's presidentia",
+   "Big number fallback used (only same event as a story): $200 — Price of the Chinese commercial drone kit analysts say match"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 13266,
+  "analysis_output_tokens": 33913,
+  "analysis_cost_usd": 0.01438,
+  "analysis_seconds": 174.1,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00267,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 70,
+   "collected": 1477,
+   "after_dedup": 1434,
+   "events": 238,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 3,
+   "developing": 2,
+   "seconds": 399
+  }
+ }
+}
