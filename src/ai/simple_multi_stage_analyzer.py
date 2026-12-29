@@ -757,7 +757,7 @@ FIELD DEFINITIONS:
             try:
                 self._big_number_second_chance(issue, articles, call)
             except Exception as e:
-                logger.warning(f"Big number second chance failed: {e}")
+                self._note(f"Big number second chance failed: {type(e).__name__}: {e}"[:200])
         if issue.big_number is None and getattr(self, "_bn_soft_dropped", None):
             reason, bn = self._bn_soft_dropped[0]
             self._note(f"Big number fallback used (only {reason}): {bn.value} — {bn.context[:60]}")
@@ -771,7 +771,7 @@ FIELD DEFINITIONS:
             try:
                 self._hedge_headlines(issue, overclaiming, call)
             except Exception as e:
-                logger.warning(f"Headline rewrite failed: {e}")
+                self._note(f"Headline rewrite failed: {type(e).__name__}: {e}"[:200])
         return total[0], total[1], round(total[2], 6)
 
     BIG_NUMBER_POOL = 45
@@ -790,6 +790,7 @@ FIELD DEFINITIONS:
                 if a.url not in used_urls and getattr(a, 'cluster_id', None) not in used_clusters
                 and re.search(r"\d", f"{a.title} {(a.summary or '')[:300]}")][:self.BIG_NUMBER_POOL]
         if not pool:
+            self._note("Big number second chance: no unused article with a figure")
             return
         listing = "\n".join(f"[{i}] {a.source}: {a.title} — {(a.summary or '')[:300]}" for i, a in pool)
         covered = "\n".join([f"- {s.story_title}" for s in issue.stories]
