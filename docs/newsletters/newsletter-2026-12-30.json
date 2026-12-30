@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-30",
+ "title": "Geopolitical Daily",
+ "email_subject": "Allies step back from Trump's Cuba strike",
+ "preheader": "Britain, France and Germany held back at the UN; Russia and China called it illegal.",
+ "intro_text": "Good morning. It's Wednesday, December 30, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 6 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US defends Cuba strike at UN as allies keep their distance",
+   "why_important": "Washington told an emergency Security Council meeting that Cuba's drone and missile program was a growing offensive threat. Russia, China and Iran called the strike unlawful; Britain, France and Germany held back from supporting it. The split matters because the US attacked without council approval, and it now faces a public argument among its own partners.",
+   "what_overlooked": "Washington has called Cuba's program a growing threat but has not published the evidence behind that claim. Havana told the council the strike threatens regional security.",
+   "prediction": "If Russia or China table a draft resolution condemning the strike, US allies would have to pick a side in public.",
+   "impact_score": 8,
+   "sources": [
+    "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+    "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 8,
+   "novelty_score": 5,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "americas",
+   "actor_type": "mixed",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "latam": 1,
+    "african": 1,
+    "western": 1,
+    "middle_east_state": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Havana",
+    "UN Security Council",
+    "Díaz-Canel"
+   ]
+  },
+  {
+   "story_title": "Houthis say they hit Saudi oil sites and Abha airport",
+   "why_important": "The Houthis said they hit two energy storage sites in Najran and Jazan. The Houthis said they also hit an Aramco pumping station near Yanbu, and Abha airport. They called the attack revenge for Saudi strikes on Houthi oil sites. Attacks on Saudi oil sites have moved markets before, and Red Sea fighting has grown since September.",
+   "what_overlooked": "One side's strike account is often incomplete, and Saudi officials have not confirmed the damage or targets. The claim comes from Houthi military spokesman Yahya Saree.",
+   "prediction": "Saudi or Aramco may confirm fire or damage at Yanbu or Abha within 72 hours. That would show strikes reached far beyond the border area.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+    "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 6,
+   "novelty_score": 7,
+   "credibility_score": 7,
+   "impact_dimension_score": 7,
+   "confidence": 0.75,
+   "region": "middle_east",
+   "actor_type": "non_state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 3,
+    "south_asia": 1,
+    "east_asia": 1
+   },
+   "coverage_outlets": 4,
+   "signal_terms": [
+    "Houthis",
+    "Saudi Arabia",
+    "Aramco",
+    "Yanbu"
+   ]
+  },
+  {
+   "story_title": "Google says a hacker stole code from two Gemini AI models",
+   "why_important": "Google said an attacker used an employee login to reach a cloud test system. The attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25. Experts called it the first disclosed theft of AI technology from a major Silicon Valley company. Model code is among the industry's most closely guarded assets.",
+   "what_overlooked": "Google has not said whether the attacker took anything beyond code or who the attacker is. The company says it is working with law enforcement to identify the attacker.",
+   "prediction": "Google may later say model weights were also taken. That will decide if this was an embarrassment or a serious loss of core technology.",
+   "impact_score": 6,
+   "sources": [
+    "https://www.lemonde.fr/en/pixels/article/2026/12/30/google-says-hacker-accessed-code-from-two-ai-models_6815998_13.html",
+    "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 5,
+   "scope_score": 7,
+   "novelty_score": 8,
+   "credibility_score": 8,
+   "impact_dimension_score": 6,
+   "confidence": 0.8,
+   "region": "global",
+   "actor_type": "non_state",
+   "event_type": "informational_cyber",
+   "coverage_counts": {
+    "western": 3,
+    "south_asia": 4,
+    "east_asia": 2,
+    "african": 1,
+    "middle_east_state": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 11,
+   "signal_terms": [
+    "Google",
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Carbon",
+    "Alphabet"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Mongolia enthroned a US-born boy the Dalai Lama recognized as its top Buddhist leader, and China warned of consequences.",
+   "region": "indo_pacific",
+   "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1"
+  },
+  {
+   "text": "Russia and Ukraine will each free 700 prisoners in Belarus on Wednesday and Thursday under a US-brokered deal, Moscow's negotiator said.",
+   "region": "europe",
+   "url": "https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635"
+  },
+  {
+   "text": "Two Taiwanese F-16s collided on the tarmac at Tucson, Arizona, during training; all three pilots, including a US instructor, escaped safely.",
+   "region": "indo_pacific",
+   "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us"
+  },
+  {
+   "text": "North Korea's Kim Jong Un told his parliament he will expand the nuclear arsenal, calling the US a 'rogue state' that destabilizes the world.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece"
+  },
+  {
+   "text": "Trump said Rubio is holding 'extremely good talks' with Cuban officials; Cuba's government denied that any talks were underway.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece"
+  },
+  {
+   "text": "Reuters reported Trump was briefed on Israeli intelligence saying Iran sent drones to Cuba that could have targeted Mar-a-Lago.",
+   "region": "middle_east",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/"
+  }
+ ],
+ "big_number": {
+  "value": "3,400",
+  "context": "Prisoners covered by the Russia-Ukraine exchange now ending, which Moscow's negotiator called the largest swap in nearly five years.",
+  "url": "https://www.straitstimes.com/world/europe/russia-ukraine-to-exchange-1400-prisoners-of-war-on-december-30-to-31"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "France 24"
+    ],
+    "article_count": 1,
+    "framing": "Frames US strikes as a Security Council dispute between Washington’s defense and Cuba’s warning of regional insecurity.",
+    "quote": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes",
+    "quote_outlet": "France 24",
+    "quote_url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "middle_east_state",
+    "outlets": [
+     "Anadolu Agency"
+    ],
+    "article_count": 1,
+    "framing": "Highlights Cuban and Brazilian presidents condemning US strike as a grave violation of international law and threat to peace.",
+    "quote": "We agree that it was a grave violation of international law and the UN Charter, seriously endangering international peace and security",
+    "quote_outlet": "Anadolu Agency",
+    "quote_url": "https://www.aa.com.tr/en/americas/cuban-and-brazilian-presidents-condemn-us-military-strike-on-havana/4175176",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "african",
+    "outlets": [
+     "Africanews"
+    ],
+    "article_count": 1,
+    "framing": "Stresses mounting international condemnation of US strikes, highlighting Russia, China and Iran against Washington.",
+    "quote": "The United States faces mounting international condemnation following its strikes on Cuba.",
+    "quote_outlet": "Africanews",
+    "quote_url": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "latam",
+    "outlets": [
+     "MercoPress"
+    ],
+    "article_count": 1,
+    "framing": "Centers US defense of Havana strike against Russia-China condemnation, noting Western allies distancing from Washington.",
+    "quote": "Russia and China, which requested the emergency session, condemned the operation, while the United Kingdom, France and Germany distanced themselves from Washington.",
+    "quote_outlet": "MercoPress",
+    "quote_url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 4,
+  "counts": {
+   "latam": 1,
+   "african": 1,
+   "western": 1,
+   "middle_east_state": 1
+  },
+  "blindspot": "Top AI executives including Elon Musk, Mark Zuckerberg and Sam Altman are set to testify at a US congressional hearing in February on AI rules. The hearing matters globally because US AI regulation could shape technology competition with China.",
+  "blindspot_url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+  "blindspot_outlets": [
+   "Bangkok Post",
+   "Hindustan Times",
+   "South China Morning Post",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Díaz-Canel",
+   "text": "Putin phoned Cuba's Díaz-Canel to offer 'firm solidarity' and called the US strike a violation of international law, the Kremlin said.",
+   "region": "americas",
+   "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.93,
+   "avg_sentence_words": 18.2,
+   "fragment_share": 0.0,
+   "rewrite": "applied",
+   "rewrite_grade": 9.24,
+   "rewrite_avg_sentence_words": 14.4,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit dropped (restates the 2026-12-24 story 'Finland shoots down suspected drone or missile fro'): Poland's Tusk said Russia is trying to split NATO by apologizing to Fi",
+   "Quick hit moved to DEVELOPING (running storyline 'diaz-canel'): Putin phoned Cuba's Díaz-Canel to offer 'firm solidarity' and called t"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 23610,
+  "analysis_output_tokens": 65589,
+  "analysis_cost_usd": 0.03902,
+  "analysis_seconds": 381.4,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00489,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 71,
+   "collected": 1539,
+   "after_dedup": 1483,
+   "events": 282,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 6,
+   "developing": 1,
+   "seconds": 675
+  }
+ }
+}
