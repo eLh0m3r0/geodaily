@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-31",
+ "title": "Geopolitical Daily",
+ "email_subject": "A New Year truce, and a Turkish surprise",
+ "preheader": "Turkey says its Russian S-400s are gone, and Trump bars Chinese cars until 2042.",
+ "intro_text": "Good morning. It's Thursday, December 31, 2026 — the 3 stories that matter most today, plus 1 update on stories you're following and 7 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "Russia and Ukraine start New Year truce hours after heavy strikes",
+   "why_important": "A US-brokered New Year truce began at 2101 GMT Wednesday and lasts 48 hours. Hours before it started, Russia fired more than 50 missiles and about 350 drones at Ukraine, cutting power in eight regions. The Kremlin says Putin and Trump agreed on new peace talks in Abu Dhabi as early as January.",
+   "what_overlooked": "In Kryvyi Rih, 223 miners were trapped underground when strikes cut power. Both sides accuse each other of deadly attacks in the hours before the truce.",
+   "prediction": "By Friday night we will know whether the truce held, and whether Moscow and Kyiv confirm the January Abu Dhabi round.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.lemonde.fr/en/international/article/2026/12/30/russia-fires-missiles-on-kyiv-hours-before-new-year-truce_6816130_4.html",
+    "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+    "https://meduza.io/en/news/2026/12/30/russian-strikes-leave-ukraine-s-kryvyi-rih-and-kharkiv-without-power-trapping-223-miners-underground-four-injured-in-kyiv",
+    "https://www.pravda.com.ua/eng/news/2026/12/30/8070123/",
+    "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+    "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 8,
+   "confidence": 0.85,
+   "region": "europe",
+   "actor_type": "state",
+   "event_type": "diplomatic",
+   "coverage_counts": {
+    "russian_exile": 3,
+    "western": 4,
+    "ukrainian": 3,
+    "middle_east": 2,
+    "east_asia": 5,
+    "south_asia": 4,
+    "russian_state": 2,
+    "chinese_state": 1
+   },
+   "coverage_outlets": 19,
+   "signal_terms": [
+    "Putin",
+    "Zelensky",
+    "Abu Dhabi",
+    "New Year ceasefire"
+   ]
+  },
+  {
+   "story_title": "Turkey says its Russian S-400s have left, clearing path to F-35s",
+   "why_important": "Turkey says all its Russian S-400 air defense systems are out of the country, removing the main US objection to letting Ankara back into the F-35 jet program. Turkey bought the missiles from Russia and was suspended from the program in 2019.",
+   "what_overlooked": "Turkey has not said where the S-400s went, and Washington has not confirmed the move. Only Ankara's word backs the claim so far.",
+   "prediction": "A US statement on Turkey's F-35 status, or delivery of the six jets Ankara paid for, would confirm Washington accepts the removal.",
+   "impact_score": 7,
+   "sources": [
+    "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+    "https://www.thehindu.com/news/international/turkey-says-offloaded-russian-air-defence-systems-easing-us-tensions/article71873539.ece",
+    "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 6,
+   "novelty_score": 8,
+   "credibility_score": 7,
+   "impact_dimension_score": 7,
+   "confidence": 0.7,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "western": 2,
+    "south_asia": 2,
+    "middle_east_state": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 6,
+   "signal_terms": [
+    "Turkey",
+    "S-400",
+    "F-35",
+    "Ankara"
+   ]
+  },
+  {
+   "story_title": "Trump signs law banning Chinese cars from the US until at least 2042",
+   "why_important": "The law effectively shuts Chinese carmakers out of the US market for a generation. Lawmakers said Chinese brands could win market share and close US plants, and that the cars collect data on American drivers. The BBC calls it one of Washington's biggest motor industry actions in decades.",
+   "what_overlooked": "The ban runs through at least 2042, so undoing it would take another act of Congress. That outlasts any single presidency.",
+   "prediction": "Beijing's first formal response, and whether it files a WTO complaint, will show if this becomes a full trade fight.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece",
+    "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 8,
+   "novelty_score": 7,
+   "credibility_score": 9,
+   "impact_dimension_score": 7,
+   "confidence": 0.9,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "south_asia": 2,
+    "east_asia": 2,
+    "western": 1,
+    "african": 1,
+    "russian_state": 1
+   },
+   "coverage_outlets": 7,
+   "signal_terms": [
+    "Trump",
+    "Chinese cars",
+    "Congress",
+    "2042"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "A Ukrainian drone strike on Lgov in Russia's Kursk region killed at least 18 people at a grocery store, the regional governor said.",
+   "region": "europe",
+   "url": "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says"
+  },
+  {
+   "text": "Drones struck a hotel in Gedaref, eastern Sudan, killing Al Jazeera cameraman Eltayib Hassan, the network said, as blasts hit the city.",
+   "region": "africa",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "text": "China put its giant Brahmaputra dam in its new five-year energy plan and will push ahead despite India's worries about water downstream.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece"
+  },
+  {
+   "text": "Cuba's government vowed never to 'kneel' before Washington after the US strike on Havana, as Trump pressed for an end to communist rule.",
+   "region": "americas",
+   "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece"
+  },
+  {
+   "text": "An El Nino-fueled storm forced hundreds of evacuations in Los Angeles and flooded the San Francisco airport tarmac as it swept across California.",
+   "region": "americas",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/world/los-angeles-el-nino-storm/"
+  },
+  {
+   "text": "Microsoft's AI chief Mustafa Suleyman predicted a serious loss-of-control AI incident in 2027 and urged Washington and Beijing to put safety first.",
+   "region": "global",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027"
+  },
+  {
+   "text": "Russia and Ukraine each handed over 350 prisoners at the Belarusian border, including journalist Dmytro Bahnenko, in the first half of a 700-for-700 swap.",
+   "region": "europe",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070114/"
+  }
+ ],
+ "big_number": {
+  "value": "$500 million",
+  "context": "Snap will pay up to $500 million and limit teen screen time to settle claims by 33 US states that Snapchat was built to addict children.",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "western",
+    "outlets": [
+     "DW",
+     "France 24",
+     "Le Monde"
+    ],
+    "article_count": 4,
+    "framing": "Stresses Russian missile and drone attacks before a US-brokered truce, while noting mutual accusations and a prisoner swap.",
+    "quote": "Zelensky says Moscow launched more than 50 missiles and around 350 drones at the country",
+    "quote_outlet": "France 24",
+    "quote_url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "Bangkok Post",
+     "South China Morning Post",
+     "The Japan Times"
+    ],
+    "article_count": 5,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "chinese_state",
+    "outlets": [
+     "CGTN"
+    ],
+    "article_count": 1,
+    "framing": "Presents the truce as Russia’s frontline announcement rather than a US-brokered deal.",
+    "quote": "Russia announces New Year truce along Ukraine conflict frontline",
+    "quote_outlet": "CGTN",
+    "quote_url": "https://news.cgtn.com/news/2026-12-31/Russia-announces-New-Year-truce-along-Ukraine-conflict-frontline-1TjwuOITtlK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "NDTV",
+     "The Hindu"
+    ],
+    "article_count": 4,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "middle_east",
+    "outlets": [
+     "Al-Monitor",
+     "Egypt Independent"
+    ],
+    "article_count": 2,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "russian_state",
+    "outlets": [
+     "RT",
+     "TASS"
+    ],
+    "article_count": 2,
+    "framing": "Presents truce and talks as diplomatic progress, stressing Moscow’s timetable and US-Russia negotiations over security guarantees.",
+    "quote": "A 48-hour New Year truce between Russia and Ukraine has taken effect at 12:01 AM Moscow time on Thursday (21:01 GMT on Wednesday)",
+    "quote_outlet": "RT",
+    "quote_url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "state_affiliated": true,
+    "wire_copy": false
+   },
+   {
+    "perspective": "russian_exile",
+    "outlets": [
+     "Meduza"
+    ],
+    "article_count": 3,
+    "framing": "Centers Ukrainian civilian harm from Russian strikes while reporting Kremlin ceasefire and talks claims separately.",
+    "quote": "Russian strikes left Kryvyi Rih completely without power overnight on December 30, said Oleksandr Vilkul, head of the city’s defense council.",
+    "quote_outlet": "Meduza",
+    "quote_url": "https://meduza.io/en/news/2026/12/30/russian-strikes-leave-ukraine-s-kryvyi-rih-and-kharkiv-without-power-trapping-223-miners-underground-four-injured-in-kyiv",
+    "state_affiliated": false,
+    "wire_copy": false
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda",
+     "Ukrinform"
+    ],
+    "article_count": 3,
+    "framing": "Stresses Russian attacks causing nationwide blackouts and frames ceasefire as covering all Ukraine and the Black Sea.",
+    "quote": "Russian strikes on energy infrastructure have caused widespread outages in eight oblasts, emergency power cuts are in force.",
+    "quote_outlet": "Ukrainska Pravda",
+    "quote_url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070123/",
+    "state_affiliated": false,
+    "wire_copy": false
+   }
+  ],
+  "total_outlets": 19,
+  "counts": {
+   "russian_exile": 3,
+   "western": 4,
+   "ukrainian": 3,
+   "middle_east": 2,
+   "east_asia": 5,
+   "south_asia": 4,
+   "russian_state": 2,
+   "chinese_state": 1
+  },
+  "blindspot": "A military aircraft crashed in Ecuador, killing at least two people and striking a building before airport operations resumed. The crash matters outside the region because it raises safety questions about military aviation in urban areas.",
+  "blindspot_url": "https://www.thehindu.com/news/international/at-least-two-dead-in-military-aircraft-crash-in-ecuador/article71875392.ece",
+  "blindspot_outlets": [
+   "Bangkok Post",
+   "Hindustan Times",
+   "NDTV",
+   "RT",
+   "The Hindu"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Hezbollah",
+   "text": "Israel struck a vehicle in Tripoli it says carried Hezbollah weapons; Lebanon's president called the strike a dangerous escalation and Hezbollah denied the claim.",
+   "region": "middle_east",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 8.31,
+   "avg_sentence_words": 15.9,
+   "fragment_share": 0.06,
+   "rewrite": "not_needed"
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'hezbollah'): Israel struck a vehicle in Tripoli it says carried Hezbollah weapons; "
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 11125,
+  "analysis_output_tokens": 19614,
+  "analysis_cost_usd": 0.01054,
+  "analysis_seconds": 97.9,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00383,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 71,
+   "collected": 1496,
+   "after_dedup": 1454,
+   "events": 258,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 7,
+   "developing": 1,
+   "seconds": 415
+  }
+ }
+}
