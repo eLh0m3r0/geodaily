@@ -7,6 +7,7 @@ import requests
 from datetime import datetime, timezone
 from typing import Dict, List, Optional
 import time
+from urllib3.util.retry import Retry
 import re
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -156,6 +157,11 @@ class RSSCollector:
 
         return articles
     
+    # Wall-clock budget for one feed: no new attempt starts after it. A dead
+    # feed used to cost ~6 min (AllAfrica) or ~20 min (Buenos Aires Times,
+    # 504s) and delayed the 2027-01-01 send by 20 minutes
+    FEED_FETCH_BUDGET_S = 90
+
     def _fetch_feed_with_retry(self, url: str, source_name: str) -> Optional[str]:
         """Fetch RSS feed with retry logic, health monitoring, and connection pooling."""
         start_time = time.time()
@@ -177,7 +183,12 @@ class RSSCollector:
                         'User-Agent': Config.USER_AGENT,
                         'Accept': '*/*',
                         'Accept-Language': 'en-US,en;q=0.5'
-                    }
+                    },
+                    # One transport retry: the pool default (3) under this
+                    # loop's 3 attempts let a feed answering 504s hold the
+                    # collection for 14 minutes (Buenos Aires Times, 2027-01-01)
+                    retries=Retry(total=1, backoff_factor=0.3,
+                                  status_forcelist=[500, 502, 503, 504])
                 )
                 response.raise_for_status()
 
@@ -215,6 +226,10 @@ class RSSCollector:
                 from ..performance.connection_pool import performance_optimizer
                 performance_optimizer.record_request_metrics(False, response_time)
 
+                if time.time() - start_time > self.FEED_FETCH_BUDGET_S:
+                    logger.error(f"Giving up on {url}: fetch budget of "
+                                 f"{self.FEED_FETCH_BUDGET_S}s spent after {attempt + 1} attempt(s)")
+                    break
                 if attempt < Config.MAX_RETRIES - 1:
                     time.sleep(Config.RETRY_DELAY * (attempt + 1))
                 else:

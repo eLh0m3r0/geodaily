@@ -806,3 +806,10 @@ def test_second_chance_storyline_candidate_is_the_last_resort_1228(analyzer):
                                          "article_index": 1}]))
     analyzer._repair_issue(issue, arts)
     assert issue.big_number.value == "120"
+
+
+def test_law_name_words_are_not_storylines():
+    # 2027-01-01: 'Export Controls Modernization Act' (12-28) made 'export' a
+    # storyline and moved a Bangladesh garment-exports quick hit to DEVELOPING
+    toks = distinctive_tokens("Export Controls Modernization Act")
+    assert not toks & {"export", "controls", "act"}

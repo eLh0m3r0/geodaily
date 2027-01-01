@@ -214,6 +214,7 @@ wounded injured missing arrested detained
 peace prize prizes award awards tower towers flight flights wall street guard guards task
 data asian asians republicans democrats democrat diplomats
 christmas easter ramadan eid diwali hanukkah passover lunar thanksgiving holiday holidays
+export exports import imports control controls modernization
 """.split())
 
 _CAP_SEQ = re.compile(r"\b([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,2})")
