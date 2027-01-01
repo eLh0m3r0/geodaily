@@ -189,6 +189,7 @@ class ConnectionPoolManager:
                 return self._convert_urllib3_response(response)
             else:
                 # For HTTP or other schemes, fall back to requests
+                request_kwargs.pop('retries', None)  # urllib3-only option
                 return requests.request(method, url, **request_kwargs)
 
         except Exception as e:
