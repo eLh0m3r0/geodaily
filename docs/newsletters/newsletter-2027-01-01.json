@@ -1,0 +1,265 @@
+{
+ "date": "2027-01-01",
+ "title": "Geopolitical Daily",
+ "email_subject": "Trump holds off on Iran as Tehran warns",
+ "preheader": "US intel finds no proof of Cuban missiles; auto tariffs on Canada rise to 35%.",
+ "intro_text": "Good morning. It's Friday, January 01, 2027 — the 3 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.",
+ "stories": [
+  {
+   "story_title": "US intelligence finds no evidence for Trump's claim that Cuba is building missiles",
+   "why_important": "Three sources told Reuters that US intelligence findings do not support Trump's claim. Trump claimed Cuba was building missiles able to reach the United States. He cited that threat when he ordered airstrikes on Havana this week. The gap matters because Congress and allies face a request to accept the strike's legal case.",
+   "what_overlooked": "The Reuters finding rests on three unnamed people, and no one has released a public intelligence report. Foreign Policy argues Washington can still negotiate with Havana instead of striking again.",
+   "prediction": "Whether the House and Senate intelligence committees announce hearings on the Cuba strike by Monday will show lawmakers' reaction.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.dawn.com/news/2055153/us-intelligence-finds-no-evidence-of-cuban-missiles",
+    "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+    "https://www.pravda.com.ua/eng/news/2026/12/31/8070245/"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 7,
+   "scope_score": 7,
+   "novelty_score": 7,
+   "credibility_score": 8,
+   "impact_dimension_score": 8,
+   "confidence": 0.8,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "south_asia": 1,
+    "east_asia": 1,
+    "ukrainian": 1
+   },
+   "coverage_outlets": 3,
+   "signal_terms": [
+    "Cuba",
+    "Havana",
+    "Castro",
+    "Trump"
+   ]
+  },
+  {
+   "story_title": "Trump says no Iran strike is imminent as Tehran warns it is 'locked and loaded'",
+   "why_important": "Trump said no new strikes on Iran are imminent after his security team met at Mar-a-Lago. He kept the option open, and Iran's foreign minister said its forces are 'locked and loaded'. The minister warned any US attack would hit the whole region, and oil prices rose on the speculation.",
+   "what_overlooked": "Iran's army says it struck 13 vessels in the Strait of Hormuz. Dawn reported that claim, and no other outlet in this set confirmed it.",
+   "prediction": "Araghchi's talk of regional diplomacy may produce a named meeting or a Gulf mediator's trip by Monday.",
+   "impact_score": 8,
+   "sources": [
+    "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+    "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 8,
+   "scope_score": 7,
+   "novelty_score": 5,
+   "credibility_score": 7,
+   "impact_dimension_score": 8,
+   "confidence": 0.75,
+   "region": "middle_east",
+   "actor_type": "state",
+   "event_type": "military",
+   "coverage_counts": {
+    "middle_east": 1,
+    "east_asia": 1,
+    "western": 2,
+    "south_asia": 1
+   },
+   "coverage_outlets": 5,
+   "signal_terms": [
+    "Iran",
+    "Araghchi",
+    "Strait of Hormuz",
+    "Mar-a-Lago"
+   ]
+  },
+  {
+   "story_title": "US raises tariffs on Canadian cars and parts to 35%",
+   "why_important": "The White House raised tariffs on Canadian passenger vehicles and auto parts from 25% to 35%. The trade fight has already cost Canadian auto jobs and slowed growth. The two countries share the world's most closely linked car supply chain.",
+   "what_overlooked": "Canada's central bank said this month that businesses were already adapting to the earlier tariffs. That is a sign the damage may be smaller than headlines suggest.",
+   "prediction": "Ottawa may announce retaliation on US goods or ask for talks before the new rate shows up in customs data next week.",
+   "impact_score": 7,
+   "sources": [
+    "https://www.lemonde.fr/en/economy/article/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35_6816849_19.html",
+    "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+    "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+   ],
+   "content_type": "breaking_news",
+   "urgency_score": 6,
+   "scope_score": 7,
+   "novelty_score": 6,
+   "credibility_score": 8,
+   "impact_dimension_score": 7,
+   "confidence": 0.85,
+   "region": "americas",
+   "actor_type": "state",
+   "event_type": "economic",
+   "coverage_counts": {
+    "western": 3,
+    "east_asia": 5,
+    "middle_east": 1,
+    "south_asia": 4
+   },
+   "coverage_outlets": 12,
+   "signal_terms": [
+    "Canada",
+    "Ottawa",
+    "Trump",
+    "auto parts"
+   ]
+  }
+ ],
+ "quick_hits": [
+  {
+   "text": "Pakistan's military said 23 soldiers and 45 fighters were killed in two clashes, including a drone attack on a post in Balochistan.",
+   "region": "indo_pacific",
+   "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+  },
+  {
+   "text": "UN peacekeepers' mandate in Lebanon expired after 48 years, with Guterres praising the force as Israel presses for its withdrawal.",
+   "region": "middle_east",
+   "url": "https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends"
+  },
+  {
+   "text": "Ukraine's rights chief said Kyiv and Moscow plan to swap 500 prisoners each on 7 January, after this week's 1,400.",
+   "region": "europe",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070250/"
+  },
+  {
+   "text": "A NATO general said Russia may send 3,000 to 4,000 more troops to Kaliningrad, where its garrison has been halved since 2022.",
+   "region": "europe",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070233/"
+  },
+  {
+   "text": "Trump put a 15% tariff on refined copper imports from Friday, with the rate set to double in 2028.",
+   "region": "americas",
+   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+  }
+ ],
+ "big_number": {
+  "value": "65",
+  "context": "At least 65 people died in an avalanche that buried GG Sheikh village in Kashmir's Gurez valley, which was cut off for days.",
+  "url": "https://www.dawn.com/news/2054992/at-least-65-dead-in-avalanche-in-india-occupied-kashmir-amid-worst-snowfall-in-decades"
+ },
+ "perspective_grid": {
+  "views": [
+   {
+    "perspective": "east_asia",
+    "outlets": [
+     "The Japan Times"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "south_asia",
+    "outlets": [
+     "Dawn"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   },
+   {
+    "perspective": "ukrainian",
+    "outlets": [
+     "Ukrainska Pravda"
+    ],
+    "article_count": 1,
+    "framing": "",
+    "quote": "",
+    "quote_outlet": "",
+    "quote_url": "",
+    "state_affiliated": false,
+    "wire_copy": true
+   }
+  ],
+  "total_outlets": 3,
+  "counts": {
+   "south_asia": 1,
+   "east_asia": 1,
+   "ukrainian": 1
+  },
+  "blindspot": "A UN report says Rwanda has expanded its military presence in Congo and backs rebels with more troops and drones, casting doubt on peace efforts. This matters because it risks wider war and civilian harm in Central Africa.",
+  "blindspot_url": "https://www.straitstimes.com/world/rwanda-deepens-role-in-congo-conflict-despite-peace-push-un-report-says",
+  "blindspot_outlets": [
+   "Al Jazeera",
+   "Hindustan Times",
+   "The Hindu",
+   "The Straits Times"
+  ]
+ },
+ "signals": [],
+ "developing": [
+  {
+   "storyline": "Export",
+   "text": "Bangladesh's garment industry faces lost orders after unrest over Sheikh Hasina's failed return, and garments are 80% of its exports.",
+   "region": "indo_pacific",
+   "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector"
+  },
+  {
+   "storyline": "LOS Angeles",
+   "text": "A tornado hit Los Angeles as a winter storm flooded streets and toppled part of a historic California pier.",
+   "region": "americas",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "storyline": "S-400s",
+   "text": "Turkey's defense ministry said it expects Washington to lift sanctions and clear legal hurdles for F-35 sales together, now that the S-400s have left.",
+   "region": "middle_east",
+   "url": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece"
+  }
+ ],
+ "meta": {
+  "readability": {
+   "grade": 10.22,
+   "avg_sentence_words": 18.1,
+   "fragment_share": 0.07,
+   "rewrite": "applied",
+   "rewrite_grade": 8.57,
+   "rewrite_avg_sentence_words": 14.7,
+   "rewrite_fragment_share": 0.0,
+   "rewrite_attempts": [
+    "applied"
+   ]
+  },
+  "editorial_actions": [
+   "Quick hit moved to DEVELOPING (running storyline 'export'): Bangladesh's garment industry faces lost orders after unrest over Shei",
+   "Quick hit moved to DEVELOPING (running storyline 'los angeles'): A tornado hit Los Angeles as a winter storm flooded streets and topple",
+   "Quick hit moved to DEVELOPING (running storyline 's-400s'): Turkey's defense ministry said it expects Washington to lift sanctions"
+  ],
+  "quality_flags": [],
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "analysis_input_tokens": 28305,
+  "analysis_output_tokens": 38135,
+  "analysis_cost_usd": 0.02995,
+  "analysis_seconds": 126.8,
+  "prompt_articles": 60,
+  "grid_cost_usd": 0.00267,
+  "grid_attempts": 1,
+  "grid_served_model": "deepseek/deepseek-v4.1-flash-1017",
+  "pipeline": {
+   "sources": 64,
+   "collected": 1228,
+   "after_dedup": 1192,
+   "events": 219,
+   "prompt_articles": 60,
+   "stories": 3,
+   "quick_hits": 5,
+   "developing": 3,
+   "seconds": 1457
+  }
+ }
+}
