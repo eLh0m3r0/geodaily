@@ -8,8 +8,8 @@
         <language>en-us</language>
         <managingEditor>editor@geodaily.example.com (Geopolitical Daily Editorial Team)</managingEditor>
         <webMaster>tech@geodaily.example.com (Geopolitical Daily Tech Team)</webMaster>
-        <pubDate>Fri, 01 Jan 2027 06:35:34 GMT</pubDate>
-        <lastBuildDate>Fri, 01 Jan 2027 06:35:34 GMT</lastBuildDate>
+        <pubDate>Sat, 02 Jan 2027 06:18:02 GMT</pubDate>
+        <lastBuildDate>Sat, 02 Jan 2027 06:18:02 GMT</lastBuildDate>
         <generator>Geopolitical Daily Newsletter System v2.0</generator>
         <docs>https://www.rssboard.org/rss-specification</docs>
         <ttl>60</ttl>
@@ -60,6 +60,19 @@
         </image>
 
         <item>
+        <title><![CDATA[Geopolitical Daily - January 02, 2027]]></title>
+        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2027-01-02.html</link>
+        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Saturday, January 02, 2027 — the 3 stories that matter most today, plus 1 update on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>US and Israel launch new strikes on Iran, and Iran fires back</strong>: The US and Israel launched new strikes on Iran and hit the Fordow nuclear site. The strikes reportedly killed Iran's former chief nuclear negotiator, and Iran fired missiles back at Israel. The attack...</li></ul><p><em>Published: January 02, 2027</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
+        <pubDate>Sat, 02 Jan 2027 06:00:00 GMT</pubDate>
+        <guid isPermaLink="false">geodaily-20270102</guid>
+        <author>Geopolitical Daily Editorial Team</author>
+        <category><![CDATA[Geopolitics]]></category>
+        <category><![CDATA[Strategic Analysis]]></category>
+        <category><![CDATA[International Relations]]></category>
+        <category><![CDATA[Middle East]]></category>
+        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2027-01-02.html#comments</comments>
+        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
+        </item><item>
         <title><![CDATA[Geopolitical Daily - January 01, 2027]]></title>
         <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2027-01-01.html</link>
         <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Friday, January 01, 2027 — the 3 stories that matter most today, plus 3 updates on stories you're following and 5 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>US intelligence finds no evidence for Trump's claim that Cuba is building missiles</strong>: Three sources told Reuters that US intelligence findings do not support Trump's claim. Trump claimed Cuba was building missiles able to reach the United States. He cited that threat when he ordered ai...</li></ul><p><em>Published: January 01, 2027</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
@@ -184,19 +197,6 @@
         <category><![CDATA[United States]]></category>
         <category><![CDATA[Economy]]></category>
         <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-24.html#comments</comments>
-        <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
-        </item><item>
-        <title><![CDATA[Geopolitical Daily - December 23, 2026]]></title>
-        <link>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-23.html</link>
-        <description><![CDATA[<p><strong>Daily Briefing:</strong> Good morning. It's Wednesday, December 23, 2026 — the 2 stories that matter most today, plus 2 updates on stories you're following and 6 quick items from around the world.</p><h3>Today's Key Stories:</h3><ul><li><strong>Russian missile strikes kill at least 12 in Ukraine ahead of ceasefire</strong>: Russian ballistic missiles hit Kyiv and other cities, killing at least 12 people. They damaged homes, a school and basic systems two days before a holiday ceasefire both sides pledged to observe.</li></ul><p><em>Published: December 23, 2026</em></p><p>Strategic analysis of underreported geopolitical developments with significant implications.</p>]]></description>
-        <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-        <guid isPermaLink="false">geodaily-20261223</guid>
-        <author>Geopolitical Daily Editorial Team</author>
-        <category><![CDATA[Geopolitics]]></category>
-        <category><![CDATA[Strategic Analysis]]></category>
-        <category><![CDATA[International Relations]]></category>
-        <category><![CDATA[Russia]]></category>
-        <comments>https://elh0m3r0.github.io/geodaily/newsletters/newsletter-2026-12-23.html#comments</comments>
         <source url="https://elh0m3r0.github.io/geodaily/feed.xml">Geopolitical Daily</source>
         </item>
     </channel>
