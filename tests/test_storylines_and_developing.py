@@ -813,3 +813,10 @@ def test_law_name_words_are_not_storylines():
     # storyline and moved a Bangladesh garment-exports quick hit to DEVELOPING
     toks = distinctive_tokens("Export Controls Modernization Act")
     assert not toks & {"export", "controls", "act"}
+
+
+def test_new_year_is_not_a_storyline():
+    # 2027-01-02: 'New Year truce' made 'year' a storyline; the DEVELOPING
+    # label read 'Year' and an unrelated California storm quick hit was dropped
+    assert "year" not in distinctive_tokens("Russia and Ukraine start New Year truce")
+    assert "caledonia" in distinctive_tokens("New Caledonia votes on independence")
