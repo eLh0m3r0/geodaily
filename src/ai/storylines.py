@@ -196,7 +196,7 @@ coast coastal border borders desert mountains valley highlands frontline front
 super storm storms tropical quake wildfires heatwave drought monsoon
 democratic democracy republican people's peoples popular socialist
 monday tuesday wednesday thursday friday saturday sunday january february march
-april may june july august september october november december
+april may june july august september october november december year years new
 he she they it this that these those his her their its we our i
 special envoy envoys prosecutor prosecutors attorney ambassador deputy vice premier
 chairman chairwoman chair speaker judge colonel lieutenant admiral marshal sheikh
